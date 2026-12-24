@@ -31,6 +31,7 @@ def test_formula():
     assert calc.calculate("365 * ((a + b) / 2) / c", {"a": 10, "b": 20, "c": 365}) == 15
     assert calc.calculate("(b / a) ** (1 / 2) - 1", {"a": 100, "b": 121}) == pytest.approx(0.1)
     assert calc.calculate("-a", {"a": 1}) == -1
+    assert calc.calculate("{a} / {b}", {"a": 1, "b": 2}) == 0.5
 
 
 @pytest.mark.parametrize(

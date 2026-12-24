@@ -23,10 +23,13 @@ List each line item that has to be looked up, once per fiscal year, with the nam
 statements and the statement it is in. Give each one a short id (a, b, c, ...).
 Then write the formula with these ids, using only + - * / ** and brackets.
 - If the question asks for one amount that is printed in the report, use one item and a formula with only its id.
+- If the question defines a term, follow its definition exactly and use its names for the items.
+- Averages, ratios and margins are not printed in the report. List the amounts they are made of.
 - An average between two years needs the item of both years: (a + b) / 2.
+- An average of a ratio over three years is the average of the three ratios: (a / b + c / d + e / f) / 3.
 - A change in percent from one year to the next is b / a - 1. A margin in percent is a / b.
+- A yearly growth rate (CAGR) over n years is (b / a) ** (1 / n) - 1.
 - Never multiply by 100 and never convert units: that is done later.
-- If the question defines a term, follow its definition exactly.
 unit is the unit the answer is asked in; decimals is the number of decimals it is asked in."""
 
 PLAN_FORM = {
@@ -68,30 +71,30 @@ For each item find the row and the column of its fiscal year, and copy:
 Set found to false if the passages do not state the amount for that company and that year. A similar item, another
 year or another company does not count."""
 
-READ_FORM = {
+VALUE_FORM = {
     "type": "object",
     "properties": {
-        "values": {
-            "type": "array",
-            "items": {
-                "type": "object",
-                "properties": {
-                    "id": {"type": "string"},
-                    "found": {"type": "boolean"},
-                    "row": {"type": "string"},
-                    "column": {"type": "string"},
-                    "printed": {"type": "string"},
-                    "scale": {"type": "string", "enum": list(calc.SCALES)},
-                    "passage": {"type": "integer"},
-                },
-                "required": ["id", "found", "row", "column", "printed", "scale", "passage"],
-                "additionalProperties": False,
-            },
-        }
+        "found": {"type": "boolean"},
+        "row": {"type": "string"},
+        "column": {"type": "string"},
+        "printed": {"type": "string"},
+        "scale": {"type": "string", "enum": list(calc.SCALES)},
+        "passage": {"type": "integer"},
     },
-    "required": ["values"],
+    "required": ["found", "row", "column", "printed", "scale", "passage"],
     "additionalProperties": False,
 }
+
+
+def read_form(ids: list[str]) -> dict:
+    """One entry for every item. In a free list a small model repeats itself, or forgets an item."""
+    return {
+        "type": "object",
+        "properties": {i: VALUE_FORM for i in ids},
+        "required": ids,
+        "additionalProperties": False,
+    }
+
 
 DIRECT = """You answer a question about a company's annual report using only the passages you are given.
 Work out the answer and give it as one number in the unit the question asks for. In percent, 12.5 means 12.5%.
@@ -176,7 +179,9 @@ class Reader:
             f"- id {i['id']}: {i['name']}, fiscal year {i['fiscal_year']} ({i['statement']})" for i in plan["items"]
         )
         user = f"{passages(pieces, report)}\n\nItems to look up, all for {plan['company']}:\n{items}"
-        return self.call(READ, user, READ_FORM, answer)["values"]
+        ids = list(dict.fromkeys(i["id"] for i in plan["items"]))
+        said = self.call(READ, user, read_form(ids), answer)
+        return [{"id": i, **said[i]} for i in ids]
 
     def direct(self, question: str, report: Report, plan: dict, pieces: list[Piece] | None = None) -> Answer:
         """The usual way, for comparison: the model reads and calculates in one go."""
@@ -223,8 +228,9 @@ def conclude(answer: Answer, plan: dict, read: list[dict], pieces: list[Piece], 
         name = f"{item['name']} {item['fiscal_year']}"
         if not found or not found["found"] or not 1 <= found["passage"] <= len(pieces):
             raise NotFound(f"missing: {name}")
-        piece = pieces[found["passage"] - 1]
-        printed = cell(piece.text, found, item["fiscal_year"]) if checks else found["printed"]
+        piece, printed = pieces[found["passage"] - 1], found["printed"]
+        if checks:
+            piece, printed = look_up(pieces, piece, found, item)
         number = calc.amount(printed) if printed else None
         if number is None:
             raise NotFound(f"the passage does not print it: {name}")
@@ -261,6 +267,20 @@ def scale(text: str, found: dict, checks: bool) -> str:
     return next(word for word in stated.groups() if word).lower() if stated else found["scale"]
 
 
+def look_up(pieces: list[Piece], named: Piece, found: dict, item: dict) -> tuple[Piece, str | None]:
+    """The amount in the passage the model named. A wrong passage number is repaired if another passage prints the
+    same amount in the same row."""
+    printed = cell(named.text, found, item["fiscal_year"])
+    if printed:
+        return named, printed
+    for piece in pieces:
+        if letters(found["row"]) and letters(found["row"]) in letters(piece.text):
+            printed = cell(piece.text, found, item["fiscal_year"])
+            if printed and digits(printed) == digits(found["printed"]):
+                return piece, printed
+    return named, None
+
+
 def cell(text: str, found: dict, year: int) -> str | None:
     """Look the amount up again, in the row the model named. None if the passage does not print it there.
 
@@ -268,18 +288,29 @@ def cell(text: str, found: dict, year: int) -> str | None:
     """
     wanted = digits(found["printed"])
     rows = [[c.strip() for c in line.split("|")[1:-1]] for line in text.split("\n") if line.startswith("|")]
-    named = [r for r in rows if r and letters(r[0]) and letters(r[0]) == letters(found["row"])]
-    named = [r for r in named if any(calc.amount(c) is not None for c in r[1:])]
+    rows_with_amounts = [r for r in rows if r and letters(r[0]) and any(calc.amount(c) is not None for c in r[1:])]
+    named = [r for r in rows_with_amounts if letters(r[0]) == letters(found["row"])] or [
+        r
+        for r in rows_with_amounts
+        if wanted and wanted in map(digits, r[1:]) and (similar(r[0], found["row"]) or similar(r[0], found["column"]))
+    ]
     if named:
         holding = [r for r in named if wanted and wanted in map(digits, r[1:])]
         row = (holding or named)[0]
         column = year_column(rows, year, len(row))
         if column is not None and calc.amount(row[column]) is not None:
             return row[column]
-        return next((c for c in row[1:] if digits(c) == wanted), None) if wanted else None
+        columns = [n for n, c in enumerate(row) if n and wanted and digits(c) == wanted]
+        return row[columns[0]] if columns and not another_year(rows, columns[0], year, len(row)) else None
     if rows and any(digits(c) == wanted for r in rows for c in r[1:]):
         return None  # printed, but in another row than the one the model named
     return found["printed"] if wanted and wanted in {digits(n) for n in calc.NUMBER.findall(text)} else None
+
+
+def similar(printed: str, said: str) -> bool:
+    """The same name but for what is in brackets or after a dash: "Inventories" and "Inventories (Note 5)"."""
+    a, b = (letters(re.sub(r"\(.*?\)|\s[-–—]\s.*", "", name)) for name in (printed, said))
+    return bool(a) and a == b
 
 
 def year_column(rows: list[list[str]], year: int, width: int) -> int | None:
@@ -288,6 +319,12 @@ def year_column(rows: list[list[str]], year: int, width: int) -> int | None:
         if len(columns) == 1 and len(row) == width:
             return columns[0]
     return None
+
+
+def another_year(rows: list[list[str]], column: int, year: int, width: int) -> bool:
+    """Is the heading of this column a year, but not the one that was asked for?"""
+    headings = " ".join(row[column] for row in rows[:4] if len(row) == width)
+    return bool(re.search(r"\b20\d\d\b", headings)) and not re.search(rf"\b{year}\b", headings)
 
 
 def digits(text: str) -> str:

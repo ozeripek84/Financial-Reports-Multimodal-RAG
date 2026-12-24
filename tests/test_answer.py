@@ -1,5 +1,5 @@
 import pytest
-from conftest import BALANCE, REPORT, FakeModel, plan, value
+from conftest import BALANCE, REPORT, FakeModel, plan, read, value
 
 from finreport.answer import Reader, cell, same_company
 from finreport.index import Index
@@ -10,7 +10,7 @@ PIECE = Piece("p", REPORT.name, 57, "table", BALANCE)
 
 
 def ask(the_plan, *values, checks=True, pieces=(PIECE,), report=REPORT):
-    model = FakeModel(the_plan, {"values": list(values)})
+    model = FakeModel(the_plan, read(*values))
     return Reader(model, index=None, checks=checks).ask("?", report, pieces=list(pieces))
 
 
@@ -37,31 +37,47 @@ def test_the_year_decides_the_column():
 
 
 @pytest.mark.parametrize(
-    "read",
+    "said",
     [
         value("a", "Total current assets", "9,999,999", column="2013"),  # printed nowhere, and no column for the year
         value("a", "Total current ratio", "4,821,892"),  # printed, but in another row
         value("a", "Total current assets", "4,821,892", found=False),
         value("a", "Total current assets", "4,821,892", passage=7),
-        value("z", "Total current assets", "4,821,892"),
+        value("a", "Total", "4,821,892", column="2013"),
+        value("a", "Total current assets", "4,602,328"),  # in the column of 2014
     ],
 )
-def test_what_cannot_be_confirmed_is_not_an_answer(read):
-    answer = ask(plan(("a", "Total current assets", 2013)), read)
+def test_what_cannot_be_confirmed_is_not_an_answer(said):
+    answer = ask(plan(("a", "Total current assets", 2013)), said)
     assert not answer.found and answer.amount is None and "Total current assets 2013" in answer.reason
 
 
+def test_a_wrong_passage_number_is_repaired():
+    story = Piece("s", REPORT.name, 3, "text", "Total current assets grew.")
+    answer = ask(plan(ASSETS), value("a", "Total current assets", "4,821,892"), pieces=(story, PIECE))
+    assert answer.values["a"].page == 57
+    assert not ask(plan(ASSETS), value("a", "Total current assets", "4,821"), pieces=(story, PIECE)).found
+
+
+def test_notes_after_the_name_of_a_row():
+    text = "|Taxes on income (Note 8)|3,784|1,898|"
+    assert cell(text, value("a", "Taxes on income", "$3,784"), 2015) == "3,784"
+    assert cell(text, value("a", "Provision", "3,784", column="Taxes on income"), 2015) == "3,784"
+    assert cell(text, value("a", "Taxes on income", "3,999"), 2015) is None
+    assert cell("|Taxes on income, not yet paid|3,784|", value("a", "Taxes on income", "3,784"), 2015) is None
+
+
 def test_the_unit_comes_from_the_passage_and_not_from_the_model():
-    read = value("a", "Total current assets", "4,821,892", scale="millions")
-    assert ask(plan(ASSETS, unit="USD billions"), read).text == "$4.82 billions"
-    assert ask(plan(ASSETS, unit="USD billions"), read, checks=False).text == "$4,821.89 billions"
+    said = value("a", "Total current assets", "4,821,892", scale="millions")
+    assert ask(plan(ASSETS, unit="USD billions"), said).text == "$4.82 billions"
+    assert ask(plan(ASSETS, unit="USD billions"), said, checks=False).text == "$4,821.89 billions"
 
 
 def test_report_of_another_company():
-    read = value("a", "Total current assets", "4,821,892")
-    answer = ask(plan(ASSETS, company="Zenith"), read)
+    said = value("a", "Total current assets", "4,821,892")
+    answer = ask(plan(ASSETS, company="Zenith"), said)
     assert not answer.found and "Zenith" in answer.reason
-    assert ask(plan(ASSETS, company="Zenith"), read, checks=False).found
+    assert ask(plan(ASSETS, company="Zenith"), said, checks=False).found
 
 
 def test_company_names():
@@ -86,12 +102,10 @@ def test_dash_is_zero_and_brackets_are_minus():
 def test_from_pdf_to_answer(folder):
     model = FakeModel(
         plan(ASSETS, DEBTS, formula="a / b"),
-        {
-            "values": [
-                value("a", "Total current assets", "4,821,892"),
-                value("b", "Total current liabilities", "2,213,556"),
-            ]
-        },
+        read(
+            value("a", "Total current assets", "4,821,892"),
+            value("b", "Total current liabilities", "2,213,556"),
+        ),
     )
     answer = Reader(model, Index("whole")).ask("What is the working capital ratio of Acme in fiscal 2015?", REPORT)
     assert answer.text == "2.18" and answer.values["b"].page == 2

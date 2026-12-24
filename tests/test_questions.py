@@ -2,6 +2,7 @@
 
 import json
 
+import run
 from common import EVALS, Question, gold, is_right, outcome
 from conftest import REPORT
 
@@ -39,3 +40,15 @@ def test_all_published_questions_of_the_type_are_chosen_and_none_is_used_for_try
     none = [json.loads(line) for line in (EVALS / "unanswerable.jsonl").read_text("utf-8").splitlines()]
     assert not {q["report"] for q in dev} & {q["report"] for q in none}
     assert all(q["answer"] is None for q in none) and len(none) == 15
+
+
+def test_slices_are_joined_and_counted_anew(tmp_path, monkeypatch):
+    monkeypatch.setattr(run, "RESULTS", tmp_path)
+    monkeypatch.setattr(run, "load", lambda name: [Question("q1", "?", REPORT), Question("q2", "?", REPORT)])
+    row = {"on_page": [True], "evidence_read": True, "tokens_in": 10, "seconds": 1.0}
+    run.save("test", "whole.1of2", {"rows": [{"id": "q2", "outcome": "right", "unchecked": "right"} | row]})
+    run.save("test", "whole.2of2", {"rows": [{"id": "q1", "outcome": "not found", "unchecked": "wrong"} | row]})
+    run.join("test")
+    joined = json.loads((tmp_path / "test_whole.json").read_text())
+    assert [r["id"] for r in joined["rows"]] == ["q1", "q2"] and len(list(tmp_path.iterdir())) == 1
+    assert (joined["summary"]["right"], joined["summary"]["not_found"], joined["unchecked"]["wrong"]) == (1, 1, 1)

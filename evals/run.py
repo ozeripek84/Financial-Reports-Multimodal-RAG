@@ -6,6 +6,8 @@ uv run python evals/run.py direct_plain         the model also calculates: direc
 uv run python evals/run.py wrong_report         control: every question gets the report of another company
 uv run python evals/run.py shuffled             control: passages picked at random from the right report
 uv run python evals/run.py search               pages found, without any language model
+
+A part can be measured in slices on several machines: `whole --slice 1/3`, and so on, then `join`.
 """
 
 import argparse
@@ -14,7 +16,7 @@ import random
 import time
 from datetime import date
 
-from common import RESULTS, Question, load, outcome, summary
+from common import RESULTS, Question, load, outcome, search_summary, summary
 
 from finreport import calc, config
 from finreport.answer import Answer, NotFound, Reader, conclude, digits, queries
@@ -64,11 +66,10 @@ def others(questions: list[Question]) -> list[Report]:
     return result
 
 
-def answer_all(name: str, part: str, questions: list[Question], plans: dict) -> None:
+def answer_all(name: str, part: str, questions: list[Question], given: list[Report], plans: dict, end: str) -> None:
     direct = part.startswith("direct_")
     method = part.removeprefix("direct_") if part.removeprefix("direct_") in METHODS else "whole"
     reader = Reader(connect(), Index(method))
-    given = others(questions) if part == "wrong_report" else [q.report for q in questions]
     rows = []
     for question, report in zip(questions, given, strict=True):
         plan = plans[question.id]
@@ -96,6 +97,7 @@ def answer_all(name: str, part: str, questions: list[Question], plans: dict) -> 
             "on_page": on_page(record),
             "evidence_read": right_report and set(question.evidence) <= {p.page for p in found},
             "pages": [p.page for p in found],
+            "passages": [p.id for p in found],
             "tokens_in": answer.tokens_in,
             "tokens_out": answer.tokens_out,
             "seconds": round(time.perf_counter() - started, 1),
@@ -120,11 +122,15 @@ def answer_all(name: str, part: str, questions: list[Question], plans: dict) -> 
             row["seconds"],
             flush=True,
         )
-        body = {"summary": summary(rows)}
-        if not direct:
-            body["unchecked"] = {k: v for k, v in summary(rows, "unchecked").items() if "numbers" not in k}
-        save(name, part, body | {"rows": rows})
-    print(json.dumps(body, indent=1))
+        save(name, part + end, count(rows) | {"rows": rows})
+    print(json.dumps(count(rows), indent=1))
+
+
+def count(rows: list[dict]) -> dict:
+    body = {"summary": summary(rows)}
+    if "unchecked" in rows[0]:
+        body["unchecked"] = {k: v for k, v in summary(rows, "unchecked").items() if "numbers" not in k}
+    return body
 
 
 def at_random(report: Report, method: str, seed: str) -> list:
@@ -139,30 +145,50 @@ def at_random(report: Report, method: str, seed: str) -> list:
     return chosen
 
 
-def search_only(name: str, questions: list[Question], plans: dict) -> None:
+def search_only(name: str, questions: list[Question], plans: dict, end: str) -> None:
     """How often the pages with the answer are among what the model would get to read."""
-    asked, table, seconds = [q for q in questions if q.evidence], {}, {}
+    asked = [q for q in questions if q.evidence]
+    rows, parsing = [{"id": q.id, "found": {m: {} for m in METHODS}} for q in asked], {}
     for method, parser in METHODS.items():
-        index, table[method] = Index(method), {}
-        for by in ("words", "meaning", "both"):
-            index.by = by
-            hits = 0
-            for question in asked:
-                index.add(question.report)
+        index = Index(method)
+        for question, row in zip(asked, rows, strict=True):
+            index.add(question.report)
+            for by in ("words", "meaning", "both"):
+                index.by = by
                 found = index.gather(question.report.name, [question.text, *queries(plans[question.id])])
-                hits += set(question.evidence) <= {p.page for p in found}
-            table[method][by] = hits
-        spent = [
-            json.loads((config.CACHE / "pages" / parser / f"{r}.json").read_text("utf-8"))
-            for r in {q.report.name for q in asked}
-        ]
-        seconds[parser] = {
-            "pages": sum(len(s["pages"]) for s in spent),
-            "seconds_per_page": round(sum(s["seconds"] for s in spent) / sum(len(s["pages"]) for s in spent), 3),
-            "pages_without_text": sum(not page.strip() for s in spent for page in s["pages"]),
-        }
-        print(method, table[method], seconds[parser], flush=True)
-    save(name, "search", {"asked": len(asked), "all_evidence_pages_found": table, "parsing": seconds})
+                row["found"][method][by] = set(question.evidence) <= {p.page for p in found}
+        for report in {q.report.name for q in asked}:
+            kept = json.loads((config.CACHE / "pages" / parser / f"{report}.json").read_text("utf-8"))
+            empty = sum(not page.strip() for page in kept["pages"])
+            parsing.setdefault(parser, {})[report] = {
+                "pages": len(kept["pages"]),
+                "seconds": kept["seconds"],
+                "without_text": empty,
+            }
+        print(method, flush=True)
+    save(name, "search" + end, {"summary": search_summary(rows, parsing), "rows": rows, "parsing": parsing})
+
+
+def join(name: str) -> None:
+    """Put the slices of every part together again and count anew."""
+    slices: dict[str, list[dict]] = {}
+    for path in sorted(RESULTS.glob(f"{name}_*.*of*.json")):
+        slices.setdefault(path.name.split(".")[0], []).append(json.loads(path.read_text("utf-8")))
+        path.unlink()
+    order = [q.id for q in load(name)]
+    for part, bodies in slices.items():
+        rows = sorted((row for body in bodies for row in body["rows"]), key=lambda row: order.index(row["id"]))
+        assert len(rows) == len({row["id"] for row in rows}), f"{part}: a question was measured twice"
+        config.LLM_MODEL = bodies[0]["model"]
+        if part.endswith("_search"):
+            parsing = {
+                p: {k: v for body in bodies for k, v in body["parsing"][p].items()} for p in bodies[0]["parsing"]
+            }
+            body = {"summary": search_summary(rows, parsing), "rows": rows, "parsing": parsing}
+        else:
+            body = count(rows) | {"rows": rows}
+        save(name, part.removeprefix(f"{name}_"), body)
+        print(part, len(rows), json.dumps(body["summary"]))
 
 
 def main() -> None:
@@ -170,14 +196,23 @@ def main() -> None:
     parser.add_argument("part")
     parser.add_argument("--set", default="test", choices=["test", "dev"])
     parser.add_argument("--first", type=int, help="only the first n questions")
+    parser.add_argument("--slice", help="for example 1/3: the first third of the questions")
     options = parser.parse_args()
+    if options.part == "join":
+        return join(options.set)
     questions = load(options.set)[: options.first]
     if options.part == "plan":
         return make_plans(options.set, questions)
     plans = json.loads((RESULTS / f"{options.set}_plan.json").read_text("utf-8"))["plans"]
+    given, end = others(questions) if options.part == "wrong_report" else [q.report for q in questions], ""
+    if options.slice:  # questions about the same report stay together, so that it is parsed only once
+        n, of = map(int, options.slice.split("/"))
+        pairs = sorted(zip(questions, given, strict=True), key=lambda pair: pair[1].name)
+        pairs = pairs[len(pairs) * (n - 1) // of : len(pairs) * n // of]
+        questions, given, end = [q for q, _ in pairs], [r for _, r in pairs], f".{n}of{of}"
     if options.part == "search":
-        return search_only(options.set, questions, plans)
-    answer_all(options.set, options.part, questions, plans)
+        return search_only(options.set, questions, plans, end)
+    answer_all(options.set, options.part, questions, given, plans, end)
 
 
 if __name__ == "__main__":

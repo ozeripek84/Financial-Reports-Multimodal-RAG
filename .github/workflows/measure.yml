@@ -1,6 +1,6 @@
 name: measure
 
-# Started by hand. Every part runs on its own machine; the results are downloaded and committed.
+# Started by hand. Every slice of every part runs on its own machine; the joined results are downloaded and committed.
 on:
   workflow_dispatch:
     inputs:
@@ -13,6 +13,9 @@ on:
       parts:
         description: parts of evals/run.py, as a JSON list
         default: '["plain", "layout", "cut", "whole", "direct_plain", "direct_whole", "wrong_report", "shuffled", "search"]'
+      slices:
+        description: how the questions are divided, as a JSON list
+        default: '["1/3", "2/3", "3/3"]'
 
 permissions:
   contents: read
@@ -46,6 +49,7 @@ jobs:
       fail-fast: false
       matrix:
         part: ${{ fromJSON(inputs.parts) }}
+        slice: ${{ fromJSON(inputs.slices) }}
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2
@@ -55,7 +59,7 @@ jobs:
             data
             .cache/pages
             .cache/models
-          key: reports-${{ inputs.set }}-${{ matrix.part }}-${{ hashFiles('src/finreport/parse.py') }}
+          key: reports-${{ inputs.set }}-${{ matrix.part }}-${{ matrix.slice }}-${{ hashFiles('src/finreport/parse.py') }}
       - uses: actions/download-artifact@v8
         with:
           name: plan
@@ -65,9 +69,27 @@ jobs:
         with:
           model: ${{ inputs.model }}
       - run: uv sync --locked
-      - run: uv run python evals/run.py ${{ matrix.part }} --set ${{ inputs.set }}
+      - run: uv run python evals/run.py ${{ matrix.part }} --set ${{ inputs.set }} --slice ${{ matrix.slice }}
       - if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: ${{ matrix.part }}
-          path: evals/results/${{ inputs.set }}_${{ matrix.part }}.json
+          name: slice-${{ matrix.part }}-${{ strategy.job-index }}
+          path: evals/results/${{ inputs.set }}_${{ matrix.part }}.*of*.json
+
+  join:
+    needs: part
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: actions/download-artifact@v8
+        with:
+          path: evals/results
+          merge-multiple: true
+      - run: uv sync --locked
+      - run: uv run python evals/run.py join --set ${{ inputs.set }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: results
+          path: evals/results/${{ inputs.set }}_*.json

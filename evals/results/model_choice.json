@@ -1,0 +1,33 @@
+{
+ "what": "three local models on the 22 questions of dev.jsonl, first version of the program; the best one was kept",
+ "date": "2026-12-24",
+ "rows": [
+  {
+   "model": "qwen3.5:4b",
+   "right": 10,
+   "wrong": 1,
+   "not_found": 9,
+   "refused": 2,
+   "invented": 0,
+   "seconds": 253.1
+  },
+  {
+   "model": "granite4.1:3b",
+   "right": 7,
+   "wrong": 1,
+   "not_found": 12,
+   "refused": 2,
+   "invented": 0,
+   "seconds": 86.3
+  },
+  {
+   "model": "qwen3.5:2b",
+   "right": 2,
+   "wrong": 1,
+   "not_found": 17,
+   "refused": 2,
+   "invented": 0,
+   "seconds": 128.7
+  }
+ ]
+}

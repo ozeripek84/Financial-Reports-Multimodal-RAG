@@ -1,4 +1,8 @@
-"""Search with Qdrant, in a folder on this computer: by words and by meaning, inside one report."""
+"""Search with Qdrant, in a folder on this computer: by words and by meaning, inside one report.
+
+Every report is a collection of its own. In a shared collection the weight of a word would depend on which other
+reports happen to be there, and the same question could get different passages on different days.
+"""
 
 import re
 import uuid
@@ -16,7 +20,7 @@ MEANING, WORDS = "BAAI/bge-small-en-v1.5", "Qdrant/bm25"
 
 
 class Index:
-    """One collection per way of parsing. A report is parsed and added when it is needed for the first time."""
+    """One folder per way of parsing. A report is parsed and added when it is needed for the first time."""
 
     def __init__(self, method: str = "whole", folder=None, describe=None) -> None:
         """`describe` turns the picture of a page into text; without it charts are not searched."""
@@ -25,27 +29,24 @@ class Index:
         options = {"cache_dir": str(config.CACHE / "models"), "threads": config.THREADS}
         self.meaning, self.words = TextEmbedding(MEANING, **options), SparseTextEmbedding(WORDS, **options)
         self.db = QdrantClient(path=str(folder or config.CACHE / "qdrant" / method))
-        if not self.db.collection_exists(method):
-            self.db.create_collection(
-                method,
-                vectors_config={
-                    "meaning": models.VectorParams(
-                        size=self.db.get_embedding_size(MEANING), distance=models.Distance.COSINE
-                    )
-                },
-                sparse_vectors_config={"words": models.SparseVectorParams(modifier=models.Modifier.IDF)},
-            )
 
     def add(self, report: Report) -> None:
-        if self.db.count(self.method, count_filter=within(report.name)).count:
+        if self.db.collection_exists(report.name) and self.db.count(report.name).count:
             return
         found = pieces(report, self.method)
         if self.describe:
             found += figures(report, self.describe)
         meaning = self.meaning.embed([gist(p) for p in found], batch_size=16)
         words = self.words.embed([p.text for p in found])
+        if not self.db.collection_exists(report.name):
+            width = self.db.get_embedding_size(MEANING)
+            self.db.create_collection(
+                report.name,
+                vectors_config={"meaning": models.VectorParams(size=width, distance=models.Distance.COSINE)},
+                sparse_vectors_config={"words": models.SparseVectorParams(modifier=models.Modifier.IDF)},
+            )
         self.db.upsert(
-            self.method,
+            report.name,
             [
                 models.PointStruct(
                     id=str(uuid.uuid5(uuid.NAMESPACE_URL, piece.id)),
@@ -62,9 +63,9 @@ class Index:
             vectors["meaning"] = next(iter(self.meaning.query_embed(query))).tolist()
         if self.by != "meaning":
             vectors["words"] = models.SparseVector(**next(iter(self.words.query_embed(query))).as_object())
-        lists = [models.Prefetch(query=v, using=name, limit=30, filter=within(report)) for name, v in vectors.items()]
+        lists = [models.Prefetch(query=v, using=name, limit=30) for name, v in vectors.items()]
         fusion = models.FusionQuery(fusion=models.Fusion.RRF)
-        hits = self.db.query_points(self.method, prefetch=lists, query=fusion, limit=limit)
+        hits = self.db.query_points(report, prefetch=lists, query=fusion, limit=limit)
         return [Piece(**hit.payload) for hit in hits.points]
 
     def gather(self, report: str, queries: list[str], limit: int | None = None) -> list[Piece]:
@@ -80,10 +81,6 @@ class Index:
                         chosen[hits[rank].id] = hits[rank]
                         budget -= length
         return list(chosen.values())
-
-
-def within(report: str) -> models.Filter:
-    return models.Filter(must=[models.FieldCondition(key="report", match=models.MatchValue(value=report))])
 
 
 def gist(piece: Piece) -> str:

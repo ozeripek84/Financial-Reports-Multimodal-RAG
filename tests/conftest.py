@@ -89,6 +89,11 @@ def plan(*items, formula="a", unit="ratio", decimals=2, company="Acme") -> dict:
     return {"company": company, "items": items, "formula": formula, "unit": unit, "decimals": decimals}
 
 
+def read(*values: dict) -> dict:
+    """What the model returns: one entry per item."""
+    return {v["id"]: {k: x for k, x in v.items() if k != "id"} for v in values}
+
+
 def value(id, row, printed, column="2015", scale="thousands", passage=1, found=True) -> dict:
     return {
         "id": id,

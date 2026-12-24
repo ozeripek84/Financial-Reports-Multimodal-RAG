@@ -68,7 +68,7 @@ def calculate(formula: str, values: dict[str, float]) -> float:
         raise ValueError(f"not allowed in a formula: {ast.unparse(node)}")
 
     try:
-        result = walk(ast.parse(formula.strip(), mode="eval"))
+        result = walk(ast.parse(re.sub(r"[{}]", "", formula).strip(), mode="eval"))
     except (SyntaxError, ZeroDivisionError, OverflowError) as error:
         raise ValueError(f"cannot calculate {formula!r}: {error}") from error
     if isinstance(result, complex) or not math.isfinite(result):

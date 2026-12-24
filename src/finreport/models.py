@@ -24,7 +24,8 @@ class Compatible:
             timeout=1800 if local else 120,
         )
         # Small local models think for minutes on a processor; the task here is to look something up.
-        self.options = {"reasoning_effort": "none", "temperature": 0} if local else {}
+        # The limit stops a model that repeats itself: the longest right answer has about 600 tokens.
+        self.options = {"reasoning_effort": "none", "temperature": 0, "max_tokens": 2000} if local else {}
 
     def ask(self, system: str, user: str, form: dict) -> tuple[dict, int, int]:
         reply = self.client.chat.completions.create(

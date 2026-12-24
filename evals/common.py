@@ -87,5 +87,23 @@ def summary(rows: list[dict], key: str = "outcome") -> dict:
     }
 
 
+def search_summary(rows: list[dict], parsing: dict) -> dict:
+    found = {
+        method: {by: sum(row["found"][method][by] for row in rows) for by in ways}
+        for method, ways in rows[0]["found"].items()
+    }
+    speed = {}
+    for parser, reports_ in parsing.items():
+        pages = sum(r["pages"] for r in reports_.values())
+        seconds = sum(r["seconds"] for r in reports_.values())
+        speed[parser] = {
+            "reports": len(reports_),
+            "pages": pages,
+            "seconds_per_page": round(seconds / pages, 3),
+            "without_text": sum(r["without_text"] for r in reports_.values()),
+        }
+    return {"asked": len(rows), "all_evidence_pages_found": found, "parsing": speed}
+
+
 def median(values) -> float:
     return round(statistics.median([*values, 0] if not (values := list(values)) else values), 1)
