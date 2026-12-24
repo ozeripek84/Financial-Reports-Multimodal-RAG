@@ -23,12 +23,14 @@ List each line item that has to be looked up, once per fiscal year, with the nam
 statements and the statement it is in. Give each one a short id (a, b, c, ...).
 Then write the formula with these ids, using only + - * / ** and brackets.
 - If the question asks for one amount that is printed in the report, use one item and a formula with only its id.
-- If the question defines a term, follow its definition exactly and use its names for the items.
+- If the question defines a term, follow its definition exactly. Take the names of the items from it word for word, and
+  keep a name together when it contains "and".
 - Averages, ratios and margins are not printed in the report. List the amounts they are made of.
 - An average between two years needs the item of both years: (a + b) / 2.
 - An average of a ratio over three years is the average of the three ratios: (a / b + c / d + e / f) / 3.
 - A change in percent from one year to the next is b / a - 1. A margin in percent is a / b.
 - A yearly growth rate (CAGR) over n years is (b / a) ** (1 / n) - 1.
+- Amounts keep their sign: a loss is already a negative number.
 - Never multiply by 100 and never convert units: that is done later.
 unit is the unit the answer is asked in; decimals is the number of decimals it is asked in."""
 
@@ -168,7 +170,7 @@ class Reader:
         return answer
 
     def plan(self, question: str, answer: Answer) -> dict:
-        return self.call(PLAN, f"Question: {question}", PLAN_FORM, answer)
+        return settle(self.call(PLAN, f"Question: {question}", PLAN_FORM, answer))
 
     def collect(self, question: str, report: Report, plan: dict) -> list[Piece]:
         self.index.add(report)
@@ -208,6 +210,29 @@ class Reader:
 
 class NotFound(Exception):
     pass
+
+
+def settle(plan: dict) -> dict:
+    """Put right what a small model often gets wrong in a plan, without knowing the question."""
+    items, formula = [], plan["formula"]
+    for item in plan["items"]:
+        if not re.search(rf"\b{re.escape(item['id'])}\b", formula):
+            continue  # looked up for nothing, and one more way to end in "not found"
+        years = sorted({int(year) for year in re.findall(r"\b20\d\d\b", item["name"].replace("FY", " "))})
+        name = re.sub(
+            r"\s*(?:\b(?:between|from|for|in|of)\s+)?\b(?:FY ?)?20\d\d\b(?: and| to| -)?", "", item["name"]
+        ).strip()
+        if average := re.match(r"average (?!.*\bper\b)", name, re.I):  # no statement prints an average of two years
+            first, last = (years[0], years[-1]) if len(years) > 1 else (item["fiscal_year"] - 1, item["fiscal_year"])
+            pair = [
+                item | {"id": f"{item['id']}_{y}", "name": name[average.end() :], "fiscal_year": y}
+                for y in (first, last)
+            ]
+            items += pair
+            formula = re.sub(rf"\b{re.escape(item['id'])}\b", f"(({pair[0]['id']} + {pair[1]['id']}) / 2)", formula)
+        else:
+            items.append(item | {"name": name or item["name"]})
+    return plan | {"items": items, "formula": formula}
 
 
 def queries(plan: dict) -> list[str]:
@@ -308,8 +333,8 @@ def cell(text: str, found: dict, year: int) -> str | None:
 
 
 def similar(printed: str, said: str) -> bool:
-    """The same name but for what is in brackets or after a dash: "Inventories" and "Inventories (Note 5)"."""
-    a, b = (letters(re.sub(r"\(.*?\)|\s[-–—]\s.*", "", name)) for name in (printed, said))
+    """The same name but for "Total" and for what is in brackets or after a dash: "Inventories (Note 5)"."""
+    a, b = (letters(re.sub(r"^\W*total\b|\(.*?\)|\s[-–—]\s.*", "", name, flags=re.I)) for name in (printed, said))
     return bool(a) and a == b
 
 

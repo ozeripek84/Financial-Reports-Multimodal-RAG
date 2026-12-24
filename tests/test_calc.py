@@ -32,6 +32,7 @@ def test_formula():
     assert calc.calculate("(b / a) ** (1 / 2) - 1", {"a": 100, "b": 121}) == pytest.approx(0.1)
     assert calc.calculate("-a", {"a": 1}) == -1
     assert calc.calculate("{a} / {b}", {"a": 1, "b": 2}) == 0.5
+    assert calc.calculate("pow(b / a, 1 / 2) - 1", {"a": 4, "b": 9}) == 0.5
 
 
 @pytest.mark.parametrize(

@@ -1,5 +1,6 @@
 """Measure. Every part writes evals/results/<set>_<part>.json; parts can run on different machines.
 
+uv run python evals/run.py all                  everything below, one after the other
 uv run python evals/run.py plan                 what has to be looked up, and the formula: the same for all methods
 uv run python evals/run.py plain                one way of parsing: plain | layout | cut | whole
 uv run python evals/run.py direct_plain         the model also calculates: direct_plain | direct_whole
@@ -191,28 +192,36 @@ def join(name: str) -> None:
         print(part, len(rows), json.dumps(body["summary"]))
 
 
+def measure(part: str, name: str, first: int | None = None, piece: str | None = None) -> None:
+    questions = load(name)[:first]
+    if part == "plan":
+        return make_plans(name, questions)
+    plans = json.loads((RESULTS / f"{name}_plan.json").read_text("utf-8"))["plans"]
+    given, end = others(questions) if part == "wrong_report" else [q.report for q in questions], ""
+    if piece:  # questions about the same report stay together, so that it is parsed only once
+        n, of = map(int, piece.split("/"))
+        pairs = sorted(zip(questions, given, strict=True), key=lambda pair: pair[1].name)
+        pairs = pairs[len(pairs) * (n - 1) // of : len(pairs) * n // of]
+        questions, given, end = [q for q, _ in pairs], [r for _, r in pairs], f".{n}of{of}"
+    if part == "search":
+        return search_only(name, questions, plans, end)
+    answer_all(name, part, questions, given, plans, end)
+
+
+PARTS = ["plan", *METHODS, "direct_plain", "direct_whole", "wrong_report", "shuffled", "search"]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("part")
+    parser.add_argument("part", choices=[*PARTS, "all", "join"])
     parser.add_argument("--set", default="test", choices=["test", "dev"])
     parser.add_argument("--first", type=int, help="only the first n questions")
     parser.add_argument("--slice", help="for example 1/3: the first third of the questions")
     options = parser.parse_args()
     if options.part == "join":
         return join(options.set)
-    questions = load(options.set)[: options.first]
-    if options.part == "plan":
-        return make_plans(options.set, questions)
-    plans = json.loads((RESULTS / f"{options.set}_plan.json").read_text("utf-8"))["plans"]
-    given, end = others(questions) if options.part == "wrong_report" else [q.report for q in questions], ""
-    if options.slice:  # questions about the same report stay together, so that it is parsed only once
-        n, of = map(int, options.slice.split("/"))
-        pairs = sorted(zip(questions, given, strict=True), key=lambda pair: pair[1].name)
-        pairs = pairs[len(pairs) * (n - 1) // of : len(pairs) * n // of]
-        questions, given, end = [q for q, _ in pairs], [r for _, r in pairs], f".{n}of{of}"
-    if options.part == "search":
-        return search_only(options.set, questions, plans, end)
-    answer_all(options.set, options.part, questions, given, plans, end)
+    for part in PARTS if options.part == "all" else [options.part]:
+        measure(part, options.set, options.first, options.slice)
 
 
 if __name__ == "__main__":

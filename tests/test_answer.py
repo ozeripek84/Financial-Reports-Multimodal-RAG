@@ -1,7 +1,7 @@
 import pytest
 from conftest import BALANCE, REPORT, FakeModel, plan, read, value
 
-from finreport.answer import Reader, cell, same_company
+from finreport.answer import Reader, cell, same_company, settle
 from finreport.index import Index
 from finreport.parse import Piece
 
@@ -64,6 +64,7 @@ def test_notes_after_the_name_of_a_row():
     assert cell(text, value("a", "Taxes on income", "$3,784"), 2015) == "3,784"
     assert cell(text, value("a", "Provision", "3,784", column="Taxes on income"), 2015) == "3,784"
     assert cell(text, value("a", "Taxes on income", "3,999"), 2015) is None
+    assert cell("|Total taxes on income|3,784|", value("a", "Taxes on income", "3,784"), 2015) == "3,784"
     assert cell("|Taxes on income, not yet paid|3,784|", value("a", "Taxes on income", "3,784"), 2015) is None
 
 
@@ -71,6 +72,28 @@ def test_the_unit_comes_from_the_passage_and_not_from_the_model():
     said = value("a", "Total current assets", "4,821,892", scale="millions")
     assert ask(plan(ASSETS, unit="USD billions"), said).text == "$4.82 billions"
     assert ask(plan(ASSETS, unit="USD billions"), said, checks=False).text == "$4,821.89 billions"
+
+
+def test_a_plan_is_put_right():
+    average = plan(
+        ("a", "Average inventory between FY2021 and FY2022", 2022),
+        ("b", "FY2022 Cost of products sold", 2022),
+        ("c", "Total assets", 2022),
+        formula="365 * a / b",
+    )
+    settled = settle(average)
+    assert settled["formula"] == "365 * ((a_2021 + a_2022) / 2) / b"  # and c is not looked up: nothing needs it
+    assert [(i["name"], i["fiscal_year"]) for i in settled["items"]] == [
+        ("inventory", 2021),
+        ("inventory", 2022),
+        ("Cost of products sold", 2022),
+    ]
+    assert [i["fiscal_year"] for i in settle(plan(("x", "Average total assets", 2019), formula="x"))["items"]] == [
+        2018,
+        2019,
+    ]
+    price = plan(("a", "Average price paid per share", 2019))
+    assert settle(price) == price
 
 
 def test_report_of_another_company():

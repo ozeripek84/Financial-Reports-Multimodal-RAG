@@ -60,6 +60,8 @@ def calculate(formula: str, values: dict[str, float]) -> float:
                 return values[node.id]
             case ast.UnaryOp(op=ast.USub()):
                 return -walk(node.operand)
+            case ast.Call(func=ast.Name(id="pow"), args=[base, exponent], keywords=[]):
+                return walk(ast.BinOp(base, ast.Pow(), exponent))
             case ast.BinOp() if type(node.op) in OPERATORS:
                 left, right = walk(node.left), walk(node.right)
                 if isinstance(node.op, ast.Pow) and abs(right) > 10:
