@@ -1,0 +1,45 @@
+[project]
+name = "finreport-rag"
+version = "0.1.0"
+description = "Answers number questions from annual reports: tables stay whole, the model only reads, Python calculates, every number has its page."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25",
+    "fastembed>=0.10",
+    "httpx>=0.28",
+    "openai>=3.76",
+    "pdfplumber>=0.11.11",
+    "pymupdf4llm>=2.3",
+    "pypdf>=7.4",
+    "pypdfium2>=5.15",
+    "python-dotenv>=1.1",
+    "qdrant-client>=1.21",
+]
+
+[project.urls]
+Repository = "https://github.com/ozeripek84/Financial-Reports-Multimodal-RAG"
+
+[project.scripts]
+finreport = "finreport.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9", "ruff>=0.17"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finreport"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["evals"]

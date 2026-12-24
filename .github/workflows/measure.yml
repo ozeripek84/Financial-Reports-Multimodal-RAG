@@ -1,0 +1,73 @@
+name: measure
+
+# Started by hand. Every part runs on its own machine; the results are downloaded and committed.
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: test, or dev for trying things
+        default: test
+      model:
+        description: a model in Ollama
+        default: qwen3.5:4b
+      parts:
+        description: parts of evals/run.py, as a JSON list
+        default: '["plain", "layout", "cut", "whole", "direct_plain", "direct_whole", "wrong_report", "shuffled", "search"]'
+
+permissions:
+  contents: read
+
+env:
+  LLM_MODEL: ${{ inputs.model }}
+  OLLAMA_CONTEXT_LENGTH: 16384
+  OLLAMA_KEEP_ALIVE: 60m
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: ./.github/actions/model
+        with:
+          model: ${{ inputs.model }}
+      - run: uv sync --locked
+      - run: uv run python evals/run.py plan --set ${{ inputs.set }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: plan
+          path: evals/results/*_plan.json
+
+  part:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.parts) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: actions/cache@v6
+        with:
+          path: |
+            data
+            .cache/pages
+            .cache/models
+          key: reports-${{ inputs.set }}-${{ matrix.part }}-${{ hashFiles('src/finreport/parse.py') }}
+      - uses: actions/download-artifact@v7
+        with:
+          name: plan
+          path: evals/results
+      - if: matrix.part != 'search'
+        uses: ./.github/actions/model
+        with:
+          model: ${{ inputs.model }}
+      - run: uv sync --locked
+      - run: uv run python evals/run.py ${{ matrix.part }} --set ${{ inputs.set }}
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.part }}
+          path: evals/results/${{ inputs.set }}_${{ matrix.part }}.json
