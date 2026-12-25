@@ -48,6 +48,8 @@ def test_descriptions_of_charts_are_searched(folder):
     assert len(seen) == 1 and seen[0].startswith(b"\x89PNG")  # only the page with the chart
     found = index.search(REPORT.name, "bar chart sales by year")
     assert any(p.kind == "figure" and p.page == 3 for p in found)
+    always = index.gather(REPORT.name, ["total assets"])  # also for a question whose words are elsewhere
+    assert any(p.kind == "figure" for p in always) and any(p.kind != "figure" for p in always)
 
 
 def test_a_page_without_a_chart_adds_nothing(folder):

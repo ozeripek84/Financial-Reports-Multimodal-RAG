@@ -57,21 +57,29 @@ class Index:
             ],
         )
 
-    def search(self, report: str, query: str, limit: int = 10) -> list[Piece]:
+    def search(self, report: str, query: str, limit: int = 10, kind: str = "") -> list[Piece]:
         vectors = {}
         if self.by != "words":
             vectors["meaning"] = next(iter(self.meaning.query_embed(query))).tolist()
         if self.by != "meaning":
             vectors["words"] = models.SparseVector(**next(iter(self.words.query_embed(query))).as_object())
-        lists = [models.Prefetch(query=v, using=name, limit=30) for name, v in vectors.items()]
+        only = models.Filter(must=[models.FieldCondition(key="kind", match=models.MatchValue(value=kind))])
+        lists = [
+            models.Prefetch(query=v, using=name, limit=30, filter=only if kind else None) for name, v in vectors.items()
+        ]
         fusion = models.FusionQuery(fusion=models.Fusion.RRF)
         hits = self.db.query_points(report, prefetch=lists, query=fusion, limit=limit)
         return [Piece(**hit.payload) for hit in hits.points]
 
     def gather(self, report: str, queries: list[str], limit: int | None = None) -> list[Piece]:
-        """The best pieces for several queries, taken in turns until the model's reading budget is full."""
+        """The best pieces for several queries, taken in turns until the model's reading budget is full.
+
+        With charts on, the best description of a picture always comes along: a few of them lose against hundreds of
+        passages that use the same words."""
         budget = limit or config.CONTEXT_CHARS
         lists = [self.search(report, query) for query in dict.fromkeys(queries)]
+        if self.describe:
+            lists.insert(0, self.search(report, queries[0], 1, "figure"))
         chosen: dict[str, Piece] = {}
         for rank in range(max(map(len, lists), default=0)):
             for hits in lists:
