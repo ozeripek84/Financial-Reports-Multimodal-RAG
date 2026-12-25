@@ -1,0 +1,1971 @@
+{
+ "set": "test",
+ "part": "search",
+ "date": "2026-12-25",
+ "model": "qwen3.5:4b",
+ "summary": {
+  "asked": 50,
+  "all_evidence_pages_found": {
+   "plain": {
+    "words": 22,
+    "meaning": 40,
+    "both": 41
+   },
+   "layout": {
+    "words": 21,
+    "meaning": 40,
+    "both": 37
+   },
+   "cut": {
+    "words": 23,
+    "meaning": 30,
+    "both": 31
+   },
+   "whole": {
+    "words": 19,
+    "meaning": 38,
+    "both": 33
+   }
+  },
+  "parsing": {
+   "pypdf": {
+    "reports": 44,
+    "pages": 7325,
+    "seconds_per_page": 0.023,
+    "without_text": 61
+   },
+   "pdfplumber": {
+    "reports": 44,
+    "pages": 7325,
+    "seconds_per_page": 0.094,
+    "without_text": 61
+   },
+   "pymupdf4llm": {
+    "reports": 44,
+    "pages": 7325,
+    "seconds_per_page": 0.196,
+    "without_text": 124
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "03029",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04672",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "02987",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "07966",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "04735",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "07507",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03856",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "10420",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "06655",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "08135",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "08286",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03882",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "03069",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "05718",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04254",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "02608",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04417",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04660",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03838",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "07661",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "10285",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "03473",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "09724",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "06272",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "10130",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "02981",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04209",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "05915",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "04103",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03471",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04854",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "10136",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": true,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "10499",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "04412",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "03031",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03718",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04171",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03849",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "04700",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04458",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03282",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04302",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03531",
+   "found": {
+    "plain": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": true,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04080",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "cut": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04980",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "03620",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "04481",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    }
+   }
+  },
+  {
+   "id": "06247",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "04784",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    },
+    "layout": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    },
+    "cut": {
+     "words": true,
+     "meaning": false,
+     "both": true
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": true
+    }
+   }
+  },
+  {
+   "id": "06741",
+   "found": {
+    "plain": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "layout": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "cut": {
+     "words": false,
+     "meaning": false,
+     "both": false
+    },
+    "whole": {
+     "words": false,
+     "meaning": true,
+     "both": false
+    }
+   }
+  }
+ ],
+ "parsing": {
+  "pypdf": {
+   "AES_2022_10K": {
+    "pages": 257,
+    "seconds": 12.0,
+    "without_text": 2
+   },
+   "ACTIVISIONBLIZZARD_2019_10K": {
+    "pages": 198,
+    "seconds": 6.3,
+    "without_text": 0
+   },
+   "AMD_2015_10K": {
+    "pages": 215,
+    "seconds": 7.7,
+    "without_text": 0
+   },
+   "AMCOR_2020_10K": {
+    "pages": 195,
+    "seconds": 3.5,
+    "without_text": 10
+   },
+   "ADOBE_2015_10K": {
+    "pages": 116,
+    "seconds": 1.6,
+    "without_text": 0
+   },
+   "ADOBE_2017_10K": {
+    "pages": 107,
+    "seconds": 1.5,
+    "without_text": 0
+   },
+   "AMAZON_2017_10K": {
+    "pages": 85,
+    "seconds": 0.9,
+    "without_text": 0
+   },
+   "3M_2018_10K": {
+    "pages": 160,
+    "seconds": 9.8,
+    "without_text": 0
+   },
+   "AMAZON_2019_10K": {
+    "pages": 83,
+    "seconds": 0.8,
+    "without_text": 0
+   },
+   "ADOBE_2016_10K": {
+    "pages": 112,
+    "seconds": 1.5,
+    "without_text": 0
+   },
+   "COCACOLA_2021_10K": {
+    "pages": 183,
+    "seconds": 6.7,
+    "without_text": 0
+   },
+   "AMERICANWATERWORKS_2021_10K": {
+    "pages": 181,
+    "seconds": 1.5,
+    "without_text": 4
+   },
+   "COCACOLA_2022_10K": {
+    "pages": 183,
+    "seconds": 7.0,
+    "without_text": 0
+   },
+   "BLOCK_2016_10K": {
+    "pages": 121,
+    "seconds": 1.1,
+    "without_text": 0
+   },
+   "BESTBUY_2019_10K": {
+    "pages": 107,
+    "seconds": 0.9,
+    "without_text": 2
+   },
+   "BESTBUY_2017_10K": {
+    "pages": 109,
+    "seconds": 1.0,
+    "without_text": 1
+   },
+   "AMERICANWATERWORKS_2020_10K": {
+    "pages": 152,
+    "seconds": 1.6,
+    "without_text": 0
+   },
+   "COCACOLA_2017_10K": {
+    "pages": 197,
+    "seconds": 10.4,
+    "without_text": 0
+   },
+   "BOEING_2018_10K": {
+    "pages": 136,
+    "seconds": 1.4,
+    "without_text": 0
+   },
+   "CORNING_2020_10K": {
+    "pages": 138,
+    "seconds": 1.8,
+    "without_text": 0
+   },
+   "BLOCK_2020_10K": {
+    "pages": 158,
+    "seconds": 1.4,
+    "without_text": 0
+   },
+   "COSTCO_2021_10K": {
+    "pages": 76,
+    "seconds": 4.6,
+    "without_text": 0
+   },
+   "GENERALMILLS_2019_10K": {
+    "pages": 140,
+    "seconds": 2.8,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2020_10K": {
+    "pages": 132,
+    "seconds": 10.3,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2021_10K": {
+    "pages": 136,
+    "seconds": 10.7,
+    "without_text": 0
+   },
+   "CORNING_2021_10K": {
+    "pages": 125,
+    "seconds": 3.4,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2022_10K": {
+    "pages": 130,
+    "seconds": 6.1,
+    "without_text": 0
+   },
+   "CVSHEALTH_2018_10K": {
+    "pages": 392,
+    "seconds": 4.0,
+    "without_text": 2
+   },
+   "GENERALMILLS_2022_10K": {
+    "pages": 127,
+    "seconds": 9.4,
+    "without_text": 8
+   },
+   "KRAFTHEINZ_2019_10K": {
+    "pages": 152,
+    "seconds": 11.2,
+    "without_text": 0
+   },
+   "GENERALMILLS_2020_10K": {
+    "pages": 127,
+    "seconds": 5.8,
+    "without_text": 0
+   },
+   "WALMART_2018_10K": {
+    "pages": 304,
+    "seconds": 2.0,
+    "without_text": 1
+   },
+   "WALMART_2020_10K": {
+    "pages": 170,
+    "seconds": 1.4,
+    "without_text": 1
+   },
+   "PEPSICO_2022_10K": {
+    "pages": 503,
+    "seconds": 2.9,
+    "without_text": 0
+   },
+   "NIKE_2021_10K": {
+    "pages": 109,
+    "seconds": 0.8,
+    "without_text": 0
+   },
+   "MGMRESORTS_2020_10K": {
+    "pages": 150,
+    "seconds": 1.6,
+    "without_text": 0
+   },
+   "NETFLIX_2017_10K": {
+    "pages": 73,
+    "seconds": 0.6,
+    "without_text": 0
+   },
+   "NETFLIX_2015_10K": {
+    "pages": 72,
+    "seconds": 0.5,
+    "without_text": 0
+   },
+   "NIKE_2019_10K": {
+    "pages": 104,
+    "seconds": 1.0,
+    "without_text": 0
+   },
+   "PEPSICO_2021_10K": {
+    "pages": 549,
+    "seconds": 2.3,
+    "without_text": 0
+   },
+   "MGMRESORTS_2018_10K": {
+    "pages": 188,
+    "seconds": 2.5,
+    "without_text": 1
+   },
+   "MICROSOFT_2016_10K": {
+    "pages": 121,
+    "seconds": 1.4,
+    "without_text": 0
+   },
+   "NIKE_2018_10K": {
+    "pages": 97,
+    "seconds": 1.3,
+    "without_text": 0
+   },
+   "WALMART_2019_10K": {
+    "pages": 155,
+    "seconds": 1.2,
+    "without_text": 29
+   }
+  },
+  "pdfplumber": {
+   "AES_2022_10K": {
+    "pages": 257,
+    "seconds": 38.4,
+    "without_text": 2
+   },
+   "ACTIVISIONBLIZZARD_2019_10K": {
+    "pages": 198,
+    "seconds": 21.9,
+    "without_text": 0
+   },
+   "AMD_2015_10K": {
+    "pages": 215,
+    "seconds": 26.6,
+    "without_text": 0
+   },
+   "AMCOR_2020_10K": {
+    "pages": 195,
+    "seconds": 10.9,
+    "without_text": 10
+   },
+   "ADOBE_2015_10K": {
+    "pages": 116,
+    "seconds": 11.2,
+    "without_text": 0
+   },
+   "ADOBE_2017_10K": {
+    "pages": 107,
+    "seconds": 9.7,
+    "without_text": 0
+   },
+   "AMAZON_2017_10K": {
+    "pages": 85,
+    "seconds": 6.6,
+    "without_text": 0
+   },
+   "3M_2018_10K": {
+    "pages": 160,
+    "seconds": 31.9,
+    "without_text": 0
+   },
+   "AMAZON_2019_10K": {
+    "pages": 83,
+    "seconds": 6.2,
+    "without_text": 0
+   },
+   "ADOBE_2016_10K": {
+    "pages": 112,
+    "seconds": 10.1,
+    "without_text": 0
+   },
+   "COCACOLA_2021_10K": {
+    "pages": 183,
+    "seconds": 20.8,
+    "without_text": 0
+   },
+   "AMERICANWATERWORKS_2021_10K": {
+    "pages": 181,
+    "seconds": 10.5,
+    "without_text": 4
+   },
+   "COCACOLA_2022_10K": {
+    "pages": 183,
+    "seconds": 20.1,
+    "without_text": 0
+   },
+   "BLOCK_2016_10K": {
+    "pages": 121,
+    "seconds": 7.1,
+    "without_text": 0
+   },
+   "BESTBUY_2019_10K": {
+    "pages": 107,
+    "seconds": 6.7,
+    "without_text": 2
+   },
+   "BESTBUY_2017_10K": {
+    "pages": 109,
+    "seconds": 6.0,
+    "without_text": 1
+   },
+   "AMERICANWATERWORKS_2020_10K": {
+    "pages": 152,
+    "seconds": 10.3,
+    "without_text": 0
+   },
+   "COCACOLA_2017_10K": {
+    "pages": 197,
+    "seconds": 29.6,
+    "without_text": 0
+   },
+   "BOEING_2018_10K": {
+    "pages": 136,
+    "seconds": 8.5,
+    "without_text": 0
+   },
+   "CORNING_2020_10K": {
+    "pages": 138,
+    "seconds": 10.8,
+    "without_text": 0
+   },
+   "BLOCK_2020_10K": {
+    "pages": 158,
+    "seconds": 9.0,
+    "without_text": 0
+   },
+   "COSTCO_2021_10K": {
+    "pages": 76,
+    "seconds": 13.8,
+    "without_text": 0
+   },
+   "GENERALMILLS_2019_10K": {
+    "pages": 140,
+    "seconds": 18.1,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2020_10K": {
+    "pages": 132,
+    "seconds": 31.6,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2021_10K": {
+    "pages": 136,
+    "seconds": 32.6,
+    "without_text": 0
+   },
+   "CORNING_2021_10K": {
+    "pages": 125,
+    "seconds": 19.8,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2022_10K": {
+    "pages": 130,
+    "seconds": 14.8,
+    "without_text": 0
+   },
+   "CVSHEALTH_2018_10K": {
+    "pages": 392,
+    "seconds": 39.3,
+    "without_text": 2
+   },
+   "GENERALMILLS_2022_10K": {
+    "pages": 127,
+    "seconds": 27.6,
+    "without_text": 8
+   },
+   "KRAFTHEINZ_2019_10K": {
+    "pages": 152,
+    "seconds": 33.8,
+    "without_text": 0
+   },
+   "GENERALMILLS_2020_10K": {
+    "pages": 127,
+    "seconds": 16.7,
+    "without_text": 0
+   },
+   "WALMART_2018_10K": {
+    "pages": 304,
+    "seconds": 13.8,
+    "without_text": 1
+   },
+   "WALMART_2020_10K": {
+    "pages": 170,
+    "seconds": 9.7,
+    "without_text": 1
+   },
+   "PEPSICO_2022_10K": {
+    "pages": 503,
+    "seconds": 17.9,
+    "without_text": 0
+   },
+   "NIKE_2021_10K": {
+    "pages": 109,
+    "seconds": 6.9,
+    "without_text": 0
+   },
+   "MGMRESORTS_2020_10K": {
+    "pages": 150,
+    "seconds": 10.1,
+    "without_text": 0
+   },
+   "NETFLIX_2017_10K": {
+    "pages": 73,
+    "seconds": 4.2,
+    "without_text": 0
+   },
+   "NETFLIX_2015_10K": {
+    "pages": 72,
+    "seconds": 4.4,
+    "without_text": 0
+   },
+   "NIKE_2019_10K": {
+    "pages": 104,
+    "seconds": 7.2,
+    "without_text": 0
+   },
+   "PEPSICO_2021_10K": {
+    "pages": 549,
+    "seconds": 16.3,
+    "without_text": 0
+   },
+   "MGMRESORTS_2018_10K": {
+    "pages": 188,
+    "seconds": 14.5,
+    "without_text": 1
+   },
+   "MICROSOFT_2016_10K": {
+    "pages": 121,
+    "seconds": 7.1,
+    "without_text": 0
+   },
+   "NIKE_2018_10K": {
+    "pages": 97,
+    "seconds": 8.3,
+    "without_text": 0
+   },
+   "WALMART_2019_10K": {
+    "pages": 155,
+    "seconds": 8.1,
+    "without_text": 29
+   }
+  },
+  "pymupdf4llm": {
+   "AES_2022_10K": {
+    "pages": 257,
+    "seconds": 71.7,
+    "without_text": 2
+   },
+   "ACTIVISIONBLIZZARD_2019_10K": {
+    "pages": 198,
+    "seconds": 45.5,
+    "without_text": 0
+   },
+   "AMD_2015_10K": {
+    "pages": 215,
+    "seconds": 48.2,
+    "without_text": 0
+   },
+   "AMCOR_2020_10K": {
+    "pages": 195,
+    "seconds": 42.5,
+    "without_text": 42
+   },
+   "ADOBE_2015_10K": {
+    "pages": 116,
+    "seconds": 34.4,
+    "without_text": 0
+   },
+   "ADOBE_2017_10K": {
+    "pages": 107,
+    "seconds": 29.9,
+    "without_text": 0
+   },
+   "AMAZON_2017_10K": {
+    "pages": 85,
+    "seconds": 22.8,
+    "without_text": 0
+   },
+   "3M_2018_10K": {
+    "pages": 160,
+    "seconds": 46.6,
+    "without_text": 0
+   },
+   "AMAZON_2019_10K": {
+    "pages": 83,
+    "seconds": 21.6,
+    "without_text": 0
+   },
+   "ADOBE_2016_10K": {
+    "pages": 112,
+    "seconds": 30.8,
+    "without_text": 0
+   },
+   "COCACOLA_2021_10K": {
+    "pages": 183,
+    "seconds": 27.7,
+    "without_text": 0
+   },
+   "AMERICANWATERWORKS_2021_10K": {
+    "pages": 181,
+    "seconds": 26.0,
+    "without_text": 7
+   },
+   "COCACOLA_2022_10K": {
+    "pages": 183,
+    "seconds": 27.8,
+    "without_text": 0
+   },
+   "BLOCK_2016_10K": {
+    "pages": 121,
+    "seconds": 17.9,
+    "without_text": 0
+   },
+   "BESTBUY_2019_10K": {
+    "pages": 107,
+    "seconds": 15.5,
+    "without_text": 2
+   },
+   "BESTBUY_2017_10K": {
+    "pages": 109,
+    "seconds": 15.7,
+    "without_text": 1
+   },
+   "AMERICANWATERWORKS_2020_10K": {
+    "pages": 152,
+    "seconds": 25.7,
+    "without_text": 0
+   },
+   "COCACOLA_2017_10K": {
+    "pages": 197,
+    "seconds": 30.5,
+    "without_text": 0
+   },
+   "BOEING_2018_10K": {
+    "pages": 136,
+    "seconds": 18.6,
+    "without_text": 0
+   },
+   "CORNING_2020_10K": {
+    "pages": 138,
+    "seconds": 21.7,
+    "without_text": 0
+   },
+   "BLOCK_2020_10K": {
+    "pages": 158,
+    "seconds": 22.6,
+    "without_text": 0
+   },
+   "COSTCO_2021_10K": {
+    "pages": 76,
+    "seconds": 20.6,
+    "without_text": 0
+   },
+   "GENERALMILLS_2019_10K": {
+    "pages": 140,
+    "seconds": 45.9,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2020_10K": {
+    "pages": 132,
+    "seconds": 39.7,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2021_10K": {
+    "pages": 136,
+    "seconds": 39.7,
+    "without_text": 0
+   },
+   "CORNING_2021_10K": {
+    "pages": 125,
+    "seconds": 44.1,
+    "without_text": 0
+   },
+   "LOCKHEEDMARTIN_2022_10K": {
+    "pages": 130,
+    "seconds": 37.0,
+    "without_text": 0
+   },
+   "CVSHEALTH_2018_10K": {
+    "pages": 392,
+    "seconds": 97.3,
+    "without_text": 2
+   },
+   "GENERALMILLS_2022_10K": {
+    "pages": 127,
+    "seconds": 35.0,
+    "without_text": 8
+   },
+   "KRAFTHEINZ_2019_10K": {
+    "pages": 152,
+    "seconds": 51.2,
+    "without_text": 0
+   },
+   "GENERALMILLS_2020_10K": {
+    "pages": 127,
+    "seconds": 42.2,
+    "without_text": 0
+   },
+   "WALMART_2018_10K": {
+    "pages": 304,
+    "seconds": 40.0,
+    "without_text": 1
+   },
+   "WALMART_2020_10K": {
+    "pages": 170,
+    "seconds": 24.8,
+    "without_text": 1
+   },
+   "PEPSICO_2022_10K": {
+    "pages": 503,
+    "seconds": 54.9,
+    "without_text": 0
+   },
+   "NIKE_2021_10K": {
+    "pages": 109,
+    "seconds": 17.1,
+    "without_text": 0
+   },
+   "MGMRESORTS_2020_10K": {
+    "pages": 150,
+    "seconds": 22.8,
+    "without_text": 0
+   },
+   "NETFLIX_2017_10K": {
+    "pages": 73,
+    "seconds": 10.8,
+    "without_text": 0
+   },
+   "NETFLIX_2015_10K": {
+    "pages": 72,
+    "seconds": 10.5,
+    "without_text": 0
+   },
+   "NIKE_2019_10K": {
+    "pages": 104,
+    "seconds": 17.1,
+    "without_text": 0
+   },
+   "PEPSICO_2021_10K": {
+    "pages": 549,
+    "seconds": 57.4,
+    "without_text": 0
+   },
+   "MGMRESORTS_2018_10K": {
+    "pages": 188,
+    "seconds": 30.7,
+    "without_text": 1
+   },
+   "MICROSOFT_2016_10K": {
+    "pages": 121,
+    "seconds": 17.4,
+    "without_text": 0
+   },
+   "NIKE_2018_10K": {
+    "pages": 97,
+    "seconds": 17.2,
+    "without_text": 0
+   },
+   "WALMART_2019_10K": {
+    "pages": 155,
+    "seconds": 22.1,
+    "without_text": 57
+   }
+  }
+ }
+}

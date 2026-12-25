@@ -1,0 +1,1641 @@
+{
+ "set": "test",
+ "part": "plan",
+ "date": "2026-12-24",
+ "model": "qwen3.5:4b",
+ "plans": {
+  "03029": {
+   "company": "3M",
+   "items": [
+    {
+     "id": "a",
+     "name": "Capital expenditures",
+     "fiscal_year": 2018,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 410,
+   "tokens_out": 89,
+   "seconds": 31.3
+  },
+  "04672": {
+   "company": "3M",
+   "items": [
+    {
+     "id": "a",
+     "name": "Property, Plant and Equipment",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Accumulated Depreciation",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a - b",
+   "unit": "USD billions",
+   "decimals": 2,
+   "tokens_in": 420,
+   "tokens_out": 141,
+   "seconds": 33.2
+  },
+  "02987": {
+   "company": "Activision Blizzard",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Property, plant and equipment",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Property, plant and equipment",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a / ((b + c) / 2))",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 448,
+   "tokens_out": 194,
+   "seconds": 41.2
+  },
+  "07966": {
+   "company": "Activision Blizzard",
+   "items": [
+    {
+     "id": "a",
+     "name": "Capital expenditures",
+     "fiscal_year": 2017,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Capital expenditures",
+     "fiscal_year": 2018,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "c",
+     "name": "Capital expenditures",
+     "fiscal_year": 2019,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "d",
+     "name": "Revenue",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    },
+    {
+     "id": "e",
+     "name": "Revenue",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "f",
+     "name": "Revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "( (a + b + c) / 3 ) / ( (d + e + f) / 3 )",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 433,
+   "tokens_out": 337,
+   "seconds": 56.8
+  },
+  "04735": {
+   "company": "Adobe",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cash from operations",
+     "fiscal_year": 2015,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Total current liabilities",
+     "fiscal_year": 2015,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 446,
+   "tokens_out": 137,
+   "seconds": 34.7
+  },
+  "07507": {
+   "company": "Adobe",
+   "items": [
+    {
+     "id": "a",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2015,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(b / a) - 1",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 421,
+   "tokens_out": 150,
+   "seconds": 34.7
+  },
+  "03856": {
+   "company": "Adobe",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cash from operations",
+     "fiscal_year": 2017,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Total current liabilities",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 425,
+   "tokens_out": 137,
+   "seconds": 33.7
+  },
+  "10420": {
+   "company": "AES",
+   "items": [
+    {
+     "id": "a",
+     "name": "net income",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "tal assets",
+     "fiscal_year": 2021,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "tal assets",
+     "fiscal_year": 2022,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a / ((b + c) / 2))",
+   "unit": "percent",
+   "decimals": 2,
+   "tokens_in": 444,
+   "tokens_out": 202,
+   "seconds": 41.7
+  },
+  "06655": {
+   "company": "Amazon",
+   "items": [
+    {
+     "id": "a",
+     "name": "Accounts Payable",
+     "fiscal_year": 2016,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Accounts Payable",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Cost of Goods Sold",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Inventory",
+     "fiscal_year": 2016,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "e",
+     "name": "Inventory",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(365 * ((a + b) / 2) / (c + (e - d)))",
+   "unit": "days",
+   "decimals": 2,
+   "tokens_in": 471,
+   "tokens_out": 315,
+   "seconds": 56.1
+  },
+  "08135": {
+   "company": "Amazon",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenues",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Revenues",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(b / a) - 1",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 423,
+   "tokens_out": 135,
+   "seconds": 33.3
+  },
+  "08286": {
+   "company": "Amazon",
+   "items": [
+    {
+     "id": "a",
+     "name": "Net Income Attributable to Amazon Stockholders",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 403,
+   "tokens_out": 94,
+   "seconds": 27.4
+  },
+  "03882": {
+   "company": "Amcor plc",
+   "items": [
+    {
+     "id": "a",
+     "name": "Accounts Receivable",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 413,
+   "tokens_out": 90,
+   "seconds": 27.7
+  },
+  "03069": {
+   "company": "AMD",
+   "items": [
+    {
+     "id": "a",
+     "name": "Operating Cash Flow",
+     "fiscal_year": 2015,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Net Income",
+     "fiscal_year": 2015,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "percent",
+   "decimals": 2,
+   "tokens_in": 443,
+   "tokens_out": 134,
+   "seconds": 33.5
+  },
+  "05718": {
+   "company": "American Water Works",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cash dividends paid",
+     "fiscal_year": 2020,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD billions",
+   "decimals": 2,
+   "tokens_in": 412,
+   "tokens_out": 90,
+   "seconds": 27.7
+  },
+  "04254": {
+   "company": "American Water Works",
+   "items": [
+    {
+     "id": "a",
+     "name": "Operating income",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Depreciation and amortization",
+     "fiscal_year": 2021,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "a + b",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 422,
+   "tokens_out": 148,
+   "seconds": 34.4
+  },
+  "02608": {
+   "company": "Best Buy",
+   "items": [
+    {
+     "id": "net_income_2015",
+     "name": "Net income",
+     "fiscal_year": 2015,
+     "statement": "income statement"
+    },
+    {
+     "id": "revenue_2015",
+     "name": "Revenue",
+     "fiscal_year": 2015,
+     "statement": "income statement"
+    },
+    {
+     "id": "net_income_2016",
+     "name": "Net income",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    },
+    {
+     "id": "revenue_2016",
+     "name": "Revenue",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    },
+    {
+     "id": "net_income_2017",
+     "name": "Net income",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    },
+    {
+     "id": "revenue_2017",
+     "name": "Revenue",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "( (net_income_2015 / revenue_2015 + net_income_2016 / revenue_2016 + net_income_2017 / revenue_2017) / 3 )",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 424,
+   "tokens_out": 402,
+   "seconds": 64.2
+  },
+  "04417": {
+   "company": "Best Buy",
+   "items": [
+    {
+     "id": "a",
+     "name": "Inventories",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 408,
+   "tokens_out": 89,
+   "seconds": 27.6
+  },
+  "04660": {
+   "company": "Block",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total Current Assets",
+     "fiscal_year": 2016,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Total Current Liabilities",
+     "fiscal_year": 2016,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 420,
+   "tokens_out": 143,
+   "seconds": 33.9
+  },
+  "03838": {
+   "company": "Block, Inc.",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Total revenue",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(b / a) ** (1 / 1) - 1",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 433,
+   "tokens_out": 164,
+   "seconds": 37.5
+  },
+  "07661": {
+   "company": "Block",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cash flow from operating activities",
+     "fiscal_year": 2020,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 417,
+   "tokens_out": 90,
+   "seconds": 28.4
+  },
+  "10285": {
+   "company": "Boeing",
+   "items": [
+    {
+     "id": "a",
+     "name": "Property, Plant, and Equipment",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 417,
+   "tokens_out": 93,
+   "seconds": 28.4
+  },
+  "03473": {
+   "company": "Coca Cola",
+   "items": [
+    {
+     "id": "a",
+     "name": "net income",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "total assets",
+     "fiscal_year": 2016,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "total assets",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a / ((b + c) / 2))",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 452,
+   "tokens_out": 195,
+   "seconds": 42.9
+  },
+  "09724": {
+   "company": "Coca-Cola",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Revenue",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "**a / b**",
+   "unit": "percent",
+   "decimals": 2,
+   "tokens_in": 402,
+   "tokens_out": 135,
+   "seconds": 34.0
+  },
+  "06272": {
+   "company": "Coca-Cola",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total Cash Dividends Paid",
+     "fiscal_year": 2022,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Net Income Attributable to Shareholders",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 428,
+   "tokens_out": 147,
+   "seconds": 35.7
+  },
+  "10130": {
+   "company": "Corning",
+   "items": [
+    {
+     "id": "a",
+     "name": "Accounts payable",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Accounts payable",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Inventory",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "e",
+     "name": "Inventory",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(365 * ((a + b) / 2)) / (c + (e - d))",
+   "unit": "days",
+   "decimals": 2,
+   "tokens_in": 467,
+   "tokens_out": 314,
+   "seconds": 57.8
+  },
+  "02981": {
+   "company": "Corning",
+   "items": [
+    {
+     "id": "a",
+     "name": "Operating Income",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "c",
+     "name": "Operating Income",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Revenue",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    },
+    {
+     "id": "e",
+     "name": "Operating Income",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    },
+    {
+     "id": "f",
+     "name": "Revenue",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(a / b + c / d + e / f) / 3",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 423,
+   "tokens_out": 353,
+   "seconds": 59.2
+  },
+  "04209": {
+   "company": "Costco",
+   "items": [
+    {
+     "id": "total_assets_2021",
+     "name": "Total Assets",
+     "fiscal_year": 2021,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "total_assets_2021",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 402,
+   "tokens_out": 100,
+   "seconds": 29.3
+  },
+  "05915": {
+   "company": "CVS Health",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenue",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Property, plant and equipment",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Property, plant and equipment",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a / ((b + c) / 2))",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 449,
+   "tokens_out": 194,
+   "seconds": 42.6
+  },
+  "04103": {
+   "company": "General Mills",
+   "items": [
+    {
+     "id": "a",
+     "name": "Inventory",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Accounts Receivable",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Accounts Payable",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "d",
+     "name": "Inventory",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "e",
+     "name": "Accounts Receivable",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "f",
+     "name": "Accounts Payable",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "g",
+     "name": "Cost of Goods Sold",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "h",
+     "name": "Revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(365 * ((a + d) / 2) / g) + (365 * ((b + e) / 2) / h) - (365 * (((c + f) / 2) + (d - a)) / (g + (d - a)))",
+   "unit": "days",
+   "decimals": 2,
+   "tokens_in": 560,
+   "tokens_out": 508,
+   "seconds": 84.4
+  },
+  "03471": {
+   "company": "General Mills",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total Current Assets",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Total Current Liabilities",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 422,
+   "tokens_out": 138,
+   "seconds": 33.6
+  },
+  "04854": {
+   "company": "General Mills",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cash from operations",
+     "fiscal_year": 2020,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Capital expenditures",
+     "fiscal_year": 2020,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "a - b",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 422,
+   "tokens_out": 145,
+   "seconds": 34.7
+  },
+  "10136": {
+   "company": "General Mills",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total cash dividends paid",
+     "fiscal_year": 2022,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Net income attributable to shareholders",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a / b",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 439,
+   "tokens_out": 141,
+   "seconds": 34.8
+  },
+  "10499": {
+   "company": "Kraft Heinz",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cost of Goods Sold",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Inventory",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Inventory",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a) / ((b + c) / 2)",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 446,
+   "tokens_out": 194,
+   "seconds": 41.4
+  },
+  "04412": {
+   "company": "Lockheed Martin",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenue",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Total Assets",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Total Assets",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a / ((b + c) / 2))",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 462,
+   "tokens_out": 209,
+   "seconds": 44.2
+  },
+  "03031": {
+   "company": "Lockheed Martin",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total current assets",
+     "fiscal_year": 2021,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Total current liabilities",
+     "fiscal_year": 2021,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a - b",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 427,
+   "tokens_out": 145,
+   "seconds": 34.6
+  },
+  "03718": {
+   "company": "Lockheed Martin",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total Revenue",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Total Revenue",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(b / a) ** (1 / 2) - 1",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 422,
+   "tokens_out": 154,
+   "seconds": 35.9
+  },
+  "04171": {
+   "company": "MGM Resorts",
+   "items": [
+    {
+     "id": "a",
+     "name": "Accounts Payable",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 404,
+   "tokens_out": 90,
+   "seconds": 27.2
+  },
+  "03849": {
+   "company": "MGM Resorts",
+   "items": [
+    {
+     "id": "a",
+     "name": "Capital Expenditures",
+     "fiscal_year": 2018,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "b",
+     "name": "Capital Expenditures",
+     "fiscal_year": 2019,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "c",
+     "name": "Capital Expenditures",
+     "fiscal_year": 2020,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "d",
+     "name": "Revenue",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "e",
+     "name": "Revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "f",
+     "name": "Revenue",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(a + b + c) / (d + e + f)",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 431,
+   "tokens_out": 369,
+   "seconds": 61.2
+  },
+  "04700": {
+   "company": "Microsoft",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 405,
+   "tokens_out": 88,
+   "seconds": 27.4
+  },
+  "04458": {
+   "company": "Netflix",
+   "items": [
+    {
+     "id": "a",
+     "name": "Unadjusted Operating Income",
+     "fiscal_year": 2015,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Depreciation and Amortization (D&A)",
+     "fiscal_year": 2015,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "d",
+     "name": "Total Revenue",
+     "fiscal_year": 2015,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(a + b) / d",
+   "unit": "percent",
+   "decimals": 2,
+   "tokens_in": 445,
+   "tokens_out": 239,
+   "seconds": 46.8
+  },
+  "03282": {
+   "company": "Netflix",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total current liabilities",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 403,
+   "tokens_out": 87,
+   "seconds": 26.9
+  },
+  "04302": {
+   "company": "Nike",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Revenue",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    },
+    {
+     "id": "c",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Revenue",
+     "fiscal_year": 2017,
+     "statement": "income statement"
+    },
+    {
+     "id": "e",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "f",
+     "name": "Revenue",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "( (a / b + c / d + e / f) / 3 )",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 447,
+   "tokens_out": 337,
+   "seconds": 58.0
+  },
+  "03531": {
+   "company": "Nike",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total current assets",
+     "fiscal_year": 2019,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 405,
+   "tokens_out": 88,
+   "seconds": 27.0
+  },
+  "04080": {
+   "company": "Nike",
+   "items": [
+    {
+     "id": "a",
+     "name": "Cost of Goods Sold",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Inventory",
+     "fiscal_year": 2020,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Inventory",
+     "fiscal_year": 2021,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(a / ((b + c) / 2))",
+   "unit": "ratio",
+   "decimals": 2,
+   "tokens_in": 439,
+   "tokens_out": 192,
+   "seconds": 40.8
+  },
+  "04980": {
+   "company": "PepsiCo",
+   "items": [
+    {
+     "id": "a",
+     "name": "Capital expenditures",
+     "fiscal_year": 2021,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD billions",
+   "decimals": 2,
+   "tokens_in": 417,
+   "tokens_out": 89,
+   "seconds": 27.9
+  },
+  "03620": {
+   "company": "PepsiCo",
+   "items": [
+    {
+     "id": "a",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Depreciation and amortization",
+     "fiscal_year": 2022,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "c",
+     "name": "Capital expenditures",
+     "fiscal_year": 2022,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "(a + b) - c",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 448,
+   "tokens_out": 191,
+   "seconds": 40.9
+  },
+  "04481": {
+   "company": "PepsiCo",
+   "items": [
+    {
+     "id": "a",
+     "name": "Unadjusted Operating Income",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Depreciation and Amortization",
+     "fiscal_year": 2022,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "(a + b) / a",
+   "unit": "percent",
+   "decimals": 2,
+   "tokens_in": 435,
+   "tokens_out": 145,
+   "seconds": 35.4
+  },
+  "06247": {
+   "company": "Walmart",
+   "items": [
+    {
+     "id": "a",
+     "name": "Accounts payable",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "b",
+     "name": "Accounts payable",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "c",
+     "name": "Cost of goods sold",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Inventory",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    },
+    {
+     "id": "e",
+     "name": "Inventory",
+     "fiscal_year": 2018,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "(365 * ((a + b) / 2) / (c + (e - d)))",
+   "unit": "days",
+   "decimals": 2,
+   "tokens_in": 472,
+   "tokens_out": 314,
+   "seconds": 56.4
+  },
+  "04784": {
+   "company": "Walmart",
+   "items": [
+    {
+     "id": "a",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Revenue",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "c",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Revenue",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "(c / d - a / b) * 100",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 421,
+   "tokens_out": 264,
+   "seconds": 48.2
+  },
+  "06741": {
+   "company": "Walmart",
+   "items": [
+    {
+     "id": "a",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Depreciation and amortization",
+     "fiscal_year": 2018,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "c",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "d",
+     "name": "Depreciation and amortization",
+     "fiscal_year": 2019,
+     "statement": "cash flow statement"
+    },
+    {
+     "id": "e",
+     "name": "Unadjusted operating income",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    },
+    {
+     "id": "f",
+     "name": "Depreciation and amortization",
+     "fiscal_year": 2020,
+     "statement": "cash flow statement"
+    }
+   ],
+   "formula": "( (a + b) / c + (c + d) / e + (e + f) / g ) / 3",
+   "unit": "percent",
+   "decimals": 1,
+   "tokens_in": 457,
+   "tokens_out": 399,
+   "seconds": 65.2
+  },
+  "none01": {
+   "company": "Netflix",
+   "items": [
+    {
+     "id": "a",
+     "name": "Finished goods inventory",
+     "fiscal_year": 2017,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 391,
+   "tokens_out": 88,
+   "seconds": 26.3
+  },
+  "none02": {
+   "company": "Costco",
+   "items": [
+    {
+     "id": "a",
+     "name": "Research and development expenses",
+     "fiscal_year": 2021,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 392,
+   "tokens_out": 90,
+   "seconds": 26.9
+  },
+  "none03": {
+   "company": "Microsoft",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenue from Azure",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 390,
+   "tokens_out": 87,
+   "seconds": 26.1
+  },
+  "none04": {
+   "company": "Boeing",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenues from sales of the 737 MAX",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 396,
+   "tokens_out": 76,
+   "seconds": 25.4
+  },
+  "none05": {
+   "company": "Coca-Cola",
+   "items": [
+    {
+     "id": "a",
+     "name": "Net operating revenues from Diet Coke",
+     "fiscal_year": 2022,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 393,
+   "tokens_out": 72,
+   "seconds": 25.2
+  },
+  "none06": {
+   "company": "Walmart",
+   "items": [
+    {
+     "id": "a",
+     "name": "Operating income",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 393,
+   "tokens_out": 89,
+   "seconds": 26.5
+  },
+  "none07": {
+   "company": "3M",
+   "items": [
+    {
+     "id": "a",
+     "name": "Net Sales of Post-it Products",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 394,
+   "tokens_out": 93,
+   "seconds": 27.5
+  },
+  "none08": {
+   "company": "General Mills",
+   "items": [
+    {
+     "id": "a",
+     "name": "Net Sales of Cheerios",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 392,
+   "tokens_out": 70,
+   "seconds": 24.4
+  },
+  "none09": {
+   "company": "Adobe",
+   "items": [
+    {
+     "id": "a",
+     "name": "Revenue from Photoshop",
+     "fiscal_year": 2016,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 389,
+   "tokens_out": 67,
+   "seconds": 24.1
+  },
+  "none10": {
+   "company": "CVS Health",
+   "items": [
+    {
+     "id": "a",
+     "name": "Operating Income from MinuteClinic",
+     "fiscal_year": 2018,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 395,
+   "tokens_out": 92,
+   "seconds": 27.0
+  },
+  "none11": {
+   "company": "Best Buy",
+   "items": [
+    {
+     "id": "a",
+     "name": "Operating income",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 393,
+   "tokens_out": 89,
+   "seconds": 26.5
+  },
+  "none12": {
+   "company": "Kraft Heinz",
+   "items": [
+    {
+     "id": "a",
+     "name": "Net Sales",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    },
+    {
+     "id": "b",
+     "name": "Philadelphia cream cheese sales",
+     "fiscal_year": 2019,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "b / a",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 393,
+   "tokens_out": 103,
+   "seconds": 28.5
+  },
+  "none13": {
+   "company": "Block Inc.",
+   "items": [
+    {
+     "id": "a",
+     "name": "Net Income",
+     "fiscal_year": 2020,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 2,
+   "tokens_in": 392,
+   "tokens_out": 88,
+   "seconds": 26.4
+  },
+  "none14": {
+   "company": "Corning",
+   "items": [
+    {
+     "id": "a",
+     "name": "Total Net Sales",
+     "fiscal_year": 2012,
+     "statement": "income statement"
+    }
+   ],
+   "formula": "a",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 391,
+   "tokens_out": 89,
+   "seconds": 26.8
+  },
+  "none15": {
+   "company": "AES Corporation",
+   "items": [
+    {
+     "id": "total_assets_2014",
+     "name": "Total Assets",
+     "fiscal_year": 2014,
+     "statement": "balance sheet"
+    }
+   ],
+   "formula": "total_assets_2014",
+   "unit": "USD millions",
+   "decimals": 0,
+   "tokens_in": 392,
+   "tokens_out": 100,
+   "seconds": 27.7
+  }
+ }
+}

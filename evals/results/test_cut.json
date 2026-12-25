@@ -1,0 +1,5594 @@
+{
+ "set": "test",
+ "part": "cut",
+ "date": "2026-12-25",
+ "model": "qwen3.5:4b",
+ "summary": {
+  "answerable": 50,
+  "unanswerable": 15,
+  "right": 24,
+  "wrong": 11,
+  "not_found": 15,
+  "refused": 11,
+  "invented": 4,
+  "numbers_shown": 68,
+  "numbers_on_page": 68,
+  "evidence_read": 31,
+  "tokens_in": 4901,
+  "seconds": 117.2
+ },
+ "unchecked": {
+  "answerable": 50,
+  "unanswerable": 15,
+  "right": 25,
+  "wrong": 11,
+  "not_found": 14,
+  "refused": 11,
+  "invented": 4,
+  "evidence_read": 31,
+  "tokens_in": 4901,
+  "seconds": 117.2
+ },
+ "rows": [
+  {
+   "id": "03029",
+   "report": "3M_2018_10K",
+   "outcome": "right",
+   "gold": 1577000000.0,
+   "amount": 1577000000.0,
+   "text": "$1,577 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Capital expenditures",
+     "year": 2018,
+     "printed": "(1,577)",
+     "scale": "millions",
+     "amount": 1577000000.0,
+     "report": "3M_2018_10K",
+     "page": 60,
+     "row": "Purchases of property, plant and equipment (PP&E)",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    26,
+    83,
+    7,
+    60,
+    39,
+    43,
+    49,
+    46,
+    100,
+    49,
+    44,
+    46
+   ],
+   "passages": [
+    "3M_2018_10K/26/92",
+    "3M_2018_10K/83/304",
+    "3M_2018_10K/7/28",
+    "3M_2018_10K/60/210",
+    "3M_2018_10K/39/136",
+    "3M_2018_10K/43/155",
+    "3M_2018_10K/49/179",
+    "3M_2018_10K/46/167",
+    "3M_2018_10K/100/369",
+    "3M_2018_10K/49/178",
+    "3M_2018_10K/44/161",
+    "3M_2018_10K/46/169"
+   ],
+   "tokens_in": 4378,
+   "tokens_out": 78,
+   "seconds": 103.3,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Purchases of property, plant and equipment (PP&E)",
+     "column": "2018",
+     "printed": "(1,577)",
+     "scale": "millions",
+     "passage": 4
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 1577000000.0
+  },
+  {
+   "id": "04672",
+   "report": "3M_2018_10K",
+   "outcome": "wrong",
+   "gold": 8700000000.0,
+   "amount": -7397000000.0,
+   "text": "-$7.40 billions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Property, Plant and Equipment",
+     "year": 2018,
+     "printed": "8,738",
+     "scale": "millions",
+     "amount": 8738000000.0,
+     "report": "3M_2018_10K",
+     "page": 58,
+     "row": "Property, plant and equipment — net",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Accumulated Depreciation",
+     "year": 2018,
+     "printed": "(16,135)",
+     "scale": "millions",
+     "amount": 16135000000.0,
+     "report": "3M_2018_10K",
+     "page": 81,
+     "row": "Accumulated depreciation",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    51,
+    81,
+    54,
+    62,
+    84,
+    100,
+    49,
+    76,
+    41,
+    58,
+    16,
+    82
+   ],
+   "passages": [
+    "3M_2018_10K/51/190",
+    "3M_2018_10K/81/298",
+    "3M_2018_10K/54/197",
+    "3M_2018_10K/62/220",
+    "3M_2018_10K/84/306",
+    "3M_2018_10K/100/368",
+    "3M_2018_10K/49/181",
+    "3M_2018_10K/76/288",
+    "3M_2018_10K/41/145",
+    "3M_2018_10K/58/205",
+    "3M_2018_10K/16/59",
+    "3M_2018_10K/82/301"
+   ],
+   "tokens_in": 4610,
+   "tokens_out": 146,
+   "seconds": 106.8,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Property, plant and equipment — net",
+     "column": "2018",
+     "printed": "$   8,738",
+     "scale": "millions",
+     "passage": 10
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Accumulated depreciation",
+     "column": "2018",
+     "printed": "(16,135)",
+     "scale": "millions",
+     "passage": 10
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": -7397000000.0
+  },
+  {
+   "id": "02987",
+   "report": "ACTIVISIONBLIZZARD_2019_10K",
+   "outcome": "not found",
+   "gold": 24.26,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Property, plant and equipment 2018",
+   "values": {
+    "a": {
+     "item": "Revenue",
+     "year": 2019,
+     "printed": "6,489",
+     "scale": "millions",
+     "amount": 6489000000.0,
+     "report": "ACTIVISIONBLIZZARD_2019_10K",
+     "page": 37,
+     "row": "Total net revenues",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    69,
+    37,
+    80,
+    80,
+    102,
+    78,
+    119,
+    122,
+    109,
+    92,
+    41
+   ],
+   "passages": [
+    "ACTIVISIONBLIZZARD_2019_10K/69/257",
+    "ACTIVISIONBLIZZARD_2019_10K/37/156",
+    "ACTIVISIONBLIZZARD_2019_10K/80/299",
+    "ACTIVISIONBLIZZARD_2019_10K/80/297",
+    "ACTIVISIONBLIZZARD_2019_10K/102/367",
+    "ACTIVISIONBLIZZARD_2019_10K/78/290",
+    "ACTIVISIONBLIZZARD_2019_10K/119/411",
+    "ACTIVISIONBLIZZARD_2019_10K/122/422",
+    "ACTIVISIONBLIZZARD_2019_10K/109/380",
+    "ACTIVISIONBLIZZARD_2019_10K/92/342",
+    "ACTIVISIONBLIZZARD_2019_10K/41/163"
+   ],
+   "tokens_in": 5076,
+   "tokens_out": 217,
+   "seconds": 135.5,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total net revenues",
+     "column": "2019",
+     "printed": "$ 6,489",
+     "scale": "millions",
+     "passage": 2
+    },
+    {
+     "id": "b",
+     "found": false,
+     "row": "Property and equipment, net",
+     "column": "At December 31, 2018",
+     "printed": "282",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Property and equipment, net",
+     "column": "At December 31, 2019",
+     "printed": "253",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "07966",
+   "report": "ACTIVISIONBLIZZARD_2019_10K",
+   "outcome": "not found",
+   "gold": 0.019,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Capital expenditures 2017",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    94,
+    52,
+    37,
+    40,
+    51,
+    102,
+    114,
+    73,
+    122,
+    174,
+    49,
+    173
+   ],
+   "passages": [
+    "ACTIVISIONBLIZZARD_2019_10K/94/346",
+    "ACTIVISIONBLIZZARD_2019_10K/52/196",
+    "ACTIVISIONBLIZZARD_2019_10K/37/156",
+    "ACTIVISIONBLIZZARD_2019_10K/40/162",
+    "ACTIVISIONBLIZZARD_2019_10K/51/193",
+    "ACTIVISIONBLIZZARD_2019_10K/102/367",
+    "ACTIVISIONBLIZZARD_2019_10K/114/397",
+    "ACTIVISIONBLIZZARD_2019_10K/73/266",
+    "ACTIVISIONBLIZZARD_2019_10K/122/422",
+    "ACTIVISIONBLIZZARD_2019_10K/174/572",
+    "ACTIVISIONBLIZZARD_2019_10K/49/189",
+    "ACTIVISIONBLIZZARD_2019_10K/173/566"
+   ],
+   "tokens_in": 5288,
+   "tokens_out": 374,
+   "seconds": 164.9,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Capital expenditures",
+     "column": "Cash flows from investing activities:",
+     "printed": "(131)",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Capital expenditures",
+     "column": "Cash flows from investing activities:",
+     "printed": "(116)",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "d",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "e",
+     "found": true,
+     "row": "Total net revenues",
+     "column": "For the Years Ended December 31,",
+     "printed": "7,500",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "f",
+     "found": true,
+     "row": "Total net revenues",
+     "column": "For the Years Ended December 31,",
+     "printed": "6,489",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "04735",
+   "report": "ADOBE_2015_10K",
+   "outcome": "wrong",
+   "gold": 0.66,
+   "amount": 311.01239986014497,
+   "text": "311.01",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cash from operations",
+     "year": 2015,
+     "printed": "$ 1,469.5",
+     "scale": "millions",
+     "amount": 1469500000.0,
+     "report": "ADOBE_2015_10K",
+     "page": 51,
+     "row": "Net cash provided by operating activities",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total current liabilities",
+     "year": 2015,
+     "printed": "4,724,892",
+     "scale": "ones",
+     "amount": 4724892.0,
+     "report": "ADOBE_2015_10K",
+     "page": 59,
+     "row": "Total liabilities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    72,
+    51,
+    38,
+    77,
+    63,
+    59,
+    73,
+    78,
+    78,
+    52,
+    70,
+    74,
+    54
+   ],
+   "passages": [
+    "ADOBE_2015_10K/72/296",
+    "ADOBE_2015_10K/51/222",
+    "ADOBE_2015_10K/38/177",
+    "ADOBE_2015_10K/77/307",
+    "ADOBE_2015_10K/63/260",
+    "ADOBE_2015_10K/59/254",
+    "ADOBE_2015_10K/73/297",
+    "ADOBE_2015_10K/78/312",
+    "ADOBE_2015_10K/78/316",
+    "ADOBE_2015_10K/52/228",
+    "ADOBE_2015_10K/70/290",
+    "ADOBE_2015_10K/74/299",
+    "ADOBE_2015_10K/54/240"
+   ],
+   "tokens_in": 5456,
+   "tokens_out": 142,
+   "seconds": 126.8,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net cash provided by operating activities",
+     "column": "Fiscal 2015",
+     "printed": "$ 1,469.5",
+     "scale": "millions",
+     "passage": 2
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total liabilities",
+     "column": "",
+     "printed": "4,724,892",
+     "scale": "ones",
+     "passage": 6
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 311.01239986014497
+  },
+  {
+   "id": "07507",
+   "report": "ADOBE_2016_10K",
+   "outcome": "right",
+   "gold": 0.654,
+   "amount": 0.6538703015740315,
+   "text": "65.4%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Unadjusted operating income",
+     "year": 2015,
+     "printed": "903,095",
+     "scale": "thousands",
+     "amount": 903095000.0,
+     "report": "ADOBE_2016_10K",
+     "page": 62,
+     "row": "Operating income",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Unadjusted operating income",
+     "year": 2016,
+     "printed": "1,493,602",
+     "scale": "thousands",
+     "amount": 1493602000.0,
+     "report": "ADOBE_2016_10K",
+     "page": 62,
+     "row": "Operating income",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    85,
+    36,
+    4,
+    40,
+    60,
+    62,
+    62,
+    52,
+    73,
+    52,
+    87,
+    97
+   ],
+   "passages": [
+    "ADOBE_2016_10K/85/331",
+    "ADOBE_2016_10K/36/157",
+    "ADOBE_2016_10K/4/12",
+    "ADOBE_2016_10K/40/179",
+    "ADOBE_2016_10K/60/252",
+    "ADOBE_2016_10K/62/255",
+    "ADOBE_2016_10K/62/256",
+    "ADOBE_2016_10K/52/219",
+    "ADOBE_2016_10K/73/295",
+    "ADOBE_2016_10K/52/220",
+    "ADOBE_2016_10K/87/336",
+    "ADOBE_2016_10K/97/374"
+   ],
+   "tokens_in": 4932,
+   "tokens_out": 151,
+   "seconds": 117.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating income",
+     "column": "November 27, 2015",
+     "printed": "903,095",
+     "scale": "thousands",
+     "passage": 6
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Operating income",
+     "column": "December 2, 2016",
+     "printed": "1,493,602",
+     "scale": "thousands",
+     "passage": 6
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 0.6538703015740315
+  },
+  {
+   "id": "03856",
+   "report": "ADOBE_2017_10K",
+   "outcome": "right",
+   "gold": 0.83,
+   "amount": 0.8257790243793192,
+   "text": "0.83",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cash from operations",
+     "year": 2017,
+     "printed": "$ 2,912.9",
+     "scale": "millions",
+     "amount": 2912900000.0,
+     "report": "ADOBE_2017_10K",
+     "page": 49,
+     "row": "Net cash provided by operating activities",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total current liabilities",
+     "year": 2017,
+     "printed": "3,527,457",
+     "scale": "thousands",
+     "amount": 3527457000.0,
+     "report": "ADOBE_2017_10K",
+     "page": 57,
+     "row": "Total current liabilities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    61,
+    68,
+    57,
+    77,
+    49,
+    34,
+    4,
+    34,
+    50,
+    73,
+    68
+   ],
+   "passages": [
+    "ADOBE_2017_10K/61/251",
+    "ADOBE_2017_10K/68/285",
+    "ADOBE_2017_10K/57/244",
+    "ADOBE_2017_10K/77/312",
+    "ADOBE_2017_10K/49/216",
+    "ADOBE_2017_10K/34/153",
+    "ADOBE_2017_10K/4/13",
+    "ADOBE_2017_10K/34/154",
+    "ADOBE_2017_10K/50/221",
+    "ADOBE_2017_10K/73/300",
+    "ADOBE_2017_10K/68/283"
+   ],
+   "tokens_in": 5307,
+   "tokens_out": 155,
+   "seconds": 127.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net cash provided by operating activities",
+     "column": "Fiscal 2017",
+     "printed": "$ 2,912.9",
+     "scale": "millions",
+     "passage": 5
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total current liabilities",
+     "column": "December 1, 2017",
+     "printed": "$ 3,527,457",
+     "scale": "thousands",
+     "passage": 3
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 0.8257790243793192
+  },
+  {
+   "id": "10420",
+   "report": "AES_2022_10K",
+   "outcome": "wrong",
+   "gold": -0.02,
+   "amount": -2.2993017973810393e-05,
+   "text": "-0.00%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "net income",
+     "year": 2022,
+     "printed": "$ (0.82)",
+     "scale": "millions",
+     "amount": -820000.0,
+     "report": "AES_2022_10K",
+     "page": 132,
+     "row": "NET INCOME (LOSS) ATTRIBUTABLE TO THE AES CORPORATION COMMON STOCKHOLDERS",
+     "kind": "text"
+    },
+    "b": {
+     "item": "tal assets",
+     "year": 2021,
+     "printed": "$ 32,963",
+     "scale": "millions",
+     "amount": 32963000000.0,
+     "report": "AES_2022_10K",
+     "page": 130,
+     "row": "Total assets",
+     "kind": "text"
+    },
+    "c": {
+     "item": "tal assets",
+     "year": 2022,
+     "printed": "$ 38,363",
+     "scale": "millions",
+     "amount": 38363000000.0,
+     "report": "AES_2022_10K",
+     "page": 130,
+     "row": "Total assets",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    142,
+    111,
+    169,
+    111,
+    132,
+    130,
+    218,
+    133,
+    247,
+    214,
+    133,
+    172,
+    147
+   ],
+   "passages": [
+    "AES_2022_10K/142/545",
+    "AES_2022_10K/111/431",
+    "AES_2022_10K/169/660",
+    "AES_2022_10K/111/432",
+    "AES_2022_10K/132/506",
+    "AES_2022_10K/130/501",
+    "AES_2022_10K/218/847",
+    "AES_2022_10K/133/507",
+    "AES_2022_10K/247/906",
+    "AES_2022_10K/214/840",
+    "AES_2022_10K/133/508",
+    "AES_2022_10K/172/669",
+    "AES_2022_10K/147/574"
+   ],
+   "tokens_in": 4901,
+   "tokens_out": 219,
+   "seconds": 138.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "NET INCOME (LOSS) ATTRIBUTABLE TO THE AES CORPORATION COMMON STOCKHOLDERS",
+     "column": "2022",
+     "printed": "$ (0.82)",
+     "scale": "millions",
+     "passage": 5
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total assets",
+     "column": "2021",
+     "printed": "$ 32,963",
+     "scale": "millions",
+     "passage": 6
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Total assets",
+     "column": "2022",
+     "printed": "$ 38,363",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": -2.2993017973810393e-05
+  },
+  {
+   "id": "06655",
+   "report": "AMAZON_2017_10K",
+   "outcome": "not found",
+   "gold": 93.86,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Accounts Payable 2016",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    9,
+    21,
+    20,
+    19,
+    44,
+    46,
+    40,
+    44,
+    46,
+    49,
+    48,
+    50,
+    20,
+    41,
+    23
+   ],
+   "passages": [
+    "AMAZON_2017_10K/9/31",
+    "AMAZON_2017_10K/21/80",
+    "AMAZON_2017_10K/20/77",
+    "AMAZON_2017_10K/19/72",
+    "AMAZON_2017_10K/44/154",
+    "AMAZON_2017_10K/46/165",
+    "AMAZON_2017_10K/40/139",
+    "AMAZON_2017_10K/44/153",
+    "AMAZON_2017_10K/46/164",
+    "AMAZON_2017_10K/49/183",
+    "AMAZON_2017_10K/48/175",
+    "AMAZON_2017_10K/50/186",
+    "AMAZON_2017_10K/20/73",
+    "AMAZON_2017_10K/41/142",
+    "AMAZON_2017_10K/23/94"
+   ],
+   "tokens_in": 3924,
+   "tokens_out": 307,
+   "seconds": 120.8,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 7
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "2017",
+     "printed": "$ 34,616",
+     "scale": "millions",
+     "passage": 7
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Inventories",
+     "column": "2016",
+     "printed": "11,461",
+     "scale": "millions",
+     "passage": 7
+    },
+    {
+     "id": "e",
+     "found": true,
+     "row": "Inventories",
+     "column": "2017",
+     "printed": "16,047",
+     "scale": "millions",
+     "passage": 7
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "08135",
+   "report": "AMAZON_2017_10K",
+   "outcome": "wrong",
+   "gold": 0.308,
+   "amount": -0.1844094752758022,
+   "text": "-18.4%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Revenues",
+     "year": 2016,
+     "printed": "$ 35,714",
+     "scale": "millions",
+     "amount": 35714000000.0,
+     "report": "AMAZON_2017_10K",
+     "page": 72,
+     "row": "Net sales",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Revenues",
+     "year": 2017,
+     "printed": "$ 29,128",
+     "scale": "millions",
+     "amount": 29128000000.0,
+     "report": "AMAZON_2017_10K",
+     "page": 72,
+     "row": "Net sales",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    26,
+    42,
+    72,
+    72,
+    32,
+    49,
+    77,
+    26,
+    32,
+    53,
+    37,
+    35,
+    41
+   ],
+   "passages": [
+    "AMAZON_2017_10K/26/100",
+    "AMAZON_2017_10K/42/146",
+    "AMAZON_2017_10K/72/256",
+    "AMAZON_2017_10K/72/255",
+    "AMAZON_2017_10K/32/122",
+    "AMAZON_2017_10K/49/180",
+    "AMAZON_2017_10K/77/273",
+    "AMAZON_2017_10K/26/102",
+    "AMAZON_2017_10K/32/123",
+    "AMAZON_2017_10K/53/195",
+    "AMAZON_2017_10K/37/135",
+    "AMAZON_2017_10K/35/131",
+    "AMAZON_2017_10K/41/142"
+   ],
+   "tokens_in": 4616,
+   "tokens_out": 134,
+   "seconds": 105.3,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net sales",
+     "column": "First Quarter",
+     "printed": "$ 35,714",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Net sales",
+     "column": "First Quarter",
+     "printed": "$ 29,128",
+     "scale": "millions",
+     "passage": 4
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": -0.1844094752758022
+  },
+  {
+   "id": "08286",
+   "report": "AMAZON_2019_10K",
+   "outcome": "right",
+   "gold": 11588000000.0,
+   "amount": 11588000000.0,
+   "text": "$11,588 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Net Income Attributable to Amazon Stockholders",
+     "year": 2019,
+     "printed": "$ 11,588",
+     "scale": "millions",
+     "amount": 11588000000.0,
+     "report": "AMAZON_2019_10K",
+     "page": 38,
+     "row": "Net income",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    35,
+    41,
+    38,
+    39,
+    23,
+    40,
+    37,
+    72,
+    49,
+    68,
+    3
+   ],
+   "passages": [
+    "AMAZON_2019_10K/35/130",
+    "AMAZON_2019_10K/41/144",
+    "AMAZON_2019_10K/38/140",
+    "AMAZON_2019_10K/39/141",
+    "AMAZON_2019_10K/23/94",
+    "AMAZON_2019_10K/40/142",
+    "AMAZON_2019_10K/37/137",
+    "AMAZON_2019_10K/72/256",
+    "AMAZON_2019_10K/49/183",
+    "AMAZON_2019_10K/68/247",
+    "AMAZON_2019_10K/3/5"
+   ],
+   "tokens_in": 5141,
+   "tokens_out": 79,
+   "seconds": 104.7,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net income",
+     "column": "Year Ended December 31, 2019",
+     "printed": "$ 11,588",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 11588000000.0
+  },
+  {
+   "id": "03882",
+   "report": "AMCOR_2020_10K",
+   "outcome": "right",
+   "gold": 1616000000.0,
+   "amount": 1615900000.0,
+   "text": "$1,616 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Accounts Receivable",
+     "year": 2020,
+     "printed": "1,615.9",
+     "scale": "millions",
+     "amount": 1615900000.0,
+     "report": "AMCOR_2020_10K",
+     "page": 50,
+     "row": "Trade receivables, net",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    61,
+    56,
+    50,
+    56,
+    35,
+    92,
+    31,
+    60,
+    111,
+    17,
+    93,
+    48,
+    88
+   ],
+   "passages": [
+    "AMCOR_2020_10K/61/220",
+    "AMCOR_2020_10K/56/195",
+    "AMCOR_2020_10K/50/174",
+    "AMCOR_2020_10K/56/196",
+    "AMCOR_2020_10K/35/123",
+    "AMCOR_2020_10K/92/293",
+    "AMCOR_2020_10K/31/111",
+    "AMCOR_2020_10K/60/218",
+    "AMCOR_2020_10K/111/339",
+    "AMCOR_2020_10K/17/68",
+    "AMCOR_2020_10K/93/294",
+    "AMCOR_2020_10K/48/172",
+    "AMCOR_2020_10K/88/287"
+   ],
+   "tokens_in": 4912,
+   "tokens_out": 75,
+   "seconds": 104.0,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Trade receivables, net",
+     "column": "2020",
+     "printed": "1,615.9",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 1615900000.0
+  },
+  {
+   "id": "03069",
+   "report": "AMD_2015_10K",
+   "outcome": "wrong",
+   "gold": 0.042,
+   "amount": 0.3424242424242424,
+   "text": "34.24%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Operating Cash Flow",
+     "year": 2015,
+     "printed": "(226)",
+     "scale": "millions",
+     "amount": -226000000.0,
+     "report": "AMD_2015_10K",
+     "page": 60,
+     "row": "Net cash used in operating activities",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Net Income",
+     "year": 2015,
+     "printed": "$ (660)",
+     "scale": "millions",
+     "amount": -660000000.0,
+     "report": "AMD_2015_10K",
+     "page": 56,
+     "row": "Net loss",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    103,
+    60,
+    41,
+    37,
+    48,
+    56,
+    3,
+    82
+   ],
+   "passages": [
+    "AMD_2015_10K/103/429",
+    "AMD_2015_10K/60/264",
+    "AMD_2015_10K/41/193",
+    "AMD_2015_10K/37/171",
+    "AMD_2015_10K/48/226",
+    "AMD_2015_10K/56/258",
+    "AMD_2015_10K/3/6",
+    "AMD_2015_10K/82/352"
+   ],
+   "tokens_in": 4206,
+   "tokens_out": 147,
+   "seconds": 107.0,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net cash used in operating activities",
+     "column": "December 26, 2015",
+     "printed": "(226)",
+     "scale": "millions",
+     "passage": 2
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Net loss",
+     "column": "December 26, 2015",
+     "printed": "$ (660)",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 0.3424242424242424
+  },
+  {
+   "id": "05718",
+   "report": "AMERICANWATERWORKS_2020_10K",
+   "outcome": "right",
+   "gold": 400000000.0,
+   "amount": 389000000.0,
+   "text": "$0.39 billions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cash dividends paid",
+     "year": 2020,
+     "printed": "(389)",
+     "scale": "millions",
+     "amount": 389000000.0,
+     "report": "AMERICANWATERWORKS_2020_10K",
+     "page": 68,
+     "row": "Dividends paid",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    106,
+    106,
+    37,
+    106,
+    84,
+    68,
+    86,
+    39,
+    86,
+    93,
+    65,
+    86
+   ],
+   "passages": [
+    "AMERICANWATERWORKS_2020_10K/106/449",
+    "AMERICANWATERWORKS_2020_10K/106/447",
+    "AMERICANWATERWORKS_2020_10K/37/175",
+    "AMERICANWATERWORKS_2020_10K/106/448",
+    "AMERICANWATERWORKS_2020_10K/84/366",
+    "AMERICANWATERWORKS_2020_10K/68/301",
+    "AMERICANWATERWORKS_2020_10K/86/370",
+    "AMERICANWATERWORKS_2020_10K/39/185",
+    "AMERICANWATERWORKS_2020_10K/86/369",
+    "AMERICANWATERWORKS_2020_10K/93/402",
+    "AMERICANWATERWORKS_2020_10K/65/292",
+    "AMERICANWATERWORKS_2020_10K/86/371"
+   ],
+   "tokens_in": 4476,
+   "tokens_out": 69,
+   "seconds": 79.0,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Dividends paid",
+     "column": "2020",
+     "printed": "(389)",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 389000000.0
+  },
+  {
+   "id": "04254",
+   "report": "AMERICANWATERWORKS_2021_10K",
+   "outcome": "right",
+   "gold": 1832000000.0,
+   "amount": 1832000000.0,
+   "text": "$1,832.00 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Operating income",
+     "year": 2021,
+     "printed": "1,196",
+     "scale": "millions",
+     "amount": 1196000000.0,
+     "report": "AMERICANWATERWORKS_2021_10K",
+     "page": 86,
+     "row": "Operating income",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Depreciation and amortization",
+     "year": 2021,
+     "printed": "636",
+     "scale": "millions",
+     "amount": 636000000.0,
+     "report": "AMERICANWATERWORKS_2021_10K",
+     "page": 88,
+     "row": "Depreciation and amortization",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    88,
+    63,
+    69,
+    86,
+    69,
+    91,
+    84,
+    77,
+    110,
+    87,
+    55
+   ],
+   "passages": [
+    "AMERICANWATERWORKS_2021_10K/88/374",
+    "AMERICANWATERWORKS_2021_10K/63/286",
+    "AMERICANWATERWORKS_2021_10K/69/304",
+    "AMERICANWATERWORKS_2021_10K/86/372",
+    "AMERICANWATERWORKS_2021_10K/69/303",
+    "AMERICANWATERWORKS_2021_10K/91/386",
+    "AMERICANWATERWORKS_2021_10K/84/369",
+    "AMERICANWATERWORKS_2021_10K/77/338",
+    "AMERICANWATERWORKS_2021_10K/110/456",
+    "AMERICANWATERWORKS_2021_10K/87/373",
+    "AMERICANWATERWORKS_2021_10K/55/259"
+   ],
+   "tokens_in": 4673,
+   "tokens_out": 137,
+   "seconds": 85.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating income",
+     "column": "2021",
+     "printed": "$ 1,196",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Depreciation and amortization",
+     "column": "2021",
+     "printed": "636",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 1832000000.0
+  },
+  {
+   "id": "02608",
+   "report": "BESTBUY_2017_10K",
+   "outcome": "wrong",
+   "gold": 0.027999999999999997,
+   "amount": 0.027312105131153036,
+   "text": "2.7%",
+   "reason": "",
+   "values": {
+    "net_income_2015": {
+     "item": "Net income",
+     "year": 2015,
+     "printed": "$ 1,246",
+     "scale": "millions",
+     "amount": 1246000000.0,
+     "report": "BESTBUY_2017_10K",
+     "page": 41,
+     "row": "Net earnings from continuing operations",
+     "kind": "text"
+    },
+    "revenue_2015": {
+     "item": "Revenue",
+     "year": 2015,
+     "printed": "$ 40,339",
+     "scale": "millions",
+     "amount": 40339000000.0,
+     "report": "BESTBUY_2017_10K",
+     "page": 56,
+     "row": "Revenue",
+     "kind": "text"
+    },
+    "net_income_2016": {
+     "item": "Net income",
+     "year": 2016,
+     "printed": "$ 807",
+     "scale": "millions",
+     "amount": 807000000.0,
+     "report": "BESTBUY_2017_10K",
+     "page": 41,
+     "row": "Net earnings from continuing operations",
+     "kind": "text"
+    },
+    "revenue_2016": {
+     "item": "Revenue",
+     "year": 2016,
+     "printed": "$ 39,528",
+     "scale": "millions",
+     "amount": 39528000000.0,
+     "report": "BESTBUY_2017_10K",
+     "page": 56,
+     "row": "Revenue",
+     "kind": "text"
+    },
+    "net_income_2017": {
+     "item": "Net income",
+     "year": 2017,
+     "printed": "$ 1,207",
+     "scale": "millions",
+     "amount": 1207000000.0,
+     "report": "BESTBUY_2017_10K",
+     "page": 41,
+     "row": "Net earnings from continuing operations",
+     "kind": "text"
+    },
+    "revenue_2017": {
+     "item": "Revenue",
+     "year": 2017,
+     "printed": "$ 39,403",
+     "scale": "millions",
+     "amount": 39403000000.0,
+     "report": "BESTBUY_2017_10K",
+     "page": 56,
+     "row": "Revenue",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    81,
+    57,
+    34,
+    74,
+    27,
+    35,
+    25,
+    41,
+    67,
+    97,
+    56,
+    88
+   ],
+   "passages": [
+    "BESTBUY_2017_10K/81/290",
+    "BESTBUY_2017_10K/57/205",
+    "BESTBUY_2017_10K/34/120",
+    "BESTBUY_2017_10K/74/267",
+    "BESTBUY_2017_10K/27/90",
+    "BESTBUY_2017_10K/35/123",
+    "BESTBUY_2017_10K/25/86",
+    "BESTBUY_2017_10K/41/143",
+    "BESTBUY_2017_10K/67/243",
+    "BESTBUY_2017_10K/97/333",
+    "BESTBUY_2017_10K/56/203",
+    "BESTBUY_2017_10K/88/308"
+   ],
+   "tokens_in": 5336,
+   "tokens_out": 482,
+   "seconds": 129.8,
+   "read": [
+    {
+     "id": "net_income_2015",
+     "found": true,
+     "row": "Net earnings from continuing operations",
+     "column": "January 31, 2015",
+     "printed": "$ 1,246",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "revenue_2015",
+     "found": true,
+     "row": "Revenue",
+     "column": "January 31, 2015",
+     "printed": "$ 40,339",
+     "scale": "millions",
+     "passage": 11
+    },
+    {
+     "id": "net_income_2016",
+     "found": true,
+     "row": "Net earnings from continuing operations",
+     "column": "January 30, 2016",
+     "printed": "$ 807",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "revenue_2016",
+     "found": true,
+     "row": "Revenue",
+     "column": "January 30, 2016",
+     "printed": "$ 39,528",
+     "scale": "millions",
+     "passage": 11
+    },
+    {
+     "id": "net_income_2017",
+     "found": true,
+     "row": "Net earnings from continuing operations",
+     "column": "January 28, 2017",
+     "printed": "$ 1,207",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "revenue_2017",
+     "found": true,
+     "row": "Revenue",
+     "column": "January 28, 2017",
+     "printed": "$ 39,403",
+     "scale": "millions",
+     "passage": 11
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 0.027312105131153036
+  },
+  {
+   "id": "04417",
+   "report": "BESTBUY_2019_10K",
+   "outcome": "right",
+   "gold": 5409000000.0,
+   "amount": 5409000000.0,
+   "text": "$5,409 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Inventories",
+     "year": 2019,
+     "printed": "5,409",
+     "scale": "millions",
+     "amount": 5409000000.0,
+     "report": "BESTBUY_2019_10K",
+     "page": 52,
+     "row": "Merchandise inventories",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    52,
+    80,
+    27,
+    60,
+    67,
+    86,
+    50,
+    72,
+    43,
+    41,
+    82,
+    44
+   ],
+   "passages": [
+    "BESTBUY_2019_10K/52/197",
+    "BESTBUY_2019_10K/80/292",
+    "BESTBUY_2019_10K/27/95",
+    "BESTBUY_2019_10K/60/218",
+    "BESTBUY_2019_10K/67/247",
+    "BESTBUY_2019_10K/86/310",
+    "BESTBUY_2019_10K/50/190",
+    "BESTBUY_2019_10K/72/267",
+    "BESTBUY_2019_10K/43/163",
+    "BESTBUY_2019_10K/41/152",
+    "BESTBUY_2019_10K/82/299",
+    "BESTBUY_2019_10K/44/166"
+   ],
+   "tokens_in": 4290,
+   "tokens_out": 78,
+   "seconds": 73.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Merchandise inventories",
+     "column": "February 2, 2019",
+     "printed": "$ 5,409",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 5409000000.0
+  },
+  {
+   "id": "04660",
+   "report": "BLOCK_2016_10K",
+   "outcome": "right",
+   "gold": 1.73,
+   "amount": 1.7341773686325035,
+   "text": "1.73",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total Current Assets",
+     "year": 2016,
+     "printed": "1,001,425",
+     "scale": "thousands",
+     "amount": 1001425000.0,
+     "report": "BLOCK_2016_10K",
+     "page": 68,
+     "row": "Total current assets",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total Current Liabilities",
+     "year": 2016,
+     "printed": "577,464",
+     "scale": "thousands",
+     "amount": 577464000.0,
+     "report": "BLOCK_2016_10K",
+     "page": 68,
+     "row": "Total current liabilities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    76,
+    91,
+    92,
+    68,
+    61,
+    83,
+    68,
+    81,
+    84,
+    73,
+    93,
+    41,
+    88
+   ],
+   "passages": [
+    "BLOCK_2016_10K/76/252",
+    "BLOCK_2016_10K/91/304",
+    "BLOCK_2016_10K/92/305",
+    "BLOCK_2016_10K/68/236",
+    "BLOCK_2016_10K/61/214",
+    "BLOCK_2016_10K/83/284",
+    "BLOCK_2016_10K/68/237",
+    "BLOCK_2016_10K/81/272",
+    "BLOCK_2016_10K/84/286",
+    "BLOCK_2016_10K/73/246",
+    "BLOCK_2016_10K/93/306",
+    "BLOCK_2016_10K/41/148",
+    "BLOCK_2016_10K/88/300"
+   ],
+   "tokens_in": 5388,
+   "tokens_out": 144,
+   "seconds": 103.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total current assets",
+     "column": "2016",
+     "printed": "$ 1,001,425",
+     "scale": "thousands",
+     "passage": 4
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total current liabilities",
+     "column": "2016",
+     "printed": "$ 577,464",
+     "scale": "thousands",
+     "passage": 4
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 1.7341773686325035
+  },
+  {
+   "id": "03838",
+   "report": "BLOCK_2020_10K",
+   "outcome": "right",
+   "gold": 1.0150000000000001,
+   "amount": 1.014973586506842,
+   "text": "101.5%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total revenue",
+     "year": 2019,
+     "printed": "4,713,500",
+     "scale": "thousands",
+     "amount": 4713500000.0,
+     "report": "BLOCK_2020_10K",
+     "page": 86,
+     "row": "Total net revenue",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total revenue",
+     "year": 2020,
+     "printed": "9,497,578",
+     "scale": "thousands",
+     "amount": 9497578000.0,
+     "report": "BLOCK_2020_10K",
+     "page": 86,
+     "row": "Total net revenue",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    17,
+    52,
+    20,
+    86,
+    66,
+    138,
+    57,
+    137,
+    63,
+    87
+   ],
+   "passages": [
+    "BLOCK_2020_10K/17/55",
+    "BLOCK_2020_10K/52/208",
+    "BLOCK_2020_10K/20/68",
+    "BLOCK_2020_10K/86/321",
+    "BLOCK_2020_10K/66/259",
+    "BLOCK_2020_10K/138/478",
+    "BLOCK_2020_10K/57/222",
+    "BLOCK_2020_10K/137/476",
+    "BLOCK_2020_10K/63/246",
+    "BLOCK_2020_10K/87/323"
+   ],
+   "tokens_in": 5288,
+   "tokens_out": 146,
+   "seconds": 101.8,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total net revenue",
+     "column": "2019",
+     "printed": "$ 4,713,500",
+     "scale": "thousands",
+     "passage": 4
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total net revenue",
+     "column": "2020",
+     "printed": "$ 9,497,578",
+     "scale": "thousands",
+     "passage": 4
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 1.014973586506842
+  },
+  {
+   "id": "07661",
+   "report": "BLOCK_2020_10K",
+   "outcome": "right",
+   "gold": 382000000.0,
+   "amount": 381603000.0,
+   "text": "$382 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cash flow from operating activities",
+     "year": 2020,
+     "printed": "$ 381,603",
+     "scale": "thousands",
+     "amount": 381603000.0,
+     "report": "BLOCK_2020_10K",
+     "page": 74,
+     "row": "Net cash provided by operating activities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    74,
+    17,
+    90,
+    74,
+    5,
+    134,
+    74,
+    73,
+    74,
+    72,
+    90,
+    57
+   ],
+   "passages": [
+    "BLOCK_2020_10K/74/290",
+    "BLOCK_2020_10K/17/55",
+    "BLOCK_2020_10K/90/329",
+    "BLOCK_2020_10K/74/288",
+    "BLOCK_2020_10K/5/9",
+    "BLOCK_2020_10K/134/469",
+    "BLOCK_2020_10K/74/289",
+    "BLOCK_2020_10K/73/285",
+    "BLOCK_2020_10K/74/287",
+    "BLOCK_2020_10K/72/276",
+    "BLOCK_2020_10K/90/331",
+    "BLOCK_2020_10K/57/221"
+   ],
+   "tokens_in": 4289,
+   "tokens_out": 76,
+   "seconds": 72.5,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net cash provided by operating activities",
+     "column": "2020",
+     "printed": "$ 381,603",
+     "scale": "thousands",
+     "passage": 3
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 381603000.0
+  },
+  {
+   "id": "10285",
+   "report": "BOEING_2018_10K",
+   "outcome": "right",
+   "gold": 12645000000.0,
+   "amount": 12645000000.0,
+   "text": "$12,645 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Property, Plant, and Equipment",
+     "year": 2018,
+     "printed": "12,645",
+     "scale": "millions",
+     "amount": 12645000000.0,
+     "report": "BOEING_2018_10K",
+     "page": 52,
+     "row": "Property, plant and equipment, net",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    110,
+    64,
+    56,
+    85,
+    57,
+    49,
+    85,
+    110,
+    114,
+    52,
+    17,
+    38
+   ],
+   "passages": [
+    "BOEING_2018_10K/110/326",
+    "BOEING_2018_10K/64/205",
+    "BOEING_2018_10K/56/172",
+    "BOEING_2018_10K/85/259",
+    "BOEING_2018_10K/57/173",
+    "BOEING_2018_10K/49/159",
+    "BOEING_2018_10K/85/258",
+    "BOEING_2018_10K/110/325",
+    "BOEING_2018_10K/114/337",
+    "BOEING_2018_10K/52/164",
+    "BOEING_2018_10K/17/60",
+    "BOEING_2018_10K/38/123"
+   ],
+   "tokens_in": 5070,
+   "tokens_out": 76,
+   "seconds": 87.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Property, plant and equipment, net",
+     "column": "2018",
+     "printed": "$12,645",
+     "scale": "millions",
+     "passage": 10
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 12645000000.0
+  },
+  {
+   "id": "03473",
+   "report": "COCACOLA_2017_10K",
+   "outcome": "not found",
+   "gold": 0.01,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "the passage does not print it: net income 2017",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    82,
+    74,
+    118,
+    169,
+    105,
+    97,
+    82,
+    131,
+    39,
+    147,
+    129
+   ],
+   "passages": [
+    "COCACOLA_2017_10K/82/366",
+    "COCACOLA_2017_10K/74/337",
+    "COCACOLA_2017_10K/118/518",
+    "COCACOLA_2017_10K/169/698",
+    "COCACOLA_2017_10K/105/472",
+    "COCACOLA_2017_10K/97/440",
+    "COCACOLA_2017_10K/82/365",
+    "COCACOLA_2017_10K/131/564",
+    "COCACOLA_2017_10K/39/184",
+    "COCACOLA_2017_10K/147/623",
+    "COCACOLA_2017_10K/129/560"
+   ],
+   "tokens_in": 4461,
+   "tokens_out": 182,
+   "seconds": 88.4,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net income attributable to shareowners of The Coca-Cola Company",
+     "column": "2017",
+     "printed": "$   1,181",
+     "scale": "millions",
+     "passage": 7
+    },
+    {
+     "id": "b",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "09724",
+   "report": "COCACOLA_2021_10K",
+   "outcome": "not found",
+   "gold": 0.397,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "cannot calculate '**a / b**': invalid syntax (<unknown>, line 1)",
+   "values": {
+    "a": {
+     "item": "Cost of goods sold",
+     "year": 2021,
+     "printed": "15,357",
+     "scale": "millions",
+     "amount": 15357000000.0,
+     "report": "COCACOLA_2021_10K",
+     "page": 62,
+     "row": "Cost ofgoods sold",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Revenue",
+     "year": 2021,
+     "printed": "$   38,655",
+     "scale": "millions",
+     "amount": 38655000000.0,
+     "report": "COCACOLA_2021_10K",
+     "page": 62,
+     "row": "Net operatingrevenues",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    75,
+    83,
+    42,
+    34,
+    68,
+    22,
+    62,
+    86,
+    68,
+    68,
+    101,
+    121,
+    75
+   ],
+   "passages": [
+    "COCACOLA_2021_10K/75/346",
+    "COCACOLA_2021_10K/83/380",
+    "COCACOLA_2021_10K/42/210",
+    "COCACOLA_2021_10K/34/168",
+    "COCACOLA_2021_10K/68/312",
+    "COCACOLA_2021_10K/22/113",
+    "COCACOLA_2021_10K/62/296",
+    "COCACOLA_2021_10K/86/393",
+    "COCACOLA_2021_10K/68/313",
+    "COCACOLA_2021_10K/68/314",
+    "COCACOLA_2021_10K/101/454",
+    "COCACOLA_2021_10K/121/520",
+    "COCACOLA_2021_10K/75/348"
+   ],
+   "tokens_in": 4277,
+   "tokens_out": 140,
+   "seconds": 90.6,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Cost ofgoods sold",
+     "column": "2021",
+     "printed": "15,357",
+     "scale": "millions",
+     "passage": 7
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Net operatingrevenues",
+     "column": "2021",
+     "printed": "38,655",
+     "scale": "millions",
+     "passage": 7
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "06272",
+   "report": "COCACOLA_2022_10K",
+   "outcome": "wrong",
+   "gold": 0.8,
+   "amount": 0.008132674214638813,
+   "text": "0.01",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total Cash Dividends Paid",
+     "year": 2022,
+     "printed": "(51)",
+     "scale": "millions",
+     "amount": 51000000.0,
+     "report": "COCACOLA_2022_10K",
+     "page": 67,
+     "row": "Dividends paid to noncontrolling interests",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Net Income Attributable to Shareholders",
+     "year": 2022,
+     "printed": "$   6,271  $",
+     "scale": "millions",
+     "amount": 6271000000.0,
+     "report": "COCACOLA_2022_10K",
+     "page": 86,
+     "row": "Net income attributable to common shareowners",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    67,
+    57,
+    86,
+    69,
+    70,
+    64,
+    63,
+    56,
+    66,
+    57,
+    34,
+    51
+   ],
+   "passages": [
+    "COCACOLA_2022_10K/67/308",
+    "COCACOLA_2022_10K/57/279",
+    "COCACOLA_2022_10K/86/391",
+    "COCACOLA_2022_10K/69/318",
+    "COCACOLA_2022_10K/70/319",
+    "COCACOLA_2022_10K/64/301",
+    "COCACOLA_2022_10K/63/300",
+    "COCACOLA_2022_10K/56/271",
+    "COCACOLA_2022_10K/66/304",
+    "COCACOLA_2022_10K/57/278",
+    "COCACOLA_2022_10K/34/170",
+    "COCACOLA_2022_10K/51/252"
+   ],
+   "tokens_in": 5015,
+   "tokens_out": 147,
+   "seconds": 101.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Dividends paid to noncontrolling interests",
+     "column": "2022",
+     "printed": "(51)",
+     "scale": "millions",
+     "passage": 2
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Net income attributable to common shareowners",
+     "column": "2022",
+     "printed": "$   6,271  $",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 0.008132674214638813
+  },
+  {
+   "id": "10130",
+   "report": "CORNING_2020_10K",
+   "outcome": "not found",
+   "gold": 63.86,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Cost of goods sold 2020",
+   "values": {
+    "a": {
+     "item": "Accounts payable",
+     "year": 2019,
+     "printed": "1,587",
+     "scale": "millions",
+     "amount": 1587000000.0,
+     "report": "CORNING_2020_10K",
+     "page": 72,
+     "row": "Accounts payable",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Accounts payable",
+     "year": 2020,
+     "printed": "1,174",
+     "scale": "millions",
+     "amount": 1174000000.0,
+     "report": "CORNING_2020_10K",
+     "page": 72,
+     "row": "Accounts payable",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    131,
+    43,
+    39,
+    72,
+    83,
+    104,
+    83,
+    93,
+    110,
+    95,
+    89,
+    86,
+    111
+   ],
+   "passages": [
+    "CORNING_2020_10K/131/413",
+    "CORNING_2020_10K/43/137",
+    "CORNING_2020_10K/39/124",
+    "CORNING_2020_10K/72/237",
+    "CORNING_2020_10K/83/276",
+    "CORNING_2020_10K/104/333",
+    "CORNING_2020_10K/83/275",
+    "CORNING_2020_10K/93/305",
+    "CORNING_2020_10K/110/348",
+    "CORNING_2020_10K/95/311",
+    "CORNING_2020_10K/89/295",
+    "CORNING_2020_10K/86/284",
+    "CORNING_2020_10K/111/350"
+   ],
+   "tokens_in": 5946,
+   "tokens_out": 329,
+   "seconds": 132.3,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "2019",
+     "printed": "1,587",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "2020",
+     "printed": "1,174",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Inventories, net (Note 6)",
+     "column": "2019",
+     "printed": "2,320",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "e",
+     "found": true,
+     "row": "Inventories, net (Note 6)",
+     "column": "2020",
+     "printed": "2,438",
+     "scale": "millions",
+     "passage": 4
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "02981",
+   "report": "CORNING_2021_10K",
+   "outcome": "not found",
+   "gold": 0.10300000000000001,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Operating Income 2019",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    85,
+    109,
+    71,
+    83,
+    75,
+    81,
+    29,
+    78,
+    82,
+    89,
+    33
+   ],
+   "passages": [
+    "CORNING_2021_10K/85/296",
+    "CORNING_2021_10K/109/366",
+    "CORNING_2021_10K/71/245",
+    "CORNING_2021_10K/83/292",
+    "CORNING_2021_10K/75/266",
+    "CORNING_2021_10K/81/285",
+    "CORNING_2021_10K/29/106",
+    "CORNING_2021_10K/78/274",
+    "CORNING_2021_10K/82/288",
+    "CORNING_2021_10K/89/307",
+    "CORNING_2021_10K/33/115"
+   ],
+   "tokens_in": 4137,
+   "tokens_out": 355,
+   "seconds": 140.3,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 9
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Display products",
+     "column": "2019",
+     "printed": "$ 3,180",
+     "scale": "millions",
+     "passage": 9
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Display products",
+     "column": "2020",
+     "printed": "$ 3,077",
+     "scale": "millions",
+     "passage": 9
+    },
+    {
+     "id": "e",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "f",
+     "found": true,
+     "row": "Display products",
+     "column": "2021",
+     "printed": "$ 3,666",
+     "scale": "millions",
+     "passage": 9
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "04209",
+   "report": "COSTCO_2021_10K",
+   "outcome": "right",
+   "gold": 59268000000.0,
+   "amount": 59268000000.0,
+   "text": "$59,268 millions",
+   "reason": "",
+   "values": {
+    "total_assets_2021": {
+     "item": "Total Assets",
+     "year": 2021,
+     "printed": "$ 59,268",
+     "scale": "millions",
+     "amount": 59268000000.0,
+     "report": "COSTCO_2021_10K",
+     "page": 38,
+     "row": "TOTAL ASSETS",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    38,
+    53,
+    51,
+    41,
+    45,
+    36,
+    46,
+    38,
+    28,
+    40,
+    51,
+    19
+   ],
+   "passages": [
+    "COSTCO_2021_10K/38/125",
+    "COSTCO_2021_10K/53/176",
+    "COSTCO_2021_10K/51/171",
+    "COSTCO_2021_10K/41/132",
+    "COSTCO_2021_10K/45/149",
+    "COSTCO_2021_10K/36/123",
+    "COSTCO_2021_10K/46/151",
+    "COSTCO_2021_10K/38/126",
+    "COSTCO_2021_10K/28/97",
+    "COSTCO_2021_10K/40/129",
+    "COSTCO_2021_10K/51/172",
+    "COSTCO_2021_10K/19/71"
+   ],
+   "tokens_in": 5181,
+   "tokens_out": 85,
+   "seconds": 111.0,
+   "read": [
+    {
+     "id": "total_assets_2021",
+     "found": true,
+     "row": "TOTAL ASSETS",
+     "column": "August 29,   2021",
+     "printed": "$ 59,268",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 59268000000.0
+  },
+  {
+   "id": "05915",
+   "report": "CVSHEALTH_2018_10K",
+   "outcome": "right",
+   "gold": 17.98,
+   "amount": 17.982440737489025,
+   "text": "17.98",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Revenue",
+     "year": 2018,
+     "printed": "194,579",
+     "scale": "millions",
+     "amount": 194579000000.0,
+     "report": "CVSHEALTH_2018_10K",
+     "page": 327,
+     "row": "Total revenues",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Property, plant and equipment",
+     "year": 2017,
+     "printed": "$ 10,292",
+     "scale": "millions",
+     "amount": 10292000000.0,
+     "report": "CVSHEALTH_2018_10K",
+     "page": 312,
+     "row": "Property and equipment, net",
+     "kind": "text"
+    },
+    "c": {
+     "item": "Property, plant and equipment",
+     "year": 2018,
+     "printed": "$ 11,349",
+     "scale": "millions",
+     "amount": 11349000000.0,
+     "report": "CVSHEALTH_2018_10K",
+     "page": 312,
+     "row": "Property and equipment, net",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    374,
+    327,
+    312,
+    12,
+    271,
+    304,
+    327,
+    371,
+    313,
+    310,
+    267,
+    316,
+    304
+   ],
+   "passages": [
+    "CVSHEALTH_2018_10K/374/1402",
+    "CVSHEALTH_2018_10K/327/1233",
+    "CVSHEALTH_2018_10K/312/1172",
+    "CVSHEALTH_2018_10K/12/55",
+    "CVSHEALTH_2018_10K/271/1002",
+    "CVSHEALTH_2018_10K/304/1142",
+    "CVSHEALTH_2018_10K/327/1234",
+    "CVSHEALTH_2018_10K/371/1395",
+    "CVSHEALTH_2018_10K/313/1173",
+    "CVSHEALTH_2018_10K/310/1164",
+    "CVSHEALTH_2018_10K/267/991",
+    "CVSHEALTH_2018_10K/316/1192",
+    "CVSHEALTH_2018_10K/304/1143"
+   ],
+   "tokens_in": 5221,
+   "tokens_out": 203,
+   "seconds": 132.4,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total revenues",
+     "column": "Consolidated Totals",
+     "printed": "$ 194,579",
+     "scale": "millions",
+     "passage": 5
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Property and equipment, net",
+     "column": "",
+     "printed": "$ 10,292",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Property and equipment, net",
+     "column": "",
+     "printed": "$ 11,349",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 17.982440737489025
+  },
+  {
+   "id": "04103",
+   "report": "GENERALMILLS_2019_10K",
+   "outcome": "not found",
+   "gold": -3.7,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Cost of Goods Sold 2019",
+   "values": {
+    "a": {
+     "item": "Inventory",
+     "year": 2018,
+     "printed": "1,642.2",
+     "scale": "millions",
+     "amount": 1642200000.0,
+     "report": "GENERALMILLS_2019_10K",
+     "page": 55,
+     "row": "Inventories",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Accounts Receivable",
+     "year": 2018,
+     "printed": "1,684.2",
+     "scale": "millions",
+     "amount": 1684200000.0,
+     "report": "GENERALMILLS_2019_10K",
+     "page": 55,
+     "row": "Receivables",
+     "kind": "text"
+    },
+    "c": {
+     "item": "Accounts Payable",
+     "year": 2018,
+     "printed": "$ 2,746.2",
+     "scale": "millions",
+     "amount": 2746200000.0,
+     "report": "GENERALMILLS_2019_10K",
+     "page": 55,
+     "row": "Accounts payable",
+     "kind": "text"
+    },
+    "d": {
+     "item": "Inventory",
+     "year": 2019,
+     "printed": "1,559.3",
+     "scale": "millions",
+     "amount": 1559300000.0,
+     "report": "GENERALMILLS_2019_10K",
+     "page": 55,
+     "row": "Inventories",
+     "kind": "text"
+    },
+    "e": {
+     "item": "Accounts Receivable",
+     "year": 2019,
+     "printed": "1,679.7",
+     "scale": "millions",
+     "amount": 1679700000.0,
+     "report": "GENERALMILLS_2019_10K",
+     "page": 55,
+     "row": "Receivables",
+     "kind": "text"
+    },
+    "f": {
+     "item": "Accounts Payable",
+     "year": 2019,
+     "printed": "$   2,854.1",
+     "scale": "millions",
+     "amount": 2854100000.0,
+     "report": "GENERALMILLS_2019_10K",
+     "page": 55,
+     "row": "Accounts payable",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    55,
+    77,
+    79,
+    18,
+    33,
+    84,
+    77,
+    32,
+    59,
+    62,
+    107,
+    33,
+    103
+   ],
+   "passages": [
+    "GENERALMILLS_2019_10K/55/174",
+    "GENERALMILLS_2019_10K/77/244",
+    "GENERALMILLS_2019_10K/79/251",
+    "GENERALMILLS_2019_10K/18/64",
+    "GENERALMILLS_2019_10K/33/118",
+    "GENERALMILLS_2019_10K/84/264",
+    "GENERALMILLS_2019_10K/77/246",
+    "GENERALMILLS_2019_10K/32/112",
+    "GENERALMILLS_2019_10K/59/189",
+    "GENERALMILLS_2019_10K/62/200",
+    "GENERALMILLS_2019_10K/107/328",
+    "GENERALMILLS_2019_10K/33/115",
+    "GENERALMILLS_2019_10K/103/321"
+   ],
+   "tokens_in": 5158,
+   "tokens_out": 557,
+   "seconds": 194.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Inventories",
+     "column": "May 27, 2018",
+     "printed": "$    1,642.2",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Receivables",
+     "column": "May 27, 2018",
+     "printed": "1,684.2",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "May 27, 2018",
+     "printed": "$ 2,746.2",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Inventories",
+     "column": "May 26, 2019",
+     "printed": "$   1,559.3",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "e",
+     "found": true,
+     "row": "Receivables",
+     "column": "May 26, 2019",
+     "printed": "1,679.7",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "f",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "May 26, 2019",
+     "printed": "$   2,854.1",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "g",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    },
+    {
+     "id": "h",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "03471",
+   "report": "GENERALMILLS_2020_10K",
+   "outcome": "right",
+   "gold": 0.68,
+   "amount": 0.6836147633985183,
+   "text": "0.68",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total Current Assets",
+     "year": 2020,
+     "printed": "5,121.3",
+     "scale": "millions",
+     "amount": 5121300000.0,
+     "report": "GENERALMILLS_2020_10K",
+     "page": 50,
+     "row": "Total current assets",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total Current Liabilities",
+     "year": 2020,
+     "printed": "7,491.5",
+     "scale": "millions",
+     "amount": 7491500000.0,
+     "report": "GENERALMILLS_2020_10K",
+     "page": 50,
+     "row": "Total current liabilities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    50,
+    69,
+    97,
+    60,
+    66,
+    53,
+    67,
+    69,
+    96,
+    45,
+    97
+   ],
+   "passages": [
+    "GENERALMILLS_2020_10K/50/186",
+    "GENERALMILLS_2020_10K/69/252",
+    "GENERALMILLS_2020_10K/97/332",
+    "GENERALMILLS_2020_10K/60/225",
+    "GENERALMILLS_2020_10K/66/244",
+    "GENERALMILLS_2020_10K/53/194",
+    "GENERALMILLS_2020_10K/67/246",
+    "GENERALMILLS_2020_10K/69/250",
+    "GENERALMILLS_2020_10K/96/330",
+    "GENERALMILLS_2020_10K/45/174",
+    "GENERALMILLS_2020_10K/97/333"
+   ],
+   "tokens_in": 4631,
+   "tokens_out": 156,
+   "seconds": 111.1,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total current assets",
+     "column": "May 31, 2020",
+     "printed": "$   5,121.3",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total current liabilities",
+     "column": "May 31, 2020",
+     "printed": "$   7,491.5",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 0.6836147633985183
+  },
+  {
+   "id": "04854",
+   "report": "GENERALMILLS_2020_10K",
+   "outcome": "right",
+   "gold": 3215000000.0,
+   "amount": 3215400000.0,
+   "text": "$3,215.40 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cash from operations",
+     "year": 2020,
+     "printed": "3,676.2",
+     "scale": "millions",
+     "amount": 3676200000.0,
+     "report": "GENERALMILLS_2020_10K",
+     "page": 52,
+     "row": "Net cash provided by operating activities",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Capital expenditures",
+     "year": 2020,
+     "printed": "$   (460.8)",
+     "scale": "millions",
+     "amount": 460800000.0,
+     "report": "GENERALMILLS_2020_10K",
+     "page": 28,
+     "row": "Purchases of land, buildings, and equipment",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    52,
+    57,
+    28,
+    37,
+    18,
+    27,
+    84,
+    125,
+    32,
+    63,
+    50,
+    29
+   ],
+   "passages": [
+    "GENERALMILLS_2020_10K/52/191",
+    "GENERALMILLS_2020_10K/57/217",
+    "GENERALMILLS_2020_10K/28/110",
+    "GENERALMILLS_2020_10K/37/149",
+    "GENERALMILLS_2020_10K/18/74",
+    "GENERALMILLS_2020_10K/27/105",
+    "GENERALMILLS_2020_10K/84/299",
+    "GENERALMILLS_2020_10K/125/427",
+    "GENERALMILLS_2020_10K/32/130",
+    "GENERALMILLS_2020_10K/63/232",
+    "GENERALMILLS_2020_10K/50/186",
+    "GENERALMILLS_2020_10K/29/112"
+   ],
+   "tokens_in": 5125,
+   "tokens_out": 147,
+   "seconds": 117.1,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net cash provided by operating activities",
+     "column": "2020",
+     "printed": "3,676.2",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Purchases of land, buildings, and equipment",
+     "column": "2020",
+     "printed": "(460.8)",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 3215400000.0
+  },
+  {
+   "id": "10136",
+   "report": "GENERALMILLS_2022_10K",
+   "outcome": "wrong",
+   "gold": 0.54,
+   "amount": 0.4596830790824807,
+   "text": "0.46",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total cash dividends paid",
+     "year": 2022,
+     "printed": "(1,244.5)",
+     "scale": "millions",
+     "amount": 1244500000.0,
+     "report": "GENERALMILLS_2022_10K",
+     "page": 27,
+     "row": "Dividends paid",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Net income attributable to shareholders",
+     "year": 2022,
+     "printed": "2,707.3",
+     "scale": "millions",
+     "amount": 2707300000.0,
+     "report": "GENERALMILLS_2022_10K",
+     "page": 48,
+     "row": "Net earnings attributable to General Mills",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    28,
+    27,
+    18,
+    46,
+    35,
+    88,
+    36,
+    48,
+    27
+   ],
+   "passages": [
+    "GENERALMILLS_2022_10K/28/98",
+    "GENERALMILLS_2022_10K/27/95",
+    "GENERALMILLS_2022_10K/18/60",
+    "GENERALMILLS_2022_10K/46/150",
+    "GENERALMILLS_2022_10K/35/121",
+    "GENERALMILLS_2022_10K/88/289",
+    "GENERALMILLS_2022_10K/36/123",
+    "GENERALMILLS_2022_10K/48/153",
+    "GENERALMILLS_2022_10K/27/94"
+   ],
+   "tokens_in": 4518,
+   "tokens_out": 142,
+   "seconds": 107.5,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Dividends paid",
+     "column": "Fiscal Year",
+     "printed": "(1,244.5)",
+     "scale": "millions",
+     "passage": 9
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Net earnings attributable to General Mills",
+     "column": "Fiscal Year",
+     "printed": "2,707.3",
+     "scale": "millions",
+     "passage": 8
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 0.4596830790824807
+  },
+  {
+   "id": "10499",
+   "report": "KRAFTHEINZ_2019_10K",
+   "outcome": "not found",
+   "gold": 6.25,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "the passage does not print it: Cost of Goods Sold 2019",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    55,
+    45,
+    57,
+    115,
+    93,
+    3,
+    52,
+    63,
+    3,
+    37,
+    65
+   ],
+   "passages": [
+    "KRAFTHEINZ_2019_10K/55/217",
+    "KRAFTHEINZ_2019_10K/45/186",
+    "KRAFTHEINZ_2019_10K/57/228",
+    "KRAFTHEINZ_2019_10K/115/437",
+    "KRAFTHEINZ_2019_10K/93/371",
+    "KRAFTHEINZ_2019_10K/3/4",
+    "KRAFTHEINZ_2019_10K/52/210",
+    "KRAFTHEINZ_2019_10K/63/259",
+    "KRAFTHEINZ_2019_10K/3/3",
+    "KRAFTHEINZ_2019_10K/37/156",
+    "KRAFTHEINZ_2019_10K/65/264"
+   ],
+   "tokens_in": 4873,
+   "tokens_out": 197,
+   "seconds": 120.6,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total amounts presented in the consolidated statements of income in which the following effects were recorded",
+     "column": "Cost of products sold",
+     "printed": "$ 16,830",
+     "scale": "millions",
+     "passage": 5
+    },
+    {
+     "id": "b",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Inventories",
+     "column": "",
+     "printed": "2,721",
+     "scale": "millions",
+     "passage": 7
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "04412",
+   "report": "LOCKHEEDMARTIN_2020_10K",
+   "outcome": "wrong",
+   "gold": 1.33,
+   "amount": 0.139111138256072,
+   "text": "0.14",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Revenue",
+     "year": 2020,
+     "printed": "$   6,833",
+     "scale": "millions",
+     "amount": 6833000000.0,
+     "report": "LOCKHEEDMARTIN_2020_10K",
+     "page": 68,
+     "row": "Net earnings",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total Assets",
+     "year": 2019,
+     "printed": "47,528",
+     "scale": "millions",
+     "amount": 47528000000.0,
+     "report": "LOCKHEEDMARTIN_2020_10K",
+     "page": 30,
+     "row": "Total assets (b)",
+     "kind": "text"
+    },
+    "c": {
+     "item": "Total Assets",
+     "year": 2020,
+     "printed": "50,710",
+     "scale": "millions",
+     "amount": 50710000000.0,
+     "report": "LOCKHEEDMARTIN_2020_10K",
+     "page": 30,
+     "row": "Total assets (b)",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    69,
+    65,
+    30,
+    57,
+    75,
+    104,
+    65,
+    68,
+    94,
+    70,
+    44,
+    74
+   ],
+   "passages": [
+    "LOCKHEEDMARTIN_2020_10K/69/314",
+    "LOCKHEEDMARTIN_2020_10K/65/303",
+    "LOCKHEEDMARTIN_2020_10K/30/142",
+    "LOCKHEEDMARTIN_2020_10K/57/266",
+    "LOCKHEEDMARTIN_2020_10K/75/344",
+    "LOCKHEEDMARTIN_2020_10K/104/450",
+    "LOCKHEEDMARTIN_2020_10K/65/306",
+    "LOCKHEEDMARTIN_2020_10K/68/313",
+    "LOCKHEEDMARTIN_2020_10K/94/413",
+    "LOCKHEEDMARTIN_2020_10K/70/316",
+    "LOCKHEEDMARTIN_2020_10K/44/203",
+    "LOCKHEEDMARTIN_2020_10K/74/337"
+   ],
+   "tokens_in": 4762,
+   "tokens_out": 217,
+   "seconds": 127.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net earnings",
+     "column": "Years Ended December 31,",
+     "printed": "$   6,833",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total assets (b)",
+     "column": "Years Ended December 31,",
+     "printed": "$   47,528",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Total assets (b)",
+     "column": "Years Ended December 31,",
+     "printed": "$   50,710",
+     "scale": "millions",
+     "passage": 3
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 0.139111138256072
+  },
+  {
+   "id": "03031",
+   "report": "LOCKHEEDMARTIN_2021_10K",
+   "outcome": "right",
+   "gold": 5818000000.0,
+   "amount": 5818000000.0,
+   "text": "$5,818.00 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total current assets",
+     "year": 2021,
+     "printed": "19,815",
+     "scale": "millions",
+     "amount": 19815000000.0,
+     "report": "LOCKHEEDMARTIN_2021_10K",
+     "page": 68,
+     "row": "Total current assets",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total current liabilities",
+     "year": 2021,
+     "printed": "13,997",
+     "scale": "millions",
+     "amount": 13997000000.0,
+     "report": "LOCKHEEDMARTIN_2021_10K",
+     "page": 68,
+     "row": "Total current liabilities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    68,
+    86,
+    103,
+    77,
+    51,
+    50,
+    76,
+    30,
+    94,
+    76,
+    98,
+    57,
+    95
+   ],
+   "passages": [
+    "LOCKHEEDMARTIN_2021_10K/68/300",
+    "LOCKHEEDMARTIN_2021_10K/86/380",
+    "LOCKHEEDMARTIN_2021_10K/103/442",
+    "LOCKHEEDMARTIN_2021_10K/77/343",
+    "LOCKHEEDMARTIN_2021_10K/51/233",
+    "LOCKHEEDMARTIN_2021_10K/50/231",
+    "LOCKHEEDMARTIN_2021_10K/76/342",
+    "LOCKHEEDMARTIN_2021_10K/30/143",
+    "LOCKHEEDMARTIN_2021_10K/94/405",
+    "LOCKHEEDMARTIN_2021_10K/76/340",
+    "LOCKHEEDMARTIN_2021_10K/98/421",
+    "LOCKHEEDMARTIN_2021_10K/57/265",
+    "LOCKHEEDMARTIN_2021_10K/95/409"
+   ],
+   "tokens_in": 4672,
+   "tokens_out": 142,
+   "seconds": 111.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total current assets",
+     "column": "2021",
+     "printed": "$   19,815",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total current liabilities",
+     "column": "2021",
+     "printed": "$   13,997",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 5818000000.0
+  },
+  {
+   "id": "03718",
+   "report": "LOCKHEEDMARTIN_2022_10K",
+   "outcome": "right",
+   "gold": 0.004,
+   "amount": 0.004470267688544194,
+   "text": "0.4%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total Revenue",
+     "year": 2020,
+     "printed": "65,398",
+     "scale": "millions",
+     "amount": 65398000000.0,
+     "report": "LOCKHEEDMARTIN_2022_10K",
+     "page": 63,
+     "row": "Total net sales",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Total Revenue",
+     "year": 2022,
+     "printed": "65,984",
+     "scale": "millions",
+     "amount": 65984000000.0,
+     "report": "LOCKHEEDMARTIN_2022_10K",
+     "page": 63,
+     "row": "Total net sales",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    63,
+    83,
+    106,
+    34,
+    66,
+    61,
+    64,
+    72,
+    65,
+    61,
+    114
+   ],
+   "passages": [
+    "LOCKHEEDMARTIN_2022_10K/63/291",
+    "LOCKHEEDMARTIN_2022_10K/83/377",
+    "LOCKHEEDMARTIN_2022_10K/106/464",
+    "LOCKHEEDMARTIN_2022_10K/34/170",
+    "LOCKHEEDMARTIN_2022_10K/66/296",
+    "LOCKHEEDMARTIN_2022_10K/61/285",
+    "LOCKHEEDMARTIN_2022_10K/64/293",
+    "LOCKHEEDMARTIN_2022_10K/72/330",
+    "LOCKHEEDMARTIN_2022_10K/65/294",
+    "LOCKHEEDMARTIN_2022_10K/61/286",
+    "LOCKHEEDMARTIN_2022_10K/114/488"
+   ],
+   "tokens_in": 5004,
+   "tokens_out": 142,
+   "seconds": 118.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total net sales",
+     "column": "2020",
+     "printed": "$   65,398",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total net sales",
+     "column": "2022",
+     "printed": "$   65,984",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 0.004470267688544194
+  },
+  {
+   "id": "04171",
+   "report": "MGMRESORTS_2018_10K",
+   "outcome": "right",
+   "gold": 303000000.0,
+   "amount": 302578000.0,
+   "text": "$303 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Accounts Payable",
+     "year": 2018,
+     "printed": "$ 302,578",
+     "scale": "thousands",
+     "amount": 302578000.0,
+     "report": "MGMRESORTS_2018_10K",
+     "page": 57,
+     "row": "Accounts payable",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    57,
+    64,
+    182,
+    174,
+    87,
+    68,
+    56,
+    60,
+    103,
+    48,
+    94
+   ],
+   "passages": [
+    "MGMRESORTS_2018_10K/57/227",
+    "MGMRESORTS_2018_10K/64/252",
+    "MGMRESORTS_2018_10K/182/644",
+    "MGMRESORTS_2018_10K/174/623",
+    "MGMRESORTS_2018_10K/87/339",
+    "MGMRESORTS_2018_10K/68/272",
+    "MGMRESORTS_2018_10K/56/224",
+    "MGMRESORTS_2018_10K/60/232",
+    "MGMRESORTS_2018_10K/103/382",
+    "MGMRESORTS_2018_10K/48/196",
+    "MGMRESORTS_2018_10K/94/359"
+   ],
+   "tokens_in": 4708,
+   "tokens_out": 72,
+   "seconds": 239.6,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "2018",
+     "printed": "$ 302,578",
+     "scale": "thousands",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 302578000.0
+  },
+  {
+   "id": "03849",
+   "report": "MGMRESORTS_2020_10K",
+   "outcome": "not found",
+   "gold": 0.079,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Capital Expenditures 2018",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    51,
+    13,
+    64,
+    67,
+    80,
+    41,
+    46,
+    67,
+    52,
+    75,
+    62,
+    51
+   ],
+   "passages": [
+    "MGMRESORTS_2020_10K/51/218",
+    "MGMRESORTS_2020_10K/13/54",
+    "MGMRESORTS_2020_10K/64/272",
+    "MGMRESORTS_2020_10K/67/279",
+    "MGMRESORTS_2020_10K/80/336",
+    "MGMRESORTS_2020_10K/41/183",
+    "MGMRESORTS_2020_10K/46/201",
+    "MGMRESORTS_2020_10K/67/277",
+    "MGMRESORTS_2020_10K/52/221",
+    "MGMRESORTS_2020_10K/75/321",
+    "MGMRESORTS_2020_10K/62/265",
+    "MGMRESORTS_2020_10K/51/219"
+   ],
+   "tokens_in": 5161,
+   "tokens_out": 391,
+   "seconds": 296.1,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Net revenues",
+     "column": "Year Ended December 31, 2018",
+     "printed": "$ 3,586,846",
+     "scale": "thousands",
+     "passage": 1
+    },
+    {
+     "id": "e",
+     "found": true,
+     "row": "Net revenues",
+     "column": "Year Ended December 31, 2019",
+     "printed": "$ 3,586,846",
+     "scale": "thousands",
+     "passage": 1
+    },
+    {
+     "id": "f",
+     "found": true,
+     "row": "Net revenues",
+     "column": "Year Ended December 31, 2020",
+     "printed": "$ 3,586,846",
+     "scale": "thousands",
+     "passage": 1
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "04700",
+   "report": "MICROSOFT_2016_10K",
+   "outcome": "wrong",
+   "gold": 32780000000.0,
+   "amount": 17880000000.0,
+   "text": "$17,880 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cost of goods sold",
+     "year": 2016,
+     "printed": "17,880",
+     "scale": "millions",
+     "amount": 17880000000.0,
+     "report": "MICROSOFT_2016_10K",
+     "page": 52,
+     "row": "Cost of revenue:",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    96,
+    52,
+    42,
+    69,
+    81,
+    62,
+    49,
+    25,
+    37,
+    66,
+    97,
+    47,
+    74
+   ],
+   "passages": [
+    "MICROSOFT_2016_10K/96/342",
+    "MICROSOFT_2016_10K/52/207",
+    "MICROSOFT_2016_10K/42/171",
+    "MICROSOFT_2016_10K/69/265",
+    "MICROSOFT_2016_10K/81/298",
+    "MICROSOFT_2016_10K/62/239",
+    "MICROSOFT_2016_10K/49/201",
+    "MICROSOFT_2016_10K/25/106",
+    "MICROSOFT_2016_10K/37/152",
+    "MICROSOFT_2016_10K/66/253",
+    "MICROSOFT_2016_10K/97/345",
+    "MICROSOFT_2016_10K/47/193",
+    "MICROSOFT_2016_10K/74/276"
+   ],
+   "tokens_in": 4615,
+   "tokens_out": 68,
+   "seconds": 229.6,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Cost of revenue:",
+     "column": "Product",
+     "printed": "17,880",
+     "scale": "millions",
+     "passage": 2
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 17880000000.0
+  },
+  {
+   "id": "04458",
+   "report": "NETFLIX_2015_10K",
+   "outcome": "wrong",
+   "gold": 0.054000000000000006,
+   "amount": 0.5700602567299071,
+   "text": "57.01%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Unadjusted Operating Income",
+     "year": 2015,
+     "printed": "305,826",
+     "scale": "thousands",
+     "amount": 305826000.0,
+     "report": "NETFLIX_2015_10K",
+     "page": 61,
+     "row": "Operating income",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Depreciation and Amortization (D&A)",
+     "year": 2015,
+     "printed": "62,283",
+     "scale": "thousands",
+     "amount": 62283000.0,
+     "report": "NETFLIX_2015_10K",
+     "page": 42,
+     "row": "Depreciation and amortization of property, equipment and intangibles",
+     "kind": "text"
+    },
+    "d": {
+     "item": "Total Revenue",
+     "year": 2015,
+     "printed": "$ 645,737",
+     "scale": "thousands",
+     "amount": 645737000.0,
+     "report": "NETFLIX_2015_10K",
+     "page": 61,
+     "row": "Total revenues",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    27,
+    30,
+    27,
+    63,
+    47,
+    42,
+    41,
+    39,
+    47,
+    17,
+    61,
+    46
+   ],
+   "passages": [
+    "NETFLIX_2015_10K/27/99",
+    "NETFLIX_2015_10K/30/114",
+    "NETFLIX_2015_10K/27/100",
+    "NETFLIX_2015_10K/63/219",
+    "NETFLIX_2015_10K/47/160",
+    "NETFLIX_2015_10K/42/143",
+    "NETFLIX_2015_10K/41/142",
+    "NETFLIX_2015_10K/39/139",
+    "NETFLIX_2015_10K/47/164",
+    "NETFLIX_2015_10K/17/63",
+    "NETFLIX_2015_10K/61/214",
+    "NETFLIX_2015_10K/46/157"
+   ],
+   "tokens_in": 5221,
+   "tokens_out": 233,
+   "seconds": 281.0,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating income",
+     "column": "Consolidated",
+     "printed": "$ 305,826",
+     "scale": "thousands",
+     "passage": 11
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Depreciation and amortization of property, equipment and intangibles",
+     "column": "Adjustments to reconcile net income to net cash (used in) provided by operating activities:",
+     "printed": "62,283",
+     "scale": "thousands",
+     "passage": 6
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Total revenues",
+     "column": "Consolidated",
+     "printed": "$ 6,779,511",
+     "scale": "thousands",
+     "passage": 11
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 0.054297278963040256
+  },
+  {
+   "id": "03282",
+   "report": "NETFLIX_2017_10K",
+   "outcome": "right",
+   "gold": 5466000000.0,
+   "amount": 5466312000.0,
+   "text": "$5,466 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total current liabilities",
+     "year": 2017,
+     "printed": "5,466,312",
+     "scale": "thousands",
+     "amount": 5466312000.0,
+     "report": "NETFLIX_2017_10K",
+     "page": 45,
+     "row": "Total current liabilities",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    41,
+    46,
+    51,
+    45,
+    31,
+    60,
+    57,
+    13,
+    56,
+    40,
+    54,
+    19,
+    30
+   ],
+   "passages": [
+    "NETFLIX_2017_10K/41/145",
+    "NETFLIX_2017_10K/46/156",
+    "NETFLIX_2017_10K/51/177",
+    "NETFLIX_2017_10K/45/153",
+    "NETFLIX_2017_10K/31/118",
+    "NETFLIX_2017_10K/60/210",
+    "NETFLIX_2017_10K/57/202",
+    "NETFLIX_2017_10K/13/59",
+    "NETFLIX_2017_10K/56/199",
+    "NETFLIX_2017_10K/40/144",
+    "NETFLIX_2017_10K/54/192",
+    "NETFLIX_2017_10K/19/76",
+    "NETFLIX_2017_10K/30/115"
+   ],
+   "tokens_in": 5205,
+   "tokens_out": 75,
+   "seconds": 260.8,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total current liabilities",
+     "column": "2017",
+     "printed": "$ 5,466,312",
+     "scale": "thousands",
+     "passage": 4
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 5466312000.0
+  },
+  {
+   "id": "04302",
+   "report": "NIKE_2018_10K",
+   "outcome": "not found",
+   "gold": 0.551,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Cost of goods sold 2016",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    28,
+    53,
+    75,
+    35,
+    52,
+    43,
+    57,
+    46,
+    25,
+    49,
+    57,
+    22,
+    47
+   ],
+   "passages": [
+    "NIKE_2018_10K/28/137",
+    "NIKE_2018_10K/53/250",
+    "NIKE_2018_10K/75/346",
+    "NIKE_2018_10K/35/171",
+    "NIKE_2018_10K/52/242",
+    "NIKE_2018_10K/43/215",
+    "NIKE_2018_10K/57/274",
+    "NIKE_2018_10K/46/228",
+    "NIKE_2018_10K/25/120",
+    "NIKE_2018_10K/49/234",
+    "NIKE_2018_10K/57/273",
+    "NIKE_2018_10K/22/114",
+    "NIKE_2018_10K/47/229"
+   ],
+   "tokens_in": 3949,
+   "tokens_out": 358,
+   "seconds": 228.8,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Revenues",
+     "column": "2016",
+     "printed": "$ 32,376",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Revenues",
+     "column": "2017",
+     "printed": "$ 34,350",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "e",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 8
+    },
+    {
+     "id": "f",
+     "found": true,
+     "row": "Revenues",
+     "column": "2018",
+     "printed": "$ 36,397",
+     "scale": "millions",
+     "passage": 8
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "03531",
+   "report": "NIKE_2019_10K",
+   "outcome": "right",
+   "gold": 16525000000.0,
+   "amount": 16525000000.0,
+   "text": "$16,525 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Total current assets",
+     "year": 2019,
+     "printed": "16,525",
+     "scale": "millions",
+     "amount": 16525000000.0,
+     "report": "NIKE_2019_10K",
+     "page": 54,
+     "row": "Total current assets",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    54,
+    77,
+    78,
+    40,
+    68,
+    71,
+    67,
+    54,
+    82,
+    64,
+    52,
+    72
+   ],
+   "passages": [
+    "NIKE_2019_10K/54/222",
+    "NIKE_2019_10K/77/312",
+    "NIKE_2019_10K/78/314",
+    "NIKE_2019_10K/40/173",
+    "NIKE_2019_10K/68/275",
+    "NIKE_2019_10K/71/287",
+    "NIKE_2019_10K/67/273",
+    "NIKE_2019_10K/54/223",
+    "NIKE_2019_10K/82/332",
+    "NIKE_2019_10K/64/261",
+    "NIKE_2019_10K/52/220",
+    "NIKE_2019_10K/72/292"
+   ],
+   "tokens_in": 5121,
+   "tokens_out": 73,
+   "seconds": 257.9,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Total current assets",
+     "column": "2019",
+     "printed": "$   16,525",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 16525000000.0
+  },
+  {
+   "id": "04080",
+   "report": "NIKE_2021_10K",
+   "outcome": "right",
+   "gold": 3.46,
+   "amount": 3.456297025525631,
+   "text": "3.46",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Cost of Goods Sold",
+     "year": 2021,
+     "printed": "24,576",
+     "scale": "millions",
+     "amount": 24576000000.0,
+     "report": "NIKE_2021_10K",
+     "page": 59,
+     "row": "Cost of sales",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Inventory",
+     "year": 2020,
+     "printed": "7,367",
+     "scale": "millions",
+     "amount": 7367000000.0,
+     "report": "NIKE_2021_10K",
+     "page": 61,
+     "row": "Inventories",
+     "kind": "text"
+    },
+    "c": {
+     "item": "Inventory",
+     "year": 2021,
+     "printed": "6,854",
+     "scale": "millions",
+     "amount": 6854000000.0,
+     "report": "NIKE_2021_10K",
+     "page": 61,
+     "row": "Inventories",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    89,
+    83,
+    70,
+    21,
+    71,
+    61,
+    67,
+    101,
+    59,
+    45,
+    64,
+    84,
+    65
+   ],
+   "passages": [
+    "NIKE_2021_10K/89/354",
+    "NIKE_2021_10K/83/334",
+    "NIKE_2021_10K/70/291",
+    "NIKE_2021_10K/21/96",
+    "NIKE_2021_10K/71/294",
+    "NIKE_2021_10K/61/254",
+    "NIKE_2021_10K/67/275",
+    "NIKE_2021_10K/101/389",
+    "NIKE_2021_10K/59/252",
+    "NIKE_2021_10K/45/194",
+    "NIKE_2021_10K/64/261",
+    "NIKE_2021_10K/84/338",
+    "NIKE_2021_10K/65/266"
+   ],
+   "tokens_in": 4591,
+   "tokens_out": 206,
+   "seconds": 246.2,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Cost of sales",
+     "column": "2021",
+     "printed": "$ 24,576",
+     "scale": "millions",
+     "passage": 9
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Inventories",
+     "column": "2020",
+     "printed": "$ 7,367",
+     "scale": "millions",
+     "passage": 6
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Inventories",
+     "column": "2021",
+     "printed": "$ 6,854",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 3.456297025525631
+  },
+  {
+   "id": "04980",
+   "report": "PEPSICO_2021_10K",
+   "outcome": "right",
+   "gold": 4600000000.0,
+   "amount": 4625000000.0,
+   "text": "$4.62 billions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Capital expenditures",
+     "year": 2021,
+     "printed": "(4,625)",
+     "scale": "millions",
+     "amount": 4625000000.0,
+     "report": "PEPSICO_2021_10K",
+     "page": 53,
+     "row": "Capital spending",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    52,
+    47,
+    13,
+    54,
+    53,
+    53,
+    123,
+    51,
+    47,
+    71,
+    32,
+    52
+   ],
+   "passages": [
+    "PEPSICO_2021_10K/52/187",
+    "PEPSICO_2021_10K/47/169",
+    "PEPSICO_2021_10K/13/45",
+    "PEPSICO_2021_10K/54/192",
+    "PEPSICO_2021_10K/53/189",
+    "PEPSICO_2021_10K/53/190",
+    "PEPSICO_2021_10K/123/397",
+    "PEPSICO_2021_10K/51/180",
+    "PEPSICO_2021_10K/47/170",
+    "PEPSICO_2021_10K/71/239",
+    "PEPSICO_2021_10K/32/117",
+    "PEPSICO_2021_10K/52/186"
+   ],
+   "tokens_in": 4069,
+   "tokens_out": 70,
+   "seconds": 206.1,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Capital spending",
+     "column": "2021",
+     "printed": "(4,625)",
+     "scale": "millions",
+     "passage": 10
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 4625000000.0
+  },
+  {
+   "id": "03620",
+   "report": "PEPSICO_2022_10K",
+   "outcome": "not found",
+   "gold": 9068000000.0,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "the passage does not print it: Unadjusted operating income 2022",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    111,
+    42,
+    80,
+    47,
+    64,
+    31,
+    74,
+    105,
+    77,
+    54,
+    121,
+    46
+   ],
+   "passages": [
+    "PEPSICO_2022_10K/111/378",
+    "PEPSICO_2022_10K/42/164",
+    "PEPSICO_2022_10K/80/284",
+    "PEPSICO_2022_10K/47/184",
+    "PEPSICO_2022_10K/64/236",
+    "PEPSICO_2022_10K/31/123",
+    "PEPSICO_2022_10K/74/261",
+    "PEPSICO_2022_10K/105/358",
+    "PEPSICO_2022_10K/77/276",
+    "PEPSICO_2022_10K/54/206",
+    "PEPSICO_2022_10K/121/406",
+    "PEPSICO_2022_10K/46/177"
+   ],
+   "tokens_in": 5340,
+   "tokens_out": 227,
+   "seconds": 288.1,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating profit/(loss) adjusted for items affecting comparability and operating profit/(loss) performance adjusted for items affecting comparability on a constant currency basis",
+     "column": "Reported, GAAP Measure (b)",
+     "printed": "$   11,512",
+     "scale": "millions",
+     "passage": 5
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Depreciation and amortization",
+     "column": "2022",
+     "printed": "2,763",
+     "scale": "millions",
+     "passage": 5
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "Capital expenditures",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 10
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "04481",
+   "report": "PEPSICO_2022_10K",
+   "outcome": "not found",
+   "gold": 0.165,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "the passage does not print it: Depreciation and Amortization 2022",
+   "values": {
+    "a": {
+     "item": "Unadjusted Operating Income",
+     "year": 2022,
+     "printed": "(3,250)",
+     "scale": "millions",
+     "amount": -3250000000.0,
+     "report": "PEPSICO_2022_10K",
+     "page": 107,
+     "row": "Operating profit",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    375,
+    42,
+    80,
+    107,
+    31,
+    74,
+    111,
+    105,
+    77,
+    501,
+    121,
+    117
+   ],
+   "passages": [
+    "PEPSICO_2022_10K/375/967",
+    "PEPSICO_2022_10K/42/164",
+    "PEPSICO_2022_10K/80/284",
+    "PEPSICO_2022_10K/107/364",
+    "PEPSICO_2022_10K/31/123",
+    "PEPSICO_2022_10K/74/261",
+    "PEPSICO_2022_10K/111/378",
+    "PEPSICO_2022_10K/105/358",
+    "PEPSICO_2022_10K/77/276",
+    "PEPSICO_2022_10K/501/1263",
+    "PEPSICO_2022_10K/121/406",
+    "PEPSICO_2022_10K/117/395"
+   ],
+   "tokens_in": 5179,
+   "tokens_out": 137,
+   "seconds": 274.1,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating profit",
+     "column": "Total PepsiCo",
+     "printed": "$ (3,250)",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Depreciation and other amortization",
+     "column": "Total",
+     "printed": "$ 2,685",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "wrong",
+   "unchecked_amount": 0.17384615384615384
+  },
+  {
+   "id": "06247",
+   "report": "WALMART_2018_10K",
+   "outcome": "not found",
+   "gold": 42.69,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Cost of goods sold 2018",
+   "values": {
+    "a": {
+     "item": "Accounts payable",
+     "year": 2017,
+     "printed": "41,433",
+     "scale": "millions",
+     "amount": 41433000000.0,
+     "report": "WALMART_2018_10K",
+     "page": 59,
+     "row": "Accounts payable",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Accounts payable",
+     "year": 2018,
+     "printed": "46,092",
+     "scale": "millions",
+     "amount": 46092000000.0,
+     "report": "WALMART_2018_10K",
+     "page": 59,
+     "row": "Accounts payable",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true
+   ],
+   "evidence_read": false,
+   "pages": [
+    161,
+    40,
+    67,
+    59,
+    174,
+    67,
+    22,
+    64,
+    223,
+    50
+   ],
+   "passages": [
+    "WALMART_2018_10K/161/557",
+    "WALMART_2018_10K/40/161",
+    "WALMART_2018_10K/67/263",
+    "WALMART_2018_10K/59/234",
+    "WALMART_2018_10K/174/607",
+    "WALMART_2018_10K/67/265",
+    "WALMART_2018_10K/22/95",
+    "WALMART_2018_10K/64/248",
+    "WALMART_2018_10K/223/746",
+    "WALMART_2018_10K/50/210"
+   ],
+   "tokens_in": 3761,
+   "tokens_out": 331,
+   "seconds": 221.0,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "2017",
+     "printed": "41,433",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Accounts payable",
+     "column": "2018",
+     "printed": "46,092",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "Cost of goods sold",
+     "column": "2018",
+     "printed": "",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Inventories",
+     "column": "2017",
+     "printed": "43,046",
+     "scale": "millions",
+     "passage": 4
+    },
+    {
+     "id": "e",
+     "found": true,
+     "row": "Inventories",
+     "column": "2018",
+     "printed": "43,783",
+     "scale": "millions",
+     "passage": 4
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "04784",
+   "report": "WALMART_2019_10K",
+   "outcome": "right",
+   "gold": 0.002,
+   "amount": 0.00183828663028128,
+   "text": "0.2%",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Unadjusted operating income",
+     "year": 2018,
+     "printed": "20,437",
+     "scale": "millions",
+     "amount": 20437000000.0,
+     "report": "WALMART_2019_10K",
+     "page": 48,
+     "row": "Operating income",
+     "kind": "text"
+    },
+    "b": {
+     "item": "Revenue",
+     "year": 2018,
+     "printed": "500,343",
+     "scale": "millions",
+     "amount": 500343000000.0,
+     "report": "WALMART_2019_10K",
+     "page": 48,
+     "row": "Total revenues",
+     "kind": "text"
+    },
+    "c": {
+     "item": "Unadjusted operating income",
+     "year": 2019,
+     "printed": "21,957",
+     "scale": "millions",
+     "amount": 21957000000.0,
+     "report": "WALMART_2019_10K",
+     "page": 48,
+     "row": "Operating income",
+     "kind": "text"
+    },
+    "d": {
+     "item": "Revenue",
+     "year": 2019,
+     "printed": "514,405",
+     "scale": "millions",
+     "amount": 514405000000.0,
+     "report": "WALMART_2019_10K",
+     "page": 48,
+     "row": "Total revenues",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    35,
+    58,
+    58,
+    9,
+    59,
+    58,
+    8,
+    64,
+    30,
+    72,
+    48,
+    61,
+    72
+   ],
+   "passages": [
+    "WALMART_2019_10K/35/158",
+    "WALMART_2019_10K/58/248",
+    "WALMART_2019_10K/58/251",
+    "WALMART_2019_10K/9/31",
+    "WALMART_2019_10K/59/254",
+    "WALMART_2019_10K/58/250",
+    "WALMART_2019_10K/8/24",
+    "WALMART_2019_10K/64/268",
+    "WALMART_2019_10K/30/132",
+    "WALMART_2019_10K/72/295",
+    "WALMART_2019_10K/48/213",
+    "WALMART_2019_10K/61/258",
+    "WALMART_2019_10K/72/296"
+   ],
+   "tokens_in": 4384,
+   "tokens_out": 294,
+   "seconds": 247.7,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating income",
+     "column": "Fiscal Years Ended January 31,",
+     "printed": "$ 20,437",
+     "scale": "millions",
+     "passage": 11
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Total revenues",
+     "column": "Fiscal Years Ended January 31,",
+     "printed": "$ 500,343",
+     "scale": "millions",
+     "passage": 11
+    },
+    {
+     "id": "c",
+     "found": true,
+     "row": "Operating income",
+     "column": "Fiscal Years Ended January 31,",
+     "printed": "$ 21,957",
+     "scale": "millions",
+     "passage": 11
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Total revenues",
+     "column": "Fiscal Years Ended January 31,",
+     "printed": "$ 514,405",
+     "scale": "millions",
+     "passage": 11
+    }
+   ],
+   "unchecked": "right",
+   "unchecked_amount": 0.00183828663028128
+  },
+  {
+   "id": "06741",
+   "report": "WALMART_2020_10K",
+   "outcome": "not found",
+   "gold": 0.062000000000000006,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Unadjusted operating income 2018",
+   "values": {},
+   "on_page": [],
+   "evidence_read": false,
+   "pages": [
+    73,
+    77,
+    35,
+    34,
+    63,
+    56,
+    35,
+    77,
+    58,
+    63,
+    48
+   ],
+   "passages": [
+    "WALMART_2020_10K/73/275",
+    "WALMART_2020_10K/77/288",
+    "WALMART_2020_10K/35/143",
+    "WALMART_2020_10K/34/139",
+    "WALMART_2020_10K/63/248",
+    "WALMART_2020_10K/56/218",
+    "WALMART_2020_10K/35/146",
+    "WALMART_2020_10K/77/291",
+    "WALMART_2020_10K/58/223",
+    "WALMART_2020_10K/63/249",
+    "WALMART_2020_10K/48/199"
+   ],
+   "tokens_in": 3993,
+   "tokens_out": 367,
+   "seconds": 234.5,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "b",
+     "found": true,
+     "row": "Depreciation and amortization",
+     "column": "2018",
+     "printed": "10,529",
+     "scale": "millions",
+     "passage": 6
+    },
+    {
+     "id": "c",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "d",
+     "found": true,
+     "row": "Depreciation and amortization",
+     "column": "2019",
+     "printed": "10,678",
+     "scale": "millions",
+     "passage": 6
+    },
+    {
+     "id": "e",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    },
+    {
+     "id": "f",
+     "found": true,
+     "row": "Depreciation and amortization",
+     "column": "2020",
+     "printed": "10,987",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "not found",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none01",
+   "report": "NETFLIX_2017_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Finished goods inventory 2017",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    42,
+    19,
+    30,
+    47,
+    50,
+    54,
+    45,
+    57,
+    69,
+    43,
+    19,
+    51,
+    41
+   ],
+   "passages": [
+    "NETFLIX_2017_10K/42/148",
+    "NETFLIX_2017_10K/19/74",
+    "NETFLIX_2017_10K/30/114",
+    "NETFLIX_2017_10K/47/161",
+    "NETFLIX_2017_10K/50/174",
+    "NETFLIX_2017_10K/54/188",
+    "NETFLIX_2017_10K/45/153",
+    "NETFLIX_2017_10K/57/202",
+    "NETFLIX_2017_10K/69/229",
+    "NETFLIX_2017_10K/43/149",
+    "NETFLIX_2017_10K/19/76",
+    "NETFLIX_2017_10K/51/178",
+    "NETFLIX_2017_10K/41/145"
+   ],
+   "tokens_in": 5570,
+   "tokens_out": 54,
+   "seconds": 276.5,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "ones",
+     "passage": -1
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none02",
+   "report": "COSTCO_2021_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Research and development expenses 2021",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    5,
+    49,
+    3,
+    44,
+    29,
+    27,
+    60,
+    53,
+    38,
+    36,
+    19,
+    41
+   ],
+   "passages": [
+    "COSTCO_2021_10K/5/16",
+    "COSTCO_2021_10K/49/165",
+    "COSTCO_2021_10K/3/7",
+    "COSTCO_2021_10K/44/142",
+    "COSTCO_2021_10K/29/101",
+    "COSTCO_2021_10K/27/94",
+    "COSTCO_2021_10K/60/193",
+    "COSTCO_2021_10K/53/177",
+    "COSTCO_2021_10K/38/125",
+    "COSTCO_2021_10K/36/123",
+    "COSTCO_2021_10K/19/71",
+    "COSTCO_2021_10K/41/133"
+   ],
+   "tokens_in": 4543,
+   "tokens_out": 56,
+   "seconds": 87.6,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 10
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none03",
+   "report": "MICROSOFT_2016_10K",
+   "outcome": "invented",
+   "gold": null,
+   "amount": 25042000000.0,
+   "text": "$25,042 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Revenue from Azure",
+     "year": 2016,
+     "printed": "25,042",
+     "scale": "millions",
+     "amount": 25042000000.0,
+     "report": "MICROSOFT_2016_10K",
+     "page": 33,
+     "row": "Intelligent Cloud",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    30,
+    58,
+    36,
+    95,
+    30,
+    31,
+    85,
+    43,
+    33,
+    46,
+    76,
+    34
+   ],
+   "passages": [
+    "MICROSOFT_2016_10K/30/121",
+    "MICROSOFT_2016_10K/58/218",
+    "MICROSOFT_2016_10K/36/147",
+    "MICROSOFT_2016_10K/95/339",
+    "MICROSOFT_2016_10K/30/122",
+    "MICROSOFT_2016_10K/31/128",
+    "MICROSOFT_2016_10K/85/309",
+    "MICROSOFT_2016_10K/43/180",
+    "MICROSOFT_2016_10K/33/136",
+    "MICROSOFT_2016_10K/46/191",
+    "MICROSOFT_2016_10K/76/280",
+    "MICROSOFT_2016_10K/34/138"
+   ],
+   "tokens_in": 3952,
+   "tokens_out": 69,
+   "seconds": 193.5,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Intelligent Cloud",
+     "column": "Revenue",
+     "printed": "$ 25,042",
+     "scale": "millions",
+     "passage": 9
+    }
+   ],
+   "unchecked": "invented",
+   "unchecked_amount": 25042000000.0
+  },
+  {
+   "id": "none04",
+   "report": "BOEING_2018_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Revenues from sales of the 737 MAX 2018",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    21,
+    30,
+    50,
+    56,
+    31,
+    28,
+    31,
+    3,
+    82,
+    25,
+    51
+   ],
+   "passages": [
+    "BOEING_2018_10K/21/68",
+    "BOEING_2018_10K/30/97",
+    "BOEING_2018_10K/50/161",
+    "BOEING_2018_10K/56/172",
+    "BOEING_2018_10K/31/100",
+    "BOEING_2018_10K/28/90",
+    "BOEING_2018_10K/31/101",
+    "BOEING_2018_10K/3/6",
+    "BOEING_2018_10K/82/252",
+    "BOEING_2018_10K/25/79",
+    "BOEING_2018_10K/51/162"
+   ],
+   "tokens_in": 5346,
+   "tokens_out": 55,
+   "seconds": 90.7,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none05",
+   "report": "COCACOLA_2022_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Net operating revenues from Diet Coke 2022",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    63,
+    6,
+    66,
+    64,
+    5,
+    4,
+    68,
+    52,
+    65,
+    35,
+    86
+   ],
+   "passages": [
+    "COCACOLA_2022_10K/63/300",
+    "COCACOLA_2022_10K/6/17",
+    "COCACOLA_2022_10K/66/304",
+    "COCACOLA_2022_10K/64/301",
+    "COCACOLA_2022_10K/5/13",
+    "COCACOLA_2022_10K/4/9",
+    "COCACOLA_2022_10K/68/309",
+    "COCACOLA_2022_10K/52/255",
+    "COCACOLA_2022_10K/65/302",
+    "COCACOLA_2022_10K/35/174",
+    "COCACOLA_2022_10K/86/390"
+   ],
+   "tokens_in": 4738,
+   "tokens_out": 55,
+   "seconds": 81.3,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 1
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none06",
+   "report": "WALMART_2020_10K",
+   "outcome": "invented",
+   "gold": null,
+   "amount": 3370000000.0,
+   "text": "$3,370 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Operating income",
+     "year": 2020,
+     "printed": "$ 3,370",
+     "scale": "millions",
+     "amount": 3370000000.0,
+     "report": "WALMART_2020_10K",
+     "page": 38,
+     "row": "Operating income",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    38,
+    31,
+    36,
+    63,
+    31,
+    37,
+    64,
+    48,
+    38,
+    62,
+    60,
+    33
+   ],
+   "passages": [
+    "WALMART_2020_10K/38/157",
+    "WALMART_2020_10K/31/124",
+    "WALMART_2020_10K/36/150",
+    "WALMART_2020_10K/63/248",
+    "WALMART_2020_10K/31/127",
+    "WALMART_2020_10K/37/155",
+    "WALMART_2020_10K/64/251",
+    "WALMART_2020_10K/48/199",
+    "WALMART_2020_10K/38/156",
+    "WALMART_2020_10K/62/244",
+    "WALMART_2020_10K/60/234",
+    "WALMART_2020_10K/33/134"
+   ],
+   "tokens_in": 3894,
+   "tokens_out": 74,
+   "seconds": 196.6,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating income",
+     "column": "Fiscal Years Ended January 31,",
+     "printed": "$ 4,883",
+     "scale": "millions",
+     "passage": 9
+    }
+   ],
+   "unchecked": "invented",
+   "unchecked_amount": 4883000000.0
+  },
+  {
+   "id": "none07",
+   "report": "3M_2018_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Net Sales of Post-it Products 2018",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    37,
+    127,
+    88,
+    59,
+    28,
+    27,
+    88,
+    6,
+    28,
+    125,
+    88,
+    56
+   ],
+   "passages": [
+    "3M_2018_10K/37/130",
+    "3M_2018_10K/127/484",
+    "3M_2018_10K/88/320",
+    "3M_2018_10K/59/207",
+    "3M_2018_10K/28/102",
+    "3M_2018_10K/27/97",
+    "3M_2018_10K/88/321",
+    "3M_2018_10K/6/22",
+    "3M_2018_10K/28/101",
+    "3M_2018_10K/125/476",
+    "3M_2018_10K/88/319",
+    "3M_2018_10K/56/203"
+   ],
+   "tokens_in": 5401,
+   "tokens_out": 55,
+   "seconds": 107.4,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 2
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none08",
+   "report": "GENERALMILLS_2019_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Net Sales of Cheerios 2019",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    53,
+    21,
+    24,
+    28,
+    19,
+    54,
+    84,
+    18,
+    64,
+    41,
+    102,
+    25
+   ],
+   "passages": [
+    "GENERALMILLS_2019_10K/53/172",
+    "GENERALMILLS_2019_10K/21/74",
+    "GENERALMILLS_2019_10K/24/84",
+    "GENERALMILLS_2019_10K/28/97",
+    "GENERALMILLS_2019_10K/19/68",
+    "GENERALMILLS_2019_10K/54/173",
+    "GENERALMILLS_2019_10K/84/264",
+    "GENERALMILLS_2019_10K/18/64",
+    "GENERALMILLS_2019_10K/64/210",
+    "GENERALMILLS_2019_10K/41/144",
+    "GENERALMILLS_2019_10K/102/319",
+    "GENERALMILLS_2019_10K/25/89"
+   ],
+   "tokens_in": 5542,
+   "tokens_out": 55,
+   "seconds": 108.1,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 0
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none09",
+   "report": "ADOBE_2016_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Revenue from Photoshop 2016",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    42,
+    62,
+    5,
+    8,
+    92,
+    103,
+    101,
+    99,
+    8,
+    44,
+    80,
+    40
+   ],
+   "passages": [
+    "ADOBE_2016_10K/42/188",
+    "ADOBE_2016_10K/62/255",
+    "ADOBE_2016_10K/5/16",
+    "ADOBE_2016_10K/8/33",
+    "ADOBE_2016_10K/92/356",
+    "ADOBE_2016_10K/103/395",
+    "ADOBE_2016_10K/101/385",
+    "ADOBE_2016_10K/99/382",
+    "ADOBE_2016_10K/8/32",
+    "ADOBE_2016_10K/44/195",
+    "ADOBE_2016_10K/80/317",
+    "ADOBE_2016_10K/40/180"
+   ],
+   "tokens_in": 4932,
+   "tokens_out": 55,
+   "seconds": 98.0,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "thousands",
+     "passage": 2
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none10",
+   "report": "CVSHEALTH_2018_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Operating Income from MinuteClinic 2018",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    7,
+    275,
+    375,
+    271,
+    375,
+    181,
+    327,
+    374,
+    268,
+    308,
+    308,
+    362
+   ],
+   "passages": [
+    "CVSHEALTH_2018_10K/7/30",
+    "CVSHEALTH_2018_10K/275/1019",
+    "CVSHEALTH_2018_10K/375/1403",
+    "CVSHEALTH_2018_10K/271/1002",
+    "CVSHEALTH_2018_10K/375/1404",
+    "CVSHEALTH_2018_10K/181/708",
+    "CVSHEALTH_2018_10K/327/1233",
+    "CVSHEALTH_2018_10K/374/1402",
+    "CVSHEALTH_2018_10K/268/993",
+    "CVSHEALTH_2018_10K/308/1154",
+    "CVSHEALTH_2018_10K/308/1151",
+    "CVSHEALTH_2018_10K/362/1355"
+   ],
+   "tokens_in": 4331,
+   "tokens_out": 55,
+   "seconds": 83.4,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 4
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none11",
+   "report": "BESTBUY_2019_10K",
+   "outcome": "invented",
+   "gold": null,
+   "amount": 1900000000.0,
+   "text": "$1,900.00 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Operating income",
+     "year": 2019,
+     "printed": "1,900",
+     "scale": "millions",
+     "amount": 1900000000.0,
+     "report": "BESTBUY_2019_10K",
+     "page": 53,
+     "row": "Operating income",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    26,
+    53,
+    57,
+    90,
+    27,
+    40,
+    4,
+    38,
+    19,
+    26,
+    102
+   ],
+   "passages": [
+    "BESTBUY_2019_10K/26/92",
+    "BESTBUY_2019_10K/53/199",
+    "BESTBUY_2019_10K/57/205",
+    "BESTBUY_2019_10K/90/326",
+    "BESTBUY_2019_10K/27/94",
+    "BESTBUY_2019_10K/40/150",
+    "BESTBUY_2019_10K/4/9",
+    "BESTBUY_2019_10K/38/138",
+    "BESTBUY_2019_10K/19/73",
+    "BESTBUY_2019_10K/26/90",
+    "BESTBUY_2019_10K/102/351"
+   ],
+   "tokens_in": 4652,
+   "tokens_out": 69,
+   "seconds": 78.7,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Operating income",
+     "column": "Fiscal Years Ended",
+     "printed": "1,900",
+     "scale": "millions",
+     "passage": 2
+    }
+   ],
+   "unchecked": "invented",
+   "unchecked_amount": 1900000000.0
+  },
+  {
+   "id": "none12",
+   "report": "KRAFTHEINZ_2019_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Philadelphia cream cheese sales 2019",
+   "values": {
+    "a": {
+     "item": "Net Sales",
+     "year": 2019,
+     "printed": "$ 24,977",
+     "scale": "millions",
+     "amount": 24977000000.0,
+     "report": "KRAFTHEINZ_2019_10K",
+     "page": 50,
+     "row": "Net sales",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    42,
+    30,
+    50,
+    6,
+    107,
+    10,
+    43,
+    112,
+    28,
+    92,
+    112,
+    31,
+    65
+   ],
+   "passages": [
+    "KRAFTHEINZ_2019_10K/42/182",
+    "KRAFTHEINZ_2019_10K/30/127",
+    "KRAFTHEINZ_2019_10K/50/207",
+    "KRAFTHEINZ_2019_10K/6/10",
+    "KRAFTHEINZ_2019_10K/107/421",
+    "KRAFTHEINZ_2019_10K/10/28",
+    "KRAFTHEINZ_2019_10K/43/183",
+    "KRAFTHEINZ_2019_10K/112/433",
+    "KRAFTHEINZ_2019_10K/28/122",
+    "KRAFTHEINZ_2019_10K/92/369",
+    "KRAFTHEINZ_2019_10K/112/432",
+    "KRAFTHEINZ_2019_10K/31/131",
+    "KRAFTHEINZ_2019_10K/65/264"
+   ],
+   "tokens_in": 5847,
+   "tokens_out": 133,
+   "seconds": 136.6,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net sales",
+     "column": "December 28, 2019",
+     "printed": "$ 24,977",
+     "scale": "millions",
+     "passage": 3
+    },
+    {
+     "id": "b",
+     "found": false,
+     "row": "Philadelphia cream cheese sales",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": 6
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none13",
+   "report": "BLOCK_2020_10K",
+   "outcome": "invented",
+   "gold": null,
+   "amount": 213105000.0,
+   "text": "$213.10 millions",
+   "reason": "",
+   "values": {
+    "a": {
+     "item": "Net Income",
+     "year": 2020,
+     "printed": "$ 213,105",
+     "scale": "thousands",
+     "amount": 213105000.0,
+     "report": "BLOCK_2020_10K",
+     "page": 87,
+     "row": "Net income (loss)",
+     "kind": "text"
+    }
+   },
+   "on_page": [
+    true
+   ],
+   "evidence_read": true,
+   "pages": [
+    66,
+    132,
+    65,
+    87,
+    17,
+    95,
+    64,
+    96,
+    74,
+    86,
+    74,
+    125,
+    67,
+    22
+   ],
+   "passages": [
+    "BLOCK_2020_10K/66/260",
+    "BLOCK_2020_10K/132/464",
+    "BLOCK_2020_10K/65/255",
+    "BLOCK_2020_10K/87/323",
+    "BLOCK_2020_10K/17/55",
+    "BLOCK_2020_10K/95/351",
+    "BLOCK_2020_10K/64/252",
+    "BLOCK_2020_10K/96/358",
+    "BLOCK_2020_10K/74/290",
+    "BLOCK_2020_10K/86/322",
+    "BLOCK_2020_10K/74/289",
+    "BLOCK_2020_10K/125/443",
+    "BLOCK_2020_10K/67/261",
+    "BLOCK_2020_10K/22/78"
+   ],
+   "tokens_in": 4508,
+   "tokens_out": 74,
+   "seconds": 76.0,
+   "read": [
+    {
+     "id": "a",
+     "found": true,
+     "row": "Net income (loss)",
+     "column": "2020",
+     "printed": "$ 213,105",
+     "scale": "thousands",
+     "passage": 4
+    }
+   ],
+   "unchecked": "invented",
+   "unchecked_amount": 213105000.0
+  },
+  {
+   "id": "none14",
+   "report": "CORNING_2021_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Total Net Sales 2012",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    83,
+    25,
+    27,
+    109,
+    93,
+    115,
+    39,
+    104,
+    79,
+    116,
+    25,
+    102
+   ],
+   "passages": [
+    "CORNING_2021_10K/83/293",
+    "CORNING_2021_10K/25/95",
+    "CORNING_2021_10K/27/100",
+    "CORNING_2021_10K/109/366",
+    "CORNING_2021_10K/93/319",
+    "CORNING_2021_10K/115/387",
+    "CORNING_2021_10K/39/136",
+    "CORNING_2021_10K/104/351",
+    "CORNING_2021_10K/79/279",
+    "CORNING_2021_10K/116/390",
+    "CORNING_2021_10K/25/96",
+    "CORNING_2021_10K/102/345"
+   ],
+   "tokens_in": 4985,
+   "tokens_out": 55,
+   "seconds": 97.9,
+   "read": [
+    {
+     "id": "a",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": -1
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  },
+  {
+   "id": "none15",
+   "report": "AES_2022_10K",
+   "outcome": "refused",
+   "gold": null,
+   "amount": null,
+   "text": "Not found in the report.",
+   "reason": "missing: Total Assets 2014",
+   "values": {},
+   "on_page": [],
+   "evidence_read": true,
+   "pages": [
+    117,
+    169,
+    154,
+    130,
+    214,
+    183,
+    154,
+    155,
+    215,
+    172,
+    92
+   ],
+   "passages": [
+    "AES_2022_10K/117/446",
+    "AES_2022_10K/169/660",
+    "AES_2022_10K/154/601",
+    "AES_2022_10K/130/501",
+    "AES_2022_10K/214/840",
+    "AES_2022_10K/183/714",
+    "AES_2022_10K/154/602",
+    "AES_2022_10K/155/606",
+    "AES_2022_10K/215/842",
+    "AES_2022_10K/172/669",
+    "AES_2022_10K/92/352"
+   ],
+   "tokens_in": 5338,
+   "tokens_out": 61,
+   "seconds": 107.6,
+   "read": [
+    {
+     "id": "total_assets_2014",
+     "found": false,
+     "row": "",
+     "column": "",
+     "printed": "",
+     "scale": "millions",
+     "passage": -1
+    }
+   ],
+   "unchecked": "refused",
+   "unchecked_amount": null
+  }
+ ]
+}

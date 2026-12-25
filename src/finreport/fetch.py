@@ -2,6 +2,7 @@
 
 import json
 import re
+import time
 from dataclasses import dataclass
 from functools import cache
 from pathlib import Path
@@ -27,7 +28,11 @@ def download(path: str) -> Path:
     target = config.DATA / Path(path).name
     if not target.exists():
         target.parent.mkdir(parents=True, exist_ok=True)
-        reply = httpx.get(f"{config.SOURCE}/{path}", timeout=120, follow_redirects=True)
+        for wait in (2, 10, 30, 60, 0):  # the server turns visitors away when it is busy
+            reply = httpx.get(f"{config.SOURCE}/{path}", timeout=120, follow_redirects=True)
+            if reply.status_code < 500 or not wait:
+                break
+            time.sleep(wait)
         reply.raise_for_status()
         part = target.with_suffix(".part")
         part.write_bytes(reply.content)

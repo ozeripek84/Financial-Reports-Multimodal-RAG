@@ -1,0 +1,179 @@
+{
+ "kinds": {
+  "plan": "the plan was wrong: formula or items",
+  "scope": "the plan lost a detail of the question: a subsidiary became the whole company",
+  "search": "the passage with the number was not found",
+  "read": "wrong row or year, or the right one was not seen",
+  "program": "a mistake in this program"
+ },
+ "parts": {
+  "plain": {
+   "02608": {
+    "kind": "read",
+    "note": "took the earnings from continuing operations instead of net earnings"
+   },
+   "02987": {
+    "kind": "read",
+    "note": "property and equipment is in passage 11, the model did not see it"
+   },
+   "03069": {
+    "kind": "plan",
+    "note": "planned operating cash flow / net income for a depreciation margin"
+   },
+   "03620": {
+    "kind": "read",
+    "note": "capital spending is in passage 1, the model did not see it"
+   },
+   "03849": {
+    "kind": "plan",
+    "note": "sum of three years instead of the mean of three ratios; the amounts were not found either"
+   },
+   "04103": {
+    "kind": "plan",
+    "note": "a bracket in the wrong place in the formula for payables"
+   },
+   "04171": {
+    "kind": "read",
+    "note": "the amount it named is not in the passage"
+   },
+   "04481": {
+    "kind": "plan",
+    "note": "divided by operating income instead of revenue"
+   },
+   "04672": {
+    "kind": "plan",
+    "note": "subtracted the depreciation from an amount that is already net"
+   },
+   "04700": {
+    "kind": "read",
+    "note": "took the first part of the cost of revenue instead of the total"
+   },
+   "05915": {
+    "kind": "read",
+    "note": "took the revenue of 2017 for 2018"
+   },
+   "06741": {
+    "kind": "plan",
+    "note": "divided by operating income instead of revenue"
+   },
+   "09724": {
+    "kind": "plan",
+    "note": "wrote the formula with ** around it, which cannot be calculated"
+   },
+   "10130": {
+    "kind": "search",
+    "note": "balance sheet and income statement not among the passages"
+   },
+   "10136": {
+    "kind": "plan",
+    "note": "calculated the share that is paid out, not the share that is kept"
+   },
+   "10420": {
+    "kind": "program",
+    "note": "the program cut \"2021 total assets\" to \"tal assets\", so the search looked for something else"
+   },
+   "none03": {
+    "kind": "read",
+    "note": "revenue of Azure: took the revenue of the whole company"
+   },
+   "none06": {
+    "kind": "scope",
+    "note": "operating income of Flipkart became operating income"
+   },
+   "none11": {
+    "kind": "scope",
+    "note": "operating income of Geek Squad became operating income"
+   },
+   "none13": {
+    "kind": "scope",
+    "note": "net income of Cash App became net income"
+   }
+  },
+  "whole": {
+   "02987": {
+    "kind": "read",
+    "note": "both years of property and equipment are in passage 9, the model saw only 2019"
+   },
+   "03069": {
+    "kind": "plan",
+    "note": "planned operating cash flow / net income for a depreciation margin"
+   },
+   "03849": {
+    "kind": "plan",
+    "note": "sum of three years instead of the mean of three ratios; the amounts were not found either"
+   },
+   "03882": {
+    "kind": "search",
+    "note": "the balance sheet was not among the passages; the model took an amount from a note"
+   },
+   "04103": {
+    "kind": "plan",
+    "note": "a bracket in the wrong place in the formula for payables"
+   },
+   "04412": {
+    "kind": "search",
+    "note": "the income statement was not among the passages; the model took net earnings for revenue"
+   },
+   "04481": {
+    "kind": "plan",
+    "note": "divided by operating income instead of revenue"
+   },
+   "04672": {
+    "kind": "plan",
+    "note": "subtracted the depreciation from an amount that is already net"
+   },
+   "04700": {
+    "kind": "read",
+    "note": "took the first part of the cost of revenue instead of the total"
+   },
+   "05915": {
+    "kind": "read",
+    "note": "took the property under capital leases of 2017 for all property"
+   },
+   "06247": {
+    "kind": "search",
+    "note": "the part of the balance sheet with the inventories was not among the passages"
+   },
+   "06655": {
+    "kind": "search",
+    "note": "the income statement was not among the passages"
+   },
+   "06741": {
+    "kind": "plan",
+    "note": "divided by operating income instead of revenue"
+   },
+   "07966": {
+    "kind": "search",
+    "note": "the revenue of 2017 was not among the passages; the spending of 2017 was, and the model did not see it"
+   },
+   "09724": {
+    "kind": "plan",
+    "note": "wrote the formula with ** around it, which cannot be calculated"
+   },
+   "10130": {
+    "kind": "search",
+    "note": "the income statement was not among the passages"
+   },
+   "10136": {
+    "kind": "plan",
+    "note": "calculated the share that is paid out, not the share that is kept"
+   },
+   "none03": {
+    "kind": "read",
+    "note": "revenue of Azure: took an increase of a larger group of products"
+   },
+   "none06": {
+    "kind": "scope",
+    "note": "operating income of Flipkart became operating income"
+   },
+   "none11": {
+    "kind": "scope",
+    "note": "operating income of Geek Squad became operating income"
+   },
+   "none13": {
+    "kind": "scope",
+    "note": "net income of Cash App became net income"
+   }
+  }
+ }
+}
