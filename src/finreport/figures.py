@@ -9,7 +9,7 @@ from collections.abc import Callable, Iterator
 from .fetch import Report, pdf
 from .parse import Piece
 
-SHARE = 0.08  # of the page that pictures or chart shapes must cover
+SHARE = 0.08  # of the page that images must cover
 TASK = """This is one page of a company's annual report. Describe only its charts, graphs and pictures, not its text
 or tables. For a chart give the title, the axes with their units, and every series with the values that can be read,
 as "name, period: value". Write "about" before a value that is estimated from the length of a bar or the height of a
@@ -17,7 +17,10 @@ line. If the page has no chart or graph with information, answer with the single
 
 
 def with_pictures(path) -> Iterator[tuple[int, bytes]]:
-    """Page number and picture of every page that has a chart or an image of some size."""
+    """Page number and picture of every page with an embedded image of some size.
+
+    A chart that is drawn with lines and boxes is not found, but its numbers are ordinary text of the page.
+    """
     import pdfplumber
     import pypdfium2
 
@@ -32,13 +35,9 @@ def with_pictures(path) -> Iterator[tuple[int, bytes]]:
 
 
 def has_picture(page) -> bool:
-    area = page.width * page.height
     images = sum(abs((i["x1"] - i["x0"]) * (i["bottom"] - i["top"])) for i in page.images)
-    # Pies and lines are curves. Bars are filled boxes that stand on one line and differ in height.
-    bars = [r for r in page.rects if r.get("fill") and r["height"] > 12 and 4 < r["width"] < page.width / 4]
-    heights = {round(r["height"]) for r in bars}
     page.close()
-    return images > SHARE * area or len(page.curves) >= 3 or (len(bars) >= 4 and len(heights) >= 3)
+    return images > SHARE * page.width * page.height
 
 
 def figures(report: Report, describe: Callable[[bytes, str], str]) -> list[Piece]:

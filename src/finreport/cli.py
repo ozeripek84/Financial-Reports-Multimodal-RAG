@@ -22,7 +22,7 @@ def show(answer: Answer) -> str:
         return f"{answer.text} ({answer.reason})"
     lines = [answer.text, ""]
     for name, value in answer.values.items():
-        unit = "" if value.scale == "ones" else f" {value.scale}"
+        unit = "" if value.scale in ("ones", "percent") else f" {value.scale}"
         origin = ", read from a chart by a model" if value.kind == "figure" else ""
         lines.append(f"  {name} = {value.printed}{unit}   {value.item}, fiscal year {value.year}")
         lines.append(f"      {value.report}, page {value.page}, row “{value.row}”{origin}")

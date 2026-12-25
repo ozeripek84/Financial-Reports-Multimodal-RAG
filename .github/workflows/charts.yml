@@ -1,0 +1,45 @@
+name: charts
+
+# Started by hand, like measure.yml: the questions about charts, one report per machine.
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: test, or dev for trying things
+        default: test
+      model:
+        description: a model in Ollama that can see
+        default: qwen3.5:4b
+      slices:
+        description: how the reports are divided, as a JSON list
+        default: '["1/8", "2/8", "3/8", "4/8", "5/8", "6/8", "7/8", "8/8"]'
+
+permissions:
+  contents: read
+
+env:
+  LLM_MODEL: ${{ inputs.model }}
+  OLLAMA_CONTEXT_LENGTH: 16384
+  OLLAMA_KEEP_ALIVE: 60m
+
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        slice: ${{ fromJSON(inputs.slices) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: ./.github/actions/model
+        with:
+          model: ${{ inputs.model }}
+      - run: uv sync --locked
+      - run: uv run python evals/charts.py --set ${{ inputs.set }} --slice ${{ matrix.slice }}
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: charts-${{ strategy.job-index }}
+          path: evals/results/*_charts*.json

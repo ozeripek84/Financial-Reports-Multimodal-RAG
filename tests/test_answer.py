@@ -74,6 +74,15 @@ def test_the_unit_comes_from_the_passage_and_not_from_the_model():
     assert ask(plan(ASSETS, unit="USD billions"), said, checks=False).text == "$4,821.89 billions"
 
 
+def test_a_share_in_a_chart_is_a_percentage():
+    pie = Piece("f", REPORT.name, 13, "figure", "Pie chart, sources of water, in millions of gallons\nGroundwater: 27%")
+    the_plan = plan(("a", "Share of groundwater", 2015), unit="percent", decimals=0)
+    for printed in ("27%", "27"):  # with the sign, or without it
+        answer = ask(the_plan, value("a", "Groundwater", printed, scale="millions"), pieces=(pie,))
+        assert (answer.text, answer.values["a"].kind, answer.values["a"].page) == ("27%", "figure", 13)
+    assert not ask(the_plan, value("a", "Groundwater", "72%"), pieces=(pie,)).found
+
+
 def test_a_plan_is_put_right():
     average = plan(
         ("a", "Average inventory between FY2021 and FY2022", 2022),

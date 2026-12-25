@@ -1,0 +1,4 @@
+{"id": "chartdev1", "report": "JOHNSON_JOHNSON_2022_10K", "question": "What was the cost of products sold of Johnson & Johnson as a percent of sales in FY2022, as shown in the report? Answer in percent.", "answer": "32.7%", "pages": [34]}
+{"id": "chartdev2", "report": "JOHNSON_JOHNSON_2022_10K", "question": "What were the selling, marketing and administrative expenses of Johnson & Johnson as a percent of sales in FY2021, as shown in the report? Answer in percent.", "answer": "26.3%", "pages": [34]}
+{"id": "chartdev3", "report": "PAYPAL_2022_10K", "question": "How many active accounts did PayPal have at the end of FY2020, in millions?", "answer": "377", "pages": [38]}
+{"id": "chartdev4", "report": "PAYPAL_2022_10K", "question": "What were PayPal's revenues from other value added services in FY2020? Answer in USD millions.", "answer": "1536", "pages": [38]}

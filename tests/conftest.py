@@ -65,8 +65,9 @@ def folder(tmp_path, monkeypatch):
             page.insert_text((x, 130 + 16 * n), text)
     page = document.new_page()
     page.insert_text((60, 60), "Sales by year")
-    for n, height in enumerate((40, 90, 140, 200)):
-        page.draw_rect(pymupdf.Rect(80 + 60 * n, 400 - height, 120 + 60 * n, 400), fill=(0.2, 0.4, 0.8))
+    page.insert_image(
+        pymupdf.Rect(80, 100, 400, 400), pixmap=pymupdf.Pixmap(pymupdf.csRGB, pymupdf.IRect(0, 0, 32, 30))
+    )
     document.save(config.DATA / f"{REPORT.name}.pdf")
     return tmp_path
 

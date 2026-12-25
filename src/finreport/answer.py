@@ -259,9 +259,10 @@ def conclude(answer: Answer, plan: dict, read: list[dict], pieces: list[Piece], 
         number = calc.amount(printed) if printed else None
         if number is None:
             raise NotFound(f"the passage does not print it: {name}")
-        number = calc.signed(item["name"], number) * calc.SCALES[scale(piece.text, found, checks)]
+        unit = "percent" if is_percent(printed, piece) else scale(piece.text, found, checks)
+        number = calc.signed(item["name"], number) * (0.01 if unit == "percent" else calc.SCALES[unit])
         answer.values[item["id"]] = Value(
-            item["name"], item["fiscal_year"], printed.strip(), scale(piece.text, found, checks), number,
+            item["name"], item["fiscal_year"], printed.strip(), unit, number,
             piece.report, piece.page, found["row"], piece.kind,
         )  # fmt: skip
     formula = calc.without_hundred(plan["formula"]) if plan["unit"] == "percent" else plan["formula"]
@@ -272,6 +273,12 @@ def conclude(answer: Answer, plan: dict, read: list[dict], pieces: list[Piece], 
     answer.found, answer.formula = True, formula
     answer.text = calc.show(answer.amount, plan["unit"], min(max(plan["decimals"], 0), 4))
     return answer
+
+
+def is_percent(printed: str, piece: Piece) -> bool:
+    """A share that is printed as such, as in a pie chart. The model often copies the number without the sign."""
+    alone = rf"(?<![\d.,]){re.escape(printed.strip())}\s?%"
+    return "%" in printed or (piece.kind == "figure" and bool(re.search(alone, piece.text)))
 
 
 def same_company(asked: str, reported: str) -> bool:
