@@ -1,0 +1,1425 @@
+{
+ "model": "qwen3.5:4b",
+ "described": {
+  "AES_2022_10K": [
+   {
+    "page": 7,
+    "text": "FUEL TYPE pie chart: Renewables 46%, Gas 32%, Oil/Diesel/Pet Coke 2%, Coal 20%",
+    "seconds": 58.6
+   },
+   {
+    "page": 12,
+    "text": "Operating Margin\n- US and Utilities: 23%\n- South America: 34%\n- MCAC: 33%\n- Eurasia: 10%\n\nAdjusted PTC\n- US and Utilities: 30%\n- South America: 30%\n- MCAC: 30%\n- Eurasia: 10%",
+    "seconds": 62.9
+   },
+   {
+    "page": 13,
+    "text": "Revenue (in millions): 2022: $5,013; 2021: about $4,335; 2020: about $3,918  \nOperating Margin (in millions): 2022: about $564; 2021: about $792; 2020: about $638  \nAdjusted PTC (in millions): 2022: about $570; 2021: about $660; 2020: about $505  \n\nGeneration Fuel Type pie chart: Coal 17%, Gas 43%, Renewables 40%  \nUnder construction Fuel Type donut chart: Solar 62%, Wind 21%, Energy Storage 17%  \nContracted renewable backlog Renewable Type donut chart: Solar 60%, Energy Storage 27%, Wind 10%, Hydro 3%",
+    "seconds": 82.9
+   },
+   {
+    "page": 17,
+    "text": "NOTHING",
+    "seconds": 50.8
+   },
+   {
+    "page": 26,
+    "text": "South America | Generation Facilities in Chile, Colombia, Argentina and Brazil\n\nInstalled capacity by market:\n- Brazil, 2022: about 33%\n- Argentina, 2022: about 32%\n- Chile, 2022: about 26%\n- Colombia, 2022: about 9%\n\nGeneration Fuel Type:\n- Renewables, 2022: about 62%\n- Gas, 2022: about 19%\n- Coal, 2022: about 19%\n\nRevenue (in millions):\n- Revenue, 2022: $3,539 million\n- Revenue, 2021: $3,541 million\n- Revenue, 2020: $3,159 million\n\nOperating Margin (in millions):\n- Operating Margin, 2022: $823 million\n- Operating Margin, 2021: $1,069 million\n- Operating Margin, 2020: $1,243 million\n\nAdjusted PTC (in millions):\n- Adjusted PTC, 2022: $573 million\n- Adjusted PTC, 2021: $423 million\n- Adjusted PTC, 2020: $534 million\n\nUnder construction:\n- Plants, 2022: 10 plants\n- MW, 2022: 1,721 MW\n\nFuel Type (under construction):\n- Wind, 2022: about 58%\n- Solar, 2022: about 24%\n- Energy Storage, 2022: about 18%\n\nContracted renewable backlog:\n- MW, 2022: 2,863 MW\n\nRenewable Type (contracted backlog):\n- Wind, 2022: about 36%\n- Solar, 2022: about 30%\n- Energy Storage, 2022: about 34%",
+    "seconds": 123.0
+   },
+   {
+    "page": 30,
+    "text": "NOTHING",
+    "seconds": 50.3
+   },
+   {
+    "page": 38,
+    "text": "**Installed capacity by market**  \n- Period: 2022 (implied)  \n- Series:  \n  - Dominican Republic: about 25%  \n  - Mexico: about 40%  \n  - Panama: about 35%  \n\n**Generation Fuel Type**  \n- Period: 2022 (implied)  \n- Series:  \n  - Pet Coke: about 16%  \n  - Gas: about 46%  \n  - Renewables: about 38%  \n\n**Revenue (in millions)**  \n- Axes:  \n  - X-axis: Year (2020, 2021, 2022)  \n  - Y-axis: Revenue in millions USD  \n- Series:  \n  - 2022: $2,868 million  \n  - 2021: $2,157 million  \n  - 2020: $1,766 million  \n\n**Operating Margin (in millions)**  \n- Axes:  \n  - X-axis: Year (2020, 2021, 2022)  \n  - Y-axis: Operating margin in millions USD  \n- Series:  \n  - 2022: $820 million  \n  - 2021: $521 million  \n  - 2020: $559 million  \n\n**Adjusted PTC (in millions)**  \n- Axes:  \n  - X-axis: Year (2020, 2021, 2022)  \n  - Y-axis: Adjusted PTC in millions USD  \n- Series:  \n  - 2022: $559 million  \n  - 2021: $314 million  \n  - 2020: $287 million  \n\n**Under construction**  \n- Fuel Type pie chart:  \n  - Gas: 100%  \n- Boxed values:  \n  - Plants: 1  \n  - MW: 670  \n\n**Contracted renewable backlog**  \n- Renewable Type donut chart:  \n  - Wind: about 46%  \n  - Solar: about 54%  \n- Boxed value:  \n  - Signed PAs not yet under construction: 652 MW",
+    "seconds": 127.8
+   },
+   {
+    "page": 40,
+    "text": "NOTHING",
+    "seconds": 50.5
+   },
+   {
+    "page": 44,
+    "text": "Installed capacity by market:\n- India/Netherlands, 2022: about 1%\n- Vietnam, 2022: about 43%\n- Jordan, 2022: about 27%\n- Bulgaria, 2022: about 29%\n\nGeneration Fuel Type:\n- Renewables, 2022: about 8%\n- Gas, 2022: about 25%\n- Coal, 2022: about 67%\n\nRevenue (in millions):\n- 2022: $1,217\n- 2021: $1,123\n- 2020: $828\n\nOperating Margin (in millions):\n- 2022: $236\n- 2021: $216\n- 2020: $186\n\nAdjusted PTC (in millions):\n- 2022: $192\n- 2021: $196\n- 2020: $177",
+    "seconds": 87.2
+   },
+   {
+    "page": 46,
+    "text": "NOTHING",
+    "seconds": 50.0
+   },
+   {
+    "page": 49,
+    "text": "Fluence Energy Storage To-Date:\n- Awarded MW: 6,200 MW\n- Delivered MW: 1,900 MW",
+    "seconds": 55.4
+   },
+   {
+    "page": 57,
+    "text": "NOTHING",
+    "seconds": 50.2
+   },
+   {
+    "page": 83,
+    "text": "Performance Graph\n- AES: 2017: about 100, 2018: about 145, 2019: about 200, 2020: about 245, 2021: about 260, 2022: about 315\n- S&P 500: 2017: about 100, 2018: about 95, 2019: about 130, 2020: about 145, 2021: about 195, 2022: about 160\n- S&P Utilities: 2017: about 100, 2018: about 105, 2019: about 130, 2020: about 135, 2021: about 155, 2022: about 160",
+    "seconds": 85.4
+   },
+   {
+    "page": 87,
+    "text": "Consolidated Revenue and Operating Margin — Year Ended December 31, 2022 Compared to Year Ended December 31, 2021\n\nRevenue (in millions)  \n- 2021: $11,141  \n- US and Utilities: $678  \n- South America: $(2)  \n- MCAC: $711  \n- Eurasia: $94  \n- Corporate, Other and Eliminations: $(5)  \n- 2022: $12,617  \n\nOperating Margin (in millions)  \n- 2021: $2,711  \n- US and Utilities: $(228)  \n- South America: $(246)  \n- MCAC: $299  \n- Eurasia: $20  \n- Corporate, Other and Eliminations: $(8)  \n- 2022: $2,548",
+    "seconds": 80.4
+   },
+   {
+    "page": 88,
+    "text": "Year Ended December 31, 2021 Compared to Year Ended December 31, 2020  \nRevenue (in millions)  \n\nSeries:  \n- 2020: $9,660  \n- US and Utilities: $417  \n- South America: $382  \n- MCAC: $391  \n- Eurasia: $295  \n- Corporate, Other and Eliminations: $(4)  \n- 2021: $11,141",
+    "seconds": 67.5
+   },
+   {
+    "page": 89,
+    "text": "Operating Margin (in millions)\n- 2020: $2,693 million\n- US and Utilities: $154 million\n- South America: about -$174 million\n- MCAC: about -$38 million\n- Eurasia: $30 million\n- Corporate, Other and Eliminations: $46 million\n- 2021: $2,711 million",
+    "seconds": 63.5
+   },
+   {
+    "page": 96,
+    "text": "Adjusted Operating Margin\n- Y-axis: $ (Millions)\n- X-axis: US and Utilities, South America, MCAC, Eurasia, Corporate, Other and Eliminations\n- Series 1 (2022): US and Utilities: $523, South America: $672, MCAC: $679, Eurasia: $172, Corporate, Other and Eliminations: $107\n- Series 2 (2021): US and Utilities: about $617, South America: about $432, MCAC: about $398, Eurasia: about $162, Corporate, Other and Eliminations: about $112\n- Series 3 (2020): US and Utilities: about $577, South America: about $550, MCAC: about $394, Eurasia: about $142, Corporate, Other and Eliminations: about $65",
+    "seconds": 82.0
+   },
+   {
+    "page": 98,
+    "text": "Adjusted PTC  \n- Y-axis: $ (Millions)  \n- X-axis: Regions/Segments (US and Utilities, South America, MCAC, Eurasia, Corporate, Other and Eliminations)  \nSeries:  \n- 2022: US and Utilities: $570M, South America: $573M, MCAC: $559M, Eurasia: $192M, Corporate, Other and Eliminations: ($327)M  \n- 2021: US and Utilities: $660M, South America: $423M, MCAC: $314M, Eurasia: $196M, Corporate, Other and Eliminations: ($175)M  \n- 2020: US and Utilities: $505M, South America: $534M, MCAC: $287M, Eurasia: $177M, Corporate, Other and Eliminations: ($256)M",
+    "seconds": 83.4
+   },
+   {
+    "page": 111,
+    "text": "Operating Cash Flows (in millions)\n2021: $1,902 million\nChange in Adjusted Net Income (1): -$260 million\nChange in Working Capital (2): $1,073 million\n2022: $2,715 million\n\nOperating Cash Flows (in millions)\n2020: $2,755 million\nChange in Adjusted Net Income (1): $799 million\nChange in Working Capital (2): -$1,652 million\n2021: $1,902 million",
+    "seconds": 69.3
+   },
+   {
+    "page": 112,
+    "text": "Investing Cash Flows (in millions)\n2021: ($3,051)\nCapex: ($2,435)\nNet Short-Term Investments: ($540)\nPurchase of Emissions Allowances: ($223)\nAcquisitions of Business Interests: $415\nOther: ($2)\n2022: ($5,836)",
+    "seconds": 63.7
+   },
+   {
+    "page": 113,
+    "text": "Capital Expenditures (in millions)  \n2021: $2,116  \nGrowth Expenditures (1): 2021: about $2,337  \nMaintenance Expenditures (2): 2021: about $99  \nEnvironmental Expenditures (3): 2021: about $1  \n2022: about $4,551  \n\nInvesting Cash Flows (in millions)  \n2020: about ($2,295)  \nAcquisitions of Business Interests: 2020: about ($522)  \nCapex: 2020: about ($216)  \nContributions and loans to Equity Affiliates: 2020: about ($95)  \nEquity Affiliate Repayments: 2020: about $162  \nNet Short-Term Investments: 2020: about $123  \nOther: 2020: about ($208)  \n2021: about ($3,051)",
+    "seconds": 86.6
+   },
+   {
+    "page": 114,
+    "text": "Capital Expenditures (in millions)  \n2020: Growth Expenditures (1): $1,900  \n2020: Maintenance Expenditures (2): about $33  \n2020: Environmental Expenditures (3): about ($7)  \n2021: Growth Expenditures (1): $2,116",
+    "seconds": 62.6
+   },
+   {
+    "page": 115,
+    "text": "Financing Cash Flows (in millions)  \n2021: $797  \nNon-Recourse Debt: $3,012  \nNon-Recourse Revolvers: $690  \nSales to NCI: $569  \nSupplier Financing Arrangements: $554  \nIssuance of Preferred Stock: ($1,014)  \nAcquisitions of NCI: ($485)  \nParent Company Revolver: ($335)  \nOther: ($30)  \n2022: $3,758",
+    "seconds": 68.9
+   },
+   {
+    "page": 116,
+    "text": "Financing Cash Flows (in millions)  \n2020: ($78)  \nIssuance of Preferred Stock: $1,014  \nParent Company Revolver: $405  \nContributions from NCI: $364  \nAcquisitions of NCI: $142  \nNon-Recourse Debt: ($912)  \nSales to NCI: ($380)  \nOther: $242  \n2021: $797",
+    "seconds": 66.8
+   }
+  ],
+  "AMERICANEXPRESS_2022_10K": [
+   {
+    "page": 4,
+    "text": "NOTHING",
+    "seconds": 84.8
+   },
+   {
+    "page": 6,
+    "text": "**Chart Title:** % of Worldwide Network Volumes, FY'22  \n**Axes:** None (pie chart)  \n**Series and Values:**  \n- US Consumer Services: 36%  \n- Commercial Services: 32%  \n- US SME: about 14%  \n- Processed Volumes: 14%  \n- Int'l Consumer: about 8%  \n- Int'l SME and Large Corp: about 8%  \n\n*(Note: The pie chart segments are labeled with percentages, but some labels overlap or are partially obscured. Based on visual estimation and consistency with total = 100%, the values above reflect accurate reading of visible data.)*",
+    "seconds": 105.4
+   },
+   {
+    "page": 41,
+    "text": "**Chart Title:** Cumulative Value of $100 Invested on December 31, 2017  \n**Axes:**  \n- X-axis: Years (2017–2022)  \n- Y-axis: Value in dollars ($), ranging from 50.00 to 200.00  \n\n**Series and Values:**  \n- American Express: 2017: $100.00, 2018: about $97.37, 2019: about $129.04, 2020: about $127.55, 2021: about $174.60, 2022: about $159.71  \n- S&P 500 Index: 2017: $100.00, 2018: about $95.61, 2019: about $125.70, 2020: about $148.81, 2021: about $191.48, 2022: about $156.77  \n- S&P Financial Index: 2017: $100.00, 2018: about $86.96, 2019: about $114.87, 2020: about $112.85, 2021: about $152.20, 2022: about $136.11  \n\n**Table:**  \n- Title: Year-end Data  \n- Columns: 2017–2022  \n- Rows: American Express, S&P 500 Index, S&P Financial Index  \n- Values (as read from table):  \n  - American Express: 2017: $100.00, 2018: $97.37, 2019: $129.04, 2020: $127.55, 2021: $174.60, 2022: $159.71  \n  - S&P 500 Index: 2017: $100.00, 2018: $95.61, 2019: $125.70, 2020: $148.81, 2021: $191.48, 2022: $156.77  \n  - S&P Financial Index: 2017: $100.00, 2018: $86.96, 2019: $114.87, 2020: $112.85, 2021: $152.20, 2022: $136.11",
+    "seconds": 202.1
+   }
+  ],
+  "AMERICANWATERWORKS_2020_10K": [
+   {
+    "page": 7,
+    "text": "Regulated Businesses' Operating Revenue by Type and Customer Class:\n- Residential water, 2020: about $1.8 billion\n- Commercial water, 2020: about $635 million\n- Public and other water (a), 2020: about $235 million\n- Fire service water, 2020: about $160 million\n- Industrial water, 2020: about $130 million\n- Wastewater, 2020: about $195 million\n- Other operating (b), 2020: about $32.5 million",
+    "seconds": 72.3
+   },
+   {
+    "page": 13,
+    "text": "Sources of Water Supply: Surface Water: 66%, Groundwater: 27%, Purchased Water: 7%",
+    "seconds": 58.4
+   },
+   {
+    "page": 22,
+    "text": "NOTHING",
+    "seconds": 56.8
+   },
+   {
+    "page": 54,
+    "text": "2021 - 2025 Regulated Businesses' Expected Capital Investment of $8.9 billion by Purpose:\n- Infrastructure Renewal, period: about $6.0 billion\n- Operational Efficiency, Technology & Innovation, period: about $0.5 billion\n- Water Quality, period: about $0.7 billion\n- Resiliency, period: about $0.7 billion\n- System Expansion, period: about $0.6 billion\n- Other, period: about $0.4 billion",
+    "seconds": 66.7
+   }
+  ],
+  "AMERICANWATERWORKS_2021_10K": [
+   {
+    "page": 8,
+    "text": "NOTHING",
+    "seconds": 101.2
+   },
+   {
+    "page": 13,
+    "text": "NOTHING",
+    "seconds": 97.2
+   },
+   {
+    "page": 24,
+    "text": "NOTHING",
+    "seconds": 97.5
+   },
+   {
+    "page": 57,
+    "text": "NOTHING",
+    "seconds": 96.9
+   },
+   {
+    "page": 151,
+    "text": "NOTHING",
+    "seconds": 97.6
+   },
+   {
+    "page": 153,
+    "text": "NOTHING",
+    "seconds": 97.6
+   },
+   {
+    "page": 155,
+    "text": "NOTHING",
+    "seconds": 97.1
+   }
+  ],
+  "AMERICANWATERWORKS_2022_10K": [
+   {
+    "page": 7,
+    "text": "Regulated Businesses' Operating Revenue by Type and Customer Class:\n- Residential water: 55%\n- Commercial water: 20%\n- Public and other water (a): 8%\n- Fire service water: 4%\n- Industrial water: 4%\n- Wastewater: 7%\n- Other operating (b): 2%",
+    "seconds": 64.9
+   },
+   {
+    "page": 12,
+    "text": "Sources of Water Supply:\n- Surface Water: 69%\n- Groundwater: about 24%\n- Purchased Water: 7%",
+    "seconds": 57.9
+   },
+   {
+    "page": 52,
+    "text": "2023 - 2027 Regulated Businesses' Expected Capital Expenditures of between $12.5 billion and $13 billion by Purpose:\n- Infrastructure Renewal, period: about 68-70%\n- Resiliency, period: about 10-12%\n- Water Quality, period: about 5-7%\n- Operational Efficiency, Technology & Innovation, period: about 5-7%\n- System Expansion, period: about 4-6%\n- Other, period: about 3-5%",
+    "seconds": 65.9
+   }
+  ],
+  "BLOCK_2016_10K": [
+   {
+    "page": 8,
+    "text": "GPV Mix by Seller Size:\n- 2012 Q4: < $125K Annualized GPV: about 80%, $125K - $500K Annualized GPV: about 16%, > $500K Annualized GPV: 3%\n- 2013 Q4: < $125K Annualized GPV: about 72%, $125K - $500K Annualized GPV: about 22%, > $500K Annualized GPV: 5%\n- 2014 Q4: < $125K Annualized GPV: about 67%, $125K - $500K Annualized GPV: about 25%, > $500K Annualized GPV: 9%\n- 2015 Q4: < $125K Annualized GPV: about 61%, $125K - $500K Annualized GPV: about 27%, > $500K Annualized GPV: 12%\n- 2016 Q4: < $125K Annualized GPV: about 58%, $125K - $500K Annualized GPV: about 28%, > $500K Annualized GPV: 14%\n\nGPV Mix by Seller Industry (For 12 months, ended December 31, 2016):\n- Retail: 20%\n- Food Related: 20%\n- Services: 16%\n- Contractor / Repair & Leisure: 13%\n- Health & Beauty: 12%\n- Individuals & Other: 7%\n- Health Services: 7%\n- Charities & Education: 4%\n- Transportation: 3%",
+    "seconds": 97.5
+   },
+   {
+    "page": 38,
+    "text": "COMPARISON OF 13 MONTH CUMULATIVE TOTAL RETURN* Among Square, Inc., the S&P 500 Index and the S&P North American Technology Index\n\n- Square, Inc., 11/19/15: $100, 12/16: about $110\n- S&P 500, 11/19/15: $100, 12/16: about $110\n- S&P North American Technology, 11/19/15: $100, 12/16: about $110",
+    "seconds": 68.2
+   }
+  ],
+  "BLOCK_2020_10K": [
+   {
+    "page": 5,
+    "text": "NOTHING",
+    "seconds": 87.2
+   },
+   {
+    "page": 7,
+    "text": "**Chart 1: % OF GPV BY INDUSTRY**  \n- **Type**: Pie chart  \n- **Axes**: Not applicable (categorical data only)  \n- **Series and values**:  \n  - Food and Drink, period: 27%  \n  - Retail, period: 19%  \n  - Professional Services, period: 15%  \n  - Beauty and Personal Care, period: 10%  \n  - Healthcare and Fitness, period: 10%  \n  - Home and Repair, period: 10%  \n  - Other, period: 10%  \n\n**Chart 2: GPV MIX BY SELLER SIZE**  \n- **Type**: Stacked bar chart  \n- **Axes**:  \n  - X-axis: Periods (Q4 2014 to Q4 2020)  \n  - Y-axis: Percentage (%) — no explicit scale shown, but values are labeled per segment  \n- **Series and values** (by seller size category):  \n  - >$500K:  \n    - Q4 2014: 10%  \n    - Q4 2015: 13%  \n    - Q4 2016: 7%  \n    - Q4 2017: 20%  \n    - Q4 2018: 24%  \n    - Q4 2019: 26%  \n    - Q4 2020: 30%  \n  - $125K–$500K:  \n    - Q4 2014: 24%  \n    - Q4 2015: 26%  \n    - Q4 2016: 27%  \n    - Q4 2017: 25%  \n    - Q4 2018: 28%  \n    - Q4 2019: 28%  \n    - Q4 2020: 30%  \n  - <$125K:  \n    - Q4 2014: 67%  \n    - Q4 2015: 61%  \n    - Q4 2016: 57%  \n    - Q4 2017: 52%  \n    - Q4 2018: 48%  \n    - Q4 2019: 44%  \n    - Q4 2020: 40%  \n\n*(Note: All values are explicitly labeled on the chart; no estimation needed.)*",
+    "seconds": 182.0
+   },
+   {
+    "page": 51,
+    "text": "COMPARISON OF 5 YEAR CUMULATIVE TOTAL RETURN* Among Square, Inc., the S&P 500 Index and the S&P North American Technology Index\n\n- X-axis: Time (12/15 to 12/20)\n- Y-axis: Cumulative Total Return ($100 invested)\n- Series:\n  - Square, Inc.: 12/15: about $100, 12/16: about $100, 12/17: about $200, 12/18: about $400, 12/19: about $400, 12/20: about $1,600\n  - S&P 500: 12/15: about $100, 12/16: about $110, 12/17: about $130, 12/18: about $130, 12/19: about $170, 12/20: about $200\n  - S&P North American Technology: 12/15: about $100, 12/16: about $110, 12/17: about $150, 12/18: about $160, 12/19: about $220, 12/20: about $330\n\nCompany/Index | 12/31/2015 | 12/31/2016 | 12/31/2017 | 12/31/2018 | 12/31/2019 | 12/31/2020\n--- | --- | --- | --- | --- | --- | ---\nSquare, Inc. | 100.00 | 104.13 | 264.86 | 428.49 | 477.92 | 1,662.64\nS&P 500 | 100.00 | 111.96 | 136.4 | 130.42 | 171.49 | 203.04\nS&P North American Technology | 100.00 | 113.56 | 156.46 | 160.96 | 229.67 | 333.37",
+    "seconds": 182.3
+   }
+  ],
+  "PFIZER_2021_10K": [
+   {
+    "page": 12,
+    "text": "R&D Pipeline: 27 (Discovery Projects), 25 (Phase 1), 27 (Phase 2), 10 (Phase 3), 89 (Total)\n\nRevenues by National Market:\n- 2021: U.S. about 37%, Japan about 54%, Other about 9%\n- 2020: U.S. about 52%, Japan about 6%, Other about 42%\n- 2019: U.S. about 50%, Japan about 6%, Other about 44%",
+    "seconds": 107.5
+   },
+   {
+    "page": 31,
+    "text": "PEER GROUP PERFORMANCE GRAPH:\n- Y-axis: $ (units: $50 to $250 in increments of $25)\n- X-axis: Years (2016 to 2021)\n- Series:\n  - PFIZER: 2016: $100.0, 2017: $115.8, 2018: $144.5, 2019: $134.5, 2020: $139.1, 2021: $232.0\n  - PEER GROUP: 2016: $100.0, 2017: $117.3, 2018: $126.7, 2019: $154.0, 2020: $160.4, 2021: $186.9\n  - S&P 500: 2016: $100.0, 2017: $121.8, 2018: $116.5, 2019: $153.1, 2020: $181.3, 2021: $233.3\n\nFive Year Performance:\n- Y-axis: Values (units: $)\n- X-axis: Years (2016 to 2021)\n- Series:\n  - PFIZER: 2016: $100.0, 2017: $115.8, 2018: $144.5, 2019: $134.5, 2020: $139.1, 2021: $232.0\n  - PEER GROUP: 2016: $100.0, 2017: $117.3, 2018: $126.7, 2019: $154.0, 2020: $160.4, 2021: $186.9\n  - S&P 500: 2016: $100.0, 2017: $121.8, 2018: $116.5, 2019: $153.1, 2020: $181.3, 2021: $233.3",
+    "seconds": 193.4
+   },
+   {
+    "page": 32,
+    "text": "NOTHING",
+    "seconds": 77.9
+   },
+   {
+    "page": 33,
+    "text": "NOTHING",
+    "seconds": 77.5
+   }
+  ]
+ },
+ "rows": [
+  {
+   "id": "chart01",
+   "way": "plain",
+   "expected": 0.6,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Renewable backlog US and Utilities total 2022",
+    "seconds": 97.4
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 183.8
+   }
+  },
+  {
+   "id": "chart01",
+   "way": "whole",
+   "expected": 0.6,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Renewable backlog US and Utilities solar 2022",
+    "seconds": 111.7
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 196.8
+   }
+  },
+  {
+   "id": "chart01",
+   "way": "described",
+   "expected": 0.6,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Renewable backlog US and Utilities solar 2022",
+    "seconds": 114.5
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 177.7
+   }
+  },
+  {
+   "id": "chart01",
+   "way": "wrong picture",
+   "expected": 0.6,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Renewable backlog US and Utilities solar 2022",
+    "seconds": 114.6
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 138.7
+   }
+  },
+  {
+   "id": "chart02",
+   "way": "plain",
+   "expected": 0.62,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of South America unit of AES 2022",
+    "seconds": 86.3
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 108.5
+   }
+  },
+  {
+   "id": "chart02",
+   "way": "whole",
+   "expected": 0.62,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of South America unit of AES 2022",
+    "seconds": 82.8
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 124.9
+   }
+  },
+  {
+   "id": "chart02",
+   "way": "described",
+   "expected": 0.62,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of South America unit of AES 2022",
+    "seconds": 87.8
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.62,
+    "reason": "",
+    "seconds": 84.3
+   }
+  },
+  {
+   "id": "chart02",
+   "way": "wrong picture",
+   "expected": 0.62,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of South America unit of AES 2022",
+    "seconds": 83.8
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 101.5
+   }
+  },
+  {
+   "id": "chart03",
+   "way": "plain",
+   "expected": 0.16,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of MCAC unit 2022",
+    "seconds": 105.1
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 115.4
+   }
+  },
+  {
+   "id": "chart03",
+   "way": "whole",
+   "expected": 0.16,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of MCAC unit 2022",
+    "seconds": 101.2
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 136.3
+   }
+  },
+  {
+   "id": "chart03",
+   "way": "described",
+   "expected": 0.16,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of MCAC unit 2022",
+    "seconds": 119.6
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 157.3
+   }
+  },
+  {
+   "id": "chart03",
+   "way": "wrong picture",
+   "expected": 0.16,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total generation of MCAC unit 2022",
+    "seconds": 113.2
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 155.3
+   }
+  },
+  {
+   "id": "chart04",
+   "way": "plain",
+   "expected": 0.43,
+   "reached": false,
+   "python": {
+    "outcome": "right",
+    "amount": 0.4315496872828353,
+    "reason": "",
+    "seconds": 88.9
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.43200000000000005,
+    "reason": "",
+    "seconds": 99.5
+   }
+  },
+  {
+   "id": "chart04",
+   "way": "whole",
+   "expected": 0.43,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the passage does not print it: Total installed capacity of Eurasia unit 2022",
+    "seconds": 91.9
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.43200000000000005,
+    "reason": "",
+    "seconds": 135.4
+   }
+  },
+  {
+   "id": "chart04",
+   "way": "described",
+   "expected": 0.43,
+   "reached": true,
+   "python": {
+    "outcome": "right",
+    "amount": 0.4315496872828353,
+    "reason": "",
+    "seconds": 95.5
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.43,
+    "reason": "",
+    "seconds": 83.4
+   }
+  },
+  {
+   "id": "chart04",
+   "way": "wrong picture",
+   "expected": 0.43,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the passage does not print it: Total installed capacity of Eurasia unit 2022",
+    "seconds": 96.9
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.43200000000000005,
+    "reason": "",
+    "seconds": 101.7
+   }
+  },
+  {
+   "id": "chart05",
+   "way": "plain",
+   "expected": 0.36,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: U.S. Consumer Services network volumes 2022",
+    "seconds": 206.3
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 281.0
+   }
+  },
+  {
+   "id": "chart05",
+   "way": "whole",
+   "expected": 0.36,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the passage does not print it: Worldwide network volumes 2022",
+    "seconds": 221.0
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 251.6
+   }
+  },
+  {
+   "id": "chart05",
+   "way": "described",
+   "expected": 0.36,
+   "reached": true,
+   "python": {
+    "outcome": "wrong",
+    "amount": 1.545595054095827e-05,
+    "reason": "",
+    "seconds": 191.9
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.36,
+    "reason": "",
+    "seconds": 176.0
+   }
+  },
+  {
+   "id": "chart05",
+   "way": "wrong picture",
+   "expected": 0.36,
+   "reached": true,
+   "python": {
+    "outcome": "wrong",
+    "amount": 0.015455950540958269,
+    "reason": "",
+    "seconds": 244.0
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 258.3
+   }
+  },
+  {
+   "id": "chart06",
+   "way": "plain",
+   "expected": 0.14,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Processed volumes 2022",
+    "seconds": 203.0
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "model: no complete answer: length",
+    "seconds": 590.8
+   }
+  },
+  {
+   "id": "chart06",
+   "way": "whole",
+   "expected": 0.14,
+   "reached": false,
+   "python": {
+    "outcome": "wrong",
+    "amount": 1.0542246264811952,
+    "reason": "",
+    "seconds": 209.0
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 327.9
+   }
+  },
+  {
+   "id": "chart06",
+   "way": "described",
+   "expected": 0.14,
+   "reached": true,
+   "python": {
+    "outcome": "wrong",
+    "amount": 9.015971148892323e-09,
+    "reason": "",
+    "seconds": 198.9
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.14,
+    "reason": "",
+    "seconds": 184.9
+   }
+  },
+  {
+   "id": "chart06",
+   "way": "wrong picture",
+   "expected": 0.14,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Processed volumes 2022",
+    "seconds": 226.6
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": 0.138,
+    "reason": "",
+    "seconds": 422.5
+   }
+  },
+  {
+   "id": "chart07",
+   "way": "plain",
+   "expected": 0.19,
+   "reached": false,
+   "python": {
+    "outcome": "wrong",
+    "amount": 0.19262672811059908,
+    "reason": "",
+    "seconds": 158.5
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 278.1
+   }
+  },
+  {
+   "id": "chart07",
+   "way": "whole",
+   "expected": 0.19,
+   "reached": false,
+   "python": {
+    "outcome": "wrong",
+    "amount": 0.19262672811059908,
+    "reason": "",
+    "seconds": 138.6
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": 0.193,
+    "reason": "",
+    "seconds": 141.6
+   }
+  },
+  {
+   "id": "chart07",
+   "way": "described",
+   "expected": 0.19,
+   "reached": true,
+   "python": {
+    "outcome": "wrong",
+    "amount": 0.19508448540706605,
+    "reason": "",
+    "seconds": 140.5
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 217.1
+   }
+  },
+  {
+   "id": "chart07",
+   "way": "wrong picture",
+   "expected": 0.19,
+   "reached": false,
+   "python": {
+    "outcome": "wrong",
+    "amount": 0.19262672811059908,
+    "reason": "",
+    "seconds": 15.6
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": 0.193,
+    "reason": "",
+    "seconds": 21.6
+   }
+  },
+  {
+   "id": "chart08",
+   "way": "plain",
+   "expected": 0.27,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2020",
+    "seconds": 136.8
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 138.8
+   }
+  },
+  {
+   "id": "chart08",
+   "way": "whole",
+   "expected": 0.27,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2020",
+    "seconds": 137.0
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 138.6
+   }
+  },
+  {
+   "id": "chart08",
+   "way": "described",
+   "expected": 0.27,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2020",
+    "seconds": 145.1
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.27,
+    "reason": "",
+    "seconds": 140.2
+   }
+  },
+  {
+   "id": "chart08",
+   "way": "wrong picture",
+   "expected": 0.27,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2020",
+    "seconds": 12.5
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 18.2
+   }
+  },
+  {
+   "id": "chart09",
+   "way": "plain",
+   "expected": 0.67,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total expected capital investment Regulated Businesses 2021",
+    "seconds": 123.6
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": -0.01,
+    "reason": "",
+    "seconds": 139.5
+   }
+  },
+  {
+   "id": "chart09",
+   "way": "whole",
+   "expected": 0.67,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total expected capital investment Regulated Businesses 2021",
+    "seconds": 106.8
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": 0.8640000000000001,
+    "reason": "",
+    "seconds": 110.6
+   }
+  },
+  {
+   "id": "chart09",
+   "way": "described",
+   "expected": 0.67,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total expected capital investment Regulated Businesses 2021",
+    "seconds": 111.2
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.6729999999999999,
+    "reason": "",
+    "seconds": 112.9
+   }
+  },
+  {
+   "id": "chart09",
+   "way": "wrong picture",
+   "expected": 0.67,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total expected capital investment Regulated Businesses 2021",
+    "seconds": 12.3
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": 0.8640000000000001,
+    "reason": "",
+    "seconds": 19.7
+   }
+  },
+  {
+   "id": "chart10",
+   "way": "plain",
+   "expected": 0.5700000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "right",
+    "amount": 0.5718085106382979,
+    "reason": "",
+    "seconds": 255.2
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.5720000000000001,
+    "reason": "",
+    "seconds": 271.2
+   }
+  },
+  {
+   "id": "chart10",
+   "way": "whole",
+   "expected": 0.5700000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "right",
+    "amount": 0.5718085106382979,
+    "reason": "",
+    "seconds": 238.1
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.5720000000000001,
+    "reason": "",
+    "seconds": 260.7
+   }
+  },
+  {
+   "id": "chart10",
+   "way": "described",
+   "expected": 0.5700000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "right",
+    "amount": 0.5718085106382979,
+    "reason": "",
+    "seconds": 20.1
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.5720000000000001,
+    "reason": "",
+    "seconds": 46.0
+   }
+  },
+  {
+   "id": "chart10",
+   "way": "wrong picture",
+   "expected": 0.5700000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "right",
+    "amount": 0.5718085106382979,
+    "reason": "",
+    "seconds": 19.4
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.5720000000000001,
+    "reason": "",
+    "seconds": 46.0
+   }
+  },
+  {
+   "id": "chart11",
+   "way": "plain",
+   "expected": 0.6900000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2022",
+    "seconds": 121.0
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 124.1
+   }
+  },
+  {
+   "id": "chart11",
+   "way": "whole",
+   "expected": 0.6900000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2022",
+    "seconds": 119.8
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 122.1
+   }
+  },
+  {
+   "id": "chart11",
+   "way": "described",
+   "expected": 0.6900000000000001,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2022",
+    "seconds": 122.3
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.6900000000000001,
+    "reason": "",
+    "seconds": 116.0
+   }
+  },
+  {
+   "id": "chart11",
+   "way": "wrong picture",
+   "expected": 0.6900000000000001,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Total water supply volume 2022",
+    "seconds": 124.9
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 130.9
+   }
+  },
+  {
+   "id": "chart12",
+   "way": "plain",
+   "expected": 0.16,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 187.7
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 208.1
+   }
+  },
+  {
+   "id": "chart12",
+   "way": "whole",
+   "expected": 0.16,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 167.9
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 176.8
+   }
+  },
+  {
+   "id": "chart12",
+   "way": "described",
+   "expected": 0.16,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 160.3
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 230.0
+   }
+  },
+  {
+   "id": "chart12",
+   "way": "wrong picture",
+   "expected": 0.16,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 175.8
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 176.1
+   }
+  },
+  {
+   "id": "chart13",
+   "way": "plain",
+   "expected": 0.14,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 154.1
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 159.3
+   }
+  },
+  {
+   "id": "chart13",
+   "way": "whole",
+   "expected": 0.14,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 141.2
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 144.0
+   }
+  },
+  {
+   "id": "chart13",
+   "way": "described",
+   "expected": 0.14,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 135.8
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.14,
+    "reason": "",
+    "seconds": 132.1
+   }
+  },
+  {
+   "id": "chart13",
+   "way": "wrong picture",
+   "expected": 0.14,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 148.3
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 150.8
+   }
+  },
+  {
+   "id": "chart14",
+   "way": "plain",
+   "expected": 0.27,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 233.5
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 267.7
+   }
+  },
+  {
+   "id": "chart14",
+   "way": "whole",
+   "expected": 0.27,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 202.8
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 209.4
+   }
+  },
+  {
+   "id": "chart14",
+   "way": "described",
+   "expected": 0.27,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 222.2
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.27,
+    "reason": "",
+    "seconds": 210.8
+   }
+  },
+  {
+   "id": "chart14",
+   "way": "wrong picture",
+   "expected": 0.27,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 219.4
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 225.3
+   }
+  },
+  {
+   "id": "chart15",
+   "way": "plain",
+   "expected": 0.4,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 239.5
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 333.6
+   }
+  },
+  {
+   "id": "chart15",
+   "way": "whole",
+   "expected": 0.4,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 208.3
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 374.4
+   }
+  },
+  {
+   "id": "chart15",
+   "way": "described",
+   "expected": 0.4,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 226.2
+   },
+   "simple": {
+    "outcome": "right",
+    "amount": 0.4,
+    "reason": "",
+    "seconds": 222.2
+   }
+  },
+  {
+   "id": "chart15",
+   "way": "wrong picture",
+   "expected": 0.4,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "the question is about Square, the report is from Block",
+    "seconds": 194.4
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 543.6
+   }
+  },
+  {
+   "id": "chart16",
+   "way": "plain",
+   "expected": 25.0,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Research and development projects in Phase 2 2021",
+    "seconds": 139.2
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 203.3
+   }
+  },
+  {
+   "id": "chart16",
+   "way": "whole",
+   "expected": 25.0,
+   "reached": false,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Research and development projects in Phase 2 2021",
+    "seconds": 134.9
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 154.5
+   }
+  },
+  {
+   "id": "chart16",
+   "way": "described",
+   "expected": 25.0,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Research and development projects in Phase 2 2021",
+    "seconds": 139.7
+   },
+   "simple": {
+    "outcome": "wrong",
+    "amount": 0.27,
+    "reason": "",
+    "seconds": 143.5
+   }
+  },
+  {
+   "id": "chart16",
+   "way": "wrong picture",
+   "expected": 25.0,
+   "reached": true,
+   "python": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "missing: Research and development projects in Phase 2 2021",
+    "seconds": 152.7
+   },
+   "simple": {
+    "outcome": "not found",
+    "amount": null,
+    "reason": "",
+    "seconds": 177.9
+   }
+  }
+ ]
+}

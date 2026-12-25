@@ -11,7 +11,7 @@ investment advice.*
 flowchart LR
     Q[Question] --> P["Plan<br/>model: which rows, which years, which formula"]
     PDF[Annual report, PDF] --> T["Parse<br/>every table stays whole"] --> D[("Qdrant<br/>words + meaning")]
-    PDF -.-> F["Charts<br/>described by a seeing model<br/>(built, not measured)"] -.-> D
+    PDF -.-> F["Charts<br/>described by a seeing model<br/>(off by default)"] -.-> D
     P --> S[Search inside the report] --> R["Read<br/>model: copies the printed amounts"]
     D --> S
     R --> C{"Check<br/>code looks up the cell again"}
@@ -62,6 +62,34 @@ What went wrong, sorted by hand by an AI assistant into the first step that fail
 **Parsing**, on GitHub's machines:
 
 {{table:parsing}}
+
+## Charts
+
+{{seen.asked}} more questions ask for a number that a chart shows and that a search in the text of the report does not
+find. An AI assistant wrote them from the pages, and they were committed before the measurement
+([charts.jsonl](evals/charts.jsonl)). The same small model (Apache-2.0, 4.7 billion parameters) looks at every page with a picture and
+describes it, and the descriptions are searched like any text. The left half of the table is the program with the
+safeguards, the right half the simplest one, where the model answers directly:
+
+{{table:charts}}
+
+**With the simplest program, describing the charts turns "not found" into right answers** ({{pair:described:charts off}}
+against the same tables without charts). With the picture of another page in its place the gain is gone, so it does come
+from the chart.
+
+**With the safeguards it brings nothing.** They ask for the two amounts of a share and divide them, but a pie chart prints
+only the share. For the four questions about Block the check of the company also refused, because they say "Square, now
+Block".
+
+- **Seeing:** the expected number stood in {{seen.said}} of {{seen.asked}} descriptions. In one of them it has the wrong
+  name: 25 projects were described as Phase 1 instead of Phase 2, which led to a wrong answer.
+- **Three questions were easier than intended:** the share can also be calculated from a table. That is where the right
+  answers without charts come from. In the third (chart07) the calculation gives 19.3%, the chart prints 19%, and the
+  grading counts that as wrong.
+- **Time:** {{seen.seconds}} seconds for a page with a picture on a machine without a graphics card, {{seen.pages}} pages
+  in {{seen.reports}} reports, once per report.
+- One change was made on separate questions before the test: the best description always goes to the model, because a few
+  descriptions lose against hundreds of passages that use the same words.
 
 ## Run it
 
@@ -139,9 +167,12 @@ uv run python evals/run.py plan && uv run python evals/run.py whole
   from the financial statements. Questions that need an opinion or an explanation are not, and neither are quarterly
   reports or press releases.
 - The report is given. Finding the right report among many is not measured.
-- Scanned reports are not measured, and nothing here reads text from pictures.
-- **Charts are not measured.** A model that can see describes them and the description is searched like any text; this is
-  tested with a stand-in model only. Turn it on with `FIGURES=1`.
+- Scanned reports are not measured.
+- Charts are measured with {{seen.asked}} questions and one run, almost all about shares in pie and bar charts, and they
+  are off by default (`FIGURES=1` turns them on). Only charts that are embedded as pictures are looked at; one drawn with
+  lines is found by its printed text only.
+- The program asks with the safeguards. The simplest one, which is the better one for charts, exists for the comparison
+  ([charts.py](evals/charts.py)).
 - "Right" means within 1%, or within the rounding the question asks for. A neighbouring row can be that close.
 - In plain text there are no rows and columns, so the check can only confirm that the amount is printed there.
 - The {{whole.summary.unanswerable}} questions without an answer and the 22 questions for trying things were written by

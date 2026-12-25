@@ -1,6 +1,6 @@
 """Charts and pictures: a model that can see describes the page, and the description is searched like any text.
 
-This way is built and tested against a stand-in provider. It is not measured, see the README.
+Off by default, because it costs a minute or more per page. Measured in evals/charts.py.
 """
 
 import io

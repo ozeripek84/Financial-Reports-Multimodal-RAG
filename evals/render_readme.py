@@ -136,10 +136,14 @@ def seen(results: dict) -> dict:
 
 def pair(results: dict, one: str, other: str) -> str:
     """How many questions only one of two parts got right, and how likely that is by luck (exact sign test)."""
-    right = [{r["id"] for r in results[part]["rows"] if r["outcome"] == "right"} for part in (one, other)]
+    if one in SEEN and other == "charts off":
+        rows = [r for r in results["charts"]["rows"] if r["simple"]["outcome"] == "right"]
+        right = [{r["id"] for r in rows if r["way"] == way} for way in (one, "whole")]
+    else:
+        right = [{r["id"] for r in results[part]["rows"] if r["outcome"] == "right"} for part in (one, other)]
     a, b = len(right[0] - right[1]), len(right[1] - right[0])
     luck = min(1.0, 2 * sum(math.comb(a + b, k) for k in range(min(a, b) + 1)) / 2 ** (a + b))
-    return f"{a} against {b} questions, p = {luck:.2f}"
+    return f"{a} against {b} questions, p = {luck:.3f}" if luck < 0.01 else f"{a} against {b} questions, p = {luck:.2f}"
 
 
 TABLES = {f.__name__: f for f in (methods, steps, controls, search, parsing, failures, charts)}
