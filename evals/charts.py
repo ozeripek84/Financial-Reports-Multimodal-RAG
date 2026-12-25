@@ -50,11 +50,27 @@ def swapped(seen: list[dict], answers: set[int]) -> list[str]:
     return [others[n % len(others)] if s["page"] in answers else s["text"] for n, s in enumerate(seen)]
 
 
+def join(name: str) -> None:
+    paths = list(RESULTS.glob(f"{name}_charts.*of*.json"))
+    parts = [json.loads(path.read_text("utf-8")) for path in paths]
+    assert len(paths) == int(paths[0].stem.rpartition("of")[2]), "a slice is missing"
+    assert len({part["model"] for part in parts}) == 1, "the slices were measured with different models"
+    described = {report: seen for part in parts for report, seen in part["described"].items()}
+    rows = sorted((r for part in parts for r in part["rows"]), key=lambda r: (r["id"], list(WAYS).index(r["way"])))
+    body = {"model": parts[0]["model"], "described": dict(sorted(described.items())), "rows": rows}
+    (RESULTS / f"{name}_charts.json").write_text(json.dumps(body, indent=1, ensure_ascii=False) + "\n", "utf-8")
+    for path in paths:
+        path.unlink()
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--set", default="test", choices=("test", "dev"))
     parser.add_argument("--slice", default="1/1", help="for example 2/8: the second eighth of the reports")
+    parser.add_argument("--join", action="store_true", help="make one file of the slices")
     options = parser.parse_args()
+    if options.join:
+        return join(options.set)
     n, of = map(int, options.slice.split("/"))
     asked, model = load(options.set), connect()
     names = sorted({q.report.name for q in asked})[n - 1 :: of]

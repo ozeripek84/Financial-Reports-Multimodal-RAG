@@ -40,8 +40,9 @@ that is a strong hint, not a proof.
 
 The safeguards were the idea of this project, and with this model they did not pay (last row against the first:
 {{pair:whole:direct_plain}}). Every number they show is really on the page they name
-({{whole.summary.numbers_on_page}} of {{whole.summary.numbers_shown}}, checked by code), but it can be the wrong number
-for the question. Splitting the work also creates a mistake that a single step does not make: the plan turns "operating
+({{whole.summary.numbers_on_page}} of {{whole.summary.numbers_shown}}, checked by code; counted are the amounts shown
+in the answers to the {{whole.summary.answerable}} questions that have one), but it can be the wrong number for the
+question. Splitting the work also creates a mistake that a single step does not make: the plan turns "operating
 income of Flipkart" into "operating income", the reader finds that number, and nothing notices that the subsidiary is
 gone. Three of the invented answers came about like this; the model that sees the whole question at once invented none.
 What the safeguards do give is a trail: each amount with its page and row, so a person can check an answer in a minute.

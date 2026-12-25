@@ -91,6 +91,49 @@ def failures(results: dict) -> str:
     return table(["What went wrong", *(NAMES[part].replace("*", "") for part in judged)], rows)
 
 
+SEEN = {
+    "plain": "charts off, plain text",
+    "whole": "charts off, whole tables",
+    "described": "**charts described by the model that sees**",
+    "wrong picture": "the same, but with the picture of another page",
+}
+
+
+def charts(results: dict) -> str:
+    rows, lines = results["charts"]["rows"], []
+    for way, name in SEEN.items():
+        mine = [r for r in rows if r["way"] == way]
+        counted = [Counter(r[program]["outcome"] for r in mine) for program in ("python", "simple")]
+        cells = [c[outcome] for c in counted for outcome in ("right", "not found", "wrong")]
+        lines.append([name, *cells])
+    head = [f"{len(mine)} questions about charts", *("right", '"not found"', "wrong")]
+    return table([*head, "simplest program: right", '"not found"', "wrong"], lines)
+
+
+def seen(results: dict) -> dict:
+    """How well the model sees, apart from searching and answering: is the expected number in its description?"""
+    pages = [page for described in results["charts"]["described"].values() for page in described]
+    asked = {q["id"]: q for q in map(json.loads, (EVALS / "charts.jsonl").read_text("utf-8").splitlines())}
+    texts = {(name, s["page"]): s["text"] for name, all_ in results["charts"]["described"].items() for s in all_}
+    said = [
+        any(
+            re.search(rf"(?<![\d.,]){re.escape(q['answer'])}(?![\d])", texts.get((q["report"], n), ""))
+            for n in q["pages"]
+        )
+        for q in asked.values()
+    ]
+    reached = [r["reached"] for r in results["charts"]["rows"] if r["way"] == "described"]
+    return {
+        "pages": len(pages),
+        "seconds": f"{sum(p['seconds'] for p in pages) / len(pages):.0f}",
+        "with": sum(p["text"].strip().strip(".") != "NOTHING" for p in pages),
+        "said": sum(said),
+        "asked": len(said),
+        "reached": sum(reached),
+        "reports": len(results["charts"]["described"]),
+    }
+
+
 def pair(results: dict, one: str, other: str) -> str:
     """How many questions only one of two parts got right, and how likely that is by luck (exact sign test)."""
     right = [{r["id"] for r in results[part]["rows"] if r["outcome"] == "right"} for part in (one, other)]
@@ -99,7 +142,7 @@ def pair(results: dict, one: str, other: str) -> str:
     return f"{a} against {b} questions, p = {luck:.2f}"
 
 
-TABLES = {f.__name__: f for f in (methods, steps, controls, search, parsing, failures)}
+TABLES = {f.__name__: f for f in (methods, steps, controls, search, parsing, failures, charts)}
 
 
 def render(template: str, results: dict) -> str:
@@ -119,6 +162,8 @@ def render(template: str, results: dict) -> str:
 def main() -> None:
     results = {p.stem.removeprefix("test_"): json.loads(p.read_text("utf-8")) for p in RESULTS.glob("test_*.json")}
     results["failures"] = json.loads((EVALS / "failures.json").read_text("utf-8"))
+    if "charts" in results:
+        results["seen"] = seen(results)
     text = render(TEMPLATE.read_text("utf-8"), results)
     if "--check" not in sys.argv:
         README.write_text(text, "utf-8")
