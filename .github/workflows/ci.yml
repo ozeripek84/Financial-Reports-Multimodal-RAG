@@ -34,4 +34,4 @@ jobs:
       - name: The question of the README, from the download of the report to the answer
         run: |
           uv run finreport ask "What was the working capital ratio of Corning at the end of fiscal 2022?" | tee answer.txt
-          grep -qx "1.44" answer.txt && grep -q "page 60" answer.txt
+          grep -qx "1\.4402" answer.txt && grep -q "page 60" answer.txt
