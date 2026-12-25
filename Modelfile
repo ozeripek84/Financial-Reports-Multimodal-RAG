@@ -1,0 +1,3 @@
+# The same model with room for long tables. Ollama's default of 4,096 tokens is less than one question needs here.
+FROM qwen3.5:4b
+PARAMETER num_ctx 16384

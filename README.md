@@ -97,12 +97,13 @@ Needs [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com/download)
 
 ```bash
 git clone https://github.com/ozeripek84/Financial-Reports-Multimodal-RAG.git && cd Financial-Reports-Multimodal-RAG
-ollama pull qwen3.5:4b
+ollama pull qwen3.5:4b && ollama create qwen3.5:4b-16k -f Modelfile
 uv run finreport ask "What was the working capital ratio of Corning at the end of fiscal 2022?"
 ```
 
-The first question about a report downloads and parses it, which takes a few minutes. `uv run finreport reports` lists
-the reports that can be asked.
+The second command gives the model room for 16,384 tokens; Ollama's default of 4,096 is too small for the tables of one
+question. The first question about a report downloads and parses it, which takes a few minutes. `uv run finreport
+reports` lists the reports that can be asked.
 
 Measure everything again:
 
@@ -117,7 +118,8 @@ numbers here come from GitHub's free machines, where the parts run side by side
 ## Bring your own model
 
 By default everything runs on your computer with `qwen3.5:4b` through Ollama. Copy `.env.example` to `.env` to use
-another model; `.env` is not part of the repository.
+another model; `.env` is not part of the repository. A different model in Ollama needs the same room: change its name
+in [Modelfile](Modelfile) and create it like the one above.
 
 ```bash
 # OpenAI, or any service or server with the same interface

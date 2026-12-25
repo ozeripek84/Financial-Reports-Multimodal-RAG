@@ -14,7 +14,7 @@ CACHE = Path(os.getenv("CACHE_DIR") or ROOT / ".cache")  # made here: parsed pag
 # The published questions and reports, at one fixed commit.
 SOURCE = "https://raw.githubusercontent.com/patronus-ai/financebench/cc39aeb4afdf33909ee1412188bf89035950c2eb"
 
-LOCAL_MODEL = "qwen3.5:4b"
+LOCAL_MODEL = "qwen3.5:4b-16k"  # made from Modelfile
 LLM_PROVIDER = os.getenv("LLM_PROVIDER") or "ollama"  # ollama | openai (and everything compatible) | anthropic
 LLM_MODEL = os.getenv("LLM_MODEL") or {"ollama": LOCAL_MODEL, "anthropic": "claude-opus-5-6"}.get(LLM_PROVIDER, "")
 OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL") or ""

@@ -23,15 +23,14 @@ jobs:
   example:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env:
-      LLM_MODEL: qwen3.5:4b
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10.4.2
       - uses: ./.github/actions/model
         with:
-          model: ${{ env.LLM_MODEL }}
+          model: qwen3.5:4b
       - run: uv sync --locked
+      - run: ollama create qwen3.5:4b-16k -f Modelfile
       - name: The question of the README, from the download of the report to the answer
         run: |
           uv run finreport ask "What was the working capital ratio of Corning at the end of fiscal 2022?" | tee answer.txt
