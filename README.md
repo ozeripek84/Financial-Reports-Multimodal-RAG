@@ -7,6 +7,17 @@ in Python, and shows the page and the row of every number; if one number is miss
 *Independent portfolio work with public documents; nothing here is a system or data of an employer, and it is not
 investment advice.*
 
+## Purpose
+
+This project is for whoever wants to ask questions of documents full of numbers and has to decide how much caution the
+program needs. It measures two safeguards against their simplest rivals on the same questions: keeping every table in one
+piece, and letting the model only read while code checks and calculates. It also asks whether looking at the charts helps.
+
+**Step by step:** [walkthrough.ipynb](walkthrough.ipynb) is a lesson. It shows the program at work on the accounts of an
+invented bakery, counts every result below again from the saved answers, and looks at where the safeguards help and where
+they leak. GitHub shows it with all its outputs; `uv run --group notebook jupyter lab walkthrough.ipynb` opens it on your
+machine.
+
 ```mermaid
 flowchart LR
     Q[Question] --> P["Plan<br/>model: which rows, which years, which formula"]
