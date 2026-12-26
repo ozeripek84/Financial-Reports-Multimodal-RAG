@@ -201,9 +201,10 @@ uv run python evals/run.py plan && uv run python evals/run.py whole
 ## Data and licences
 
 The questions are from [FinanceBench](https://github.com/patronus-ai/financebench) (Islam et al., 2023,
-[arXiv:2311.11944](https://arxiv.org/abs/2311.11944)), licensed CC BY-NC 4.0: **not for commercial use**. Questions and
-reports are downloaded from there at a fixed commit and are not part of this repository; only the ids of the chosen
-questions are, and in the result files the expected amounts.
+[arXiv:2311.11944](https://arxiv.org/abs/2311.11944)), licensed
+[CC BY-NC 4.0](https://huggingface.co/datasets/PatronusAI/financebench): **not for commercial use**. Questions and reports
+are downloaded from FinanceBench on GitHub at a fixed commit and are not part of this repository; only the ids of the
+chosen questions are, and in the result files the expected amounts.
 
 The code is under the MIT licence. It uses PyMuPDF4LLM, which is AGPL-3.0 or commercial: whoever offers this program as
 a closed service needs that licence or another parser. Also used: Qdrant (local mode) and FastEmbed (Apache-2.0),
