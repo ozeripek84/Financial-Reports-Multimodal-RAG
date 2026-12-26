@@ -61,6 +61,9 @@ that is a strong hint, not a proof.
 | the model reads, Python calculates, no check | 32 (64%) | 8 (16%) | 10 (20%) | 4 |
 | **the model reads, code checks, Python calculates** | 33 (66%) | 8 (16%) | 9 (18%) | 4 |
 
+The simplest program got the same passages, which were searched with the help of the plan; one step with a search by the
+question alone was not measured.
+
 The safeguards were the idea of this project, and with this model they did not pay (last row against the first:
 6 against 10 questions, p = 0.45). Every number they show is really on the page they name
 (99 of 99, checked by code; counted are the amounts shown

@@ -51,6 +51,9 @@ that is a strong hint, not a proof.
 
 {{table:steps}}
 
+The simplest program got the same passages, which were searched with the help of the plan; one step with a search by the
+question alone was not measured.
+
 The safeguards were the idea of this project, and with this model they did not pay (last row against the first:
 {{pair:whole:direct_plain}}). Every number they show is really on the page they name
 ({{whole.summary.numbers_on_page}} of {{whole.summary.numbers_shown}}, checked by code; counted are the amounts shown
