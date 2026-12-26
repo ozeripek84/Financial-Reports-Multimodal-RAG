@@ -21,6 +21,8 @@ flowchart LR
 
 ## Results
 
+**The model is small, on purpose.** Everything was read by `qwen3.5:4b`, a small free model that runs on an ordinary computer. Size matters here: on separate questions `qwen3.5:2b` had 2 of 20 right and this one 10. I expect a stronger model to do better, but that was not measured, and it may help the simplest version as much as the one with safeguards.
+
 {{whole.summary.answerable}} published questions whose answer is one number, chosen before anything was measured, and
 {{whole.summary.unanswerable}} own questions that the report does not answer. Everything runs locally with
 `{{whole.model}}`, a small free model. **Keeping tables whole did not beat plain text here, and the safeguards did not
